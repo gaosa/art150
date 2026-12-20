@@ -430,9 +430,17 @@
     if (pointers.size < 2) pinch = null;
     if (!pointers.size) stage.classList.remove("dragging");
   };
+  // Close on the click that follows a tap on the backdrop, not on pointerup: closing on
+  // pointerup hides the viewer first, so on touch screens the browser's follow-up click lands
+  // on the card underneath and reopens it.
+  let tapOnBackdrop = false;
   stage.addEventListener("pointerup", (e) => {
     endPointer(e);
-    if (!moved && downOnBackdrop && Math.abs(s - fitS) < 1e-6) actions.close();
+    tapOnBackdrop = !moved && downOnBackdrop && Math.abs(s - fitS) < 1e-6;
+  });
+  stage.addEventListener("click", (e) => {
+    if (tapOnBackdrop && e.target === stage) actions.close();
+    tapOnBackdrop = false;
   });
   stage.addEventListener("pointercancel", endPointer);
   stage.addEventListener("dblclick", (e) => {
