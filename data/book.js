@@ -159,8 +159,8 @@ window.BOOK = {
      "medium": "镜面抛光不锈钢，透明色漆",
      "medium_en": "Mirror-polished stainless steel with transparent colour coating",
      "quote": "和众多看起来像是气球做的铝制卡通形象，因此声名远扬。",
-     "note": "书中泛指昆斯那些像吹气球扎成的雕塑，这里用“庆典”系列作代表。书里说是铝制，其实是不锈钢。第一张是毕尔巴鄂古根海姆美术馆的《郁金香》（1995–2004）；第二张是 2008 年在凡尔赛宫展出的《气球狗（洋红）》（1994–2000）。",
-     "note_en": "The book means Koons's sculptures that look like twisted balloons in general; the Celebration series stands in for them here. The book calls them aluminium, but they are stainless steel. The first image is Tulips (1995–2004) at the Guggenheim Museum Bilbao. The second is Balloon Dog (Magenta) (1994–2000) on show at Versailles in 2008.",
+     "note": "书中泛指昆斯那些像吹气球扎成的雕塑，这里用“庆典”系列作代表。书里说是铝制，其实是不锈钢。第一张是毕尔巴鄂古根海姆美术馆的《郁金香》（1995–2004）；第二张是《气球狗（洋红色）》（1994–2000），图片来自艺术家官网。",
+     "note_en": "The book means Koons's sculptures that look like twisted balloons in general; the Celebration series stands in for them here. The book calls them aluminium, but they are stainless steel. The first image is Tulips (1995–2004) at the Guggenheim Museum Bilbao. The second is Balloon Dog (Magenta) (1994–2000), from the artist's website.",
      "links": [
       {
        "label": "Wikipedia（气球狗）",
@@ -183,17 +183,17 @@ window.BOOK = {
        "caption_en": "Tulips, Guggenheim Museum Bilbao"
       },
       {
-       "thumb": "https://upload.wikimedia.org/wikipedia/en/e/e5/Jeff_Koons_-_Balloon_Dog_%28Magenta%29.jpg",
+       "thumb": "https://images.squarespace-cdn.com/content/v1/66993101c21acf31dcadf692/fa227b6a-be01-417e-98fb-8272b1731a4c/BalloonDog_Magenta_GB.jpg?format=750w",
        "thumb2x": null,
-       "full": "https://upload.wikimedia.org/wikipedia/en/e/e5/Jeff_Koons_-_Balloon_Dog_%28Magenta%29.jpg",
-       "page": "https://en.wikipedia.org/wiki/File:Jeff_Koons_-_Balloon_Dog_(Magenta).jpg",
-       "width": 365,
-       "height": 274,
-       "license": "CC-BY-SA-2.0",
-       "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-       "author": "Achim Hepp",
-       "caption": "《气球狗（洋红）》，凡尔赛宫，2008",
-       "caption_en": "Balloon Dog (Magenta), Palace of Versailles, 2008"
+       "full": "https://images.squarespace-cdn.com/content/v1/66993101c21acf31dcadf692/fa227b6a-be01-417e-98fb-8272b1731a4c/BalloonDog_Magenta_GB.jpg?format=2500w",
+       "page": "https://www.jeffkoons.com/artwork/celebration",
+       "width": 2500,
+       "height": 2814,
+       "license": "Image © Jeff Koons",
+       "license_url": "https://www.jeffkoons.com/artwork/celebration",
+       "author": "Jeff Koons Studio",
+       "caption": "《气球狗（洋红色）》，来自艺术家官网",
+       "caption_en": "Balloon Dog (Magenta), from the artist's website"
       }
      ]
     },
@@ -349,17 +349,6 @@ window.BOOK = {
        "author": "White Cube",
        "caption": "1991 年原作，白立方画廊提供",
        "caption_en": "The 1991 work, image from White Cube"
-      },
-      {
-       "thumb": "https://upload.wikimedia.org/wikipedia/en/3/38/Hirst-Shark.jpg",
-       "thumb2x": null,
-       "full": "https://upload.wikimedia.org/wikipedia/en/3/38/Hirst-Shark.jpg",
-       "page": "https://en.wikipedia.org/wiki/File:Hirst-Shark.jpg",
-       "width": 389,
-       "height": 255,
-       "license": "Fair use",
-       "license_url": "",
-       "author": ""
       }
      ]
     },
@@ -396,17 +385,6 @@ window.BOOK = {
        "author": "Tate",
        "caption": "泰特藏（借展）",
        "caption_en": "Tate (on loan)"
-      },
-      {
-       "thumb": "https://upload.wikimedia.org/wikipedia/en/9/9d/Emin-My-Bed.jpg",
-       "thumb2x": null,
-       "full": "https://upload.wikimedia.org/wikipedia/en/9/9d/Emin-My-Bed.jpg",
-       "page": "https://en.wikipedia.org/wiki/File:Emin-My-Bed.jpg",
-       "width": 372,
-       "height": 267,
-       "license": "Fair use",
-       "license_url": "",
-       "author": ""
       }
      ]
     }
@@ -2506,8 +2484,8 @@ window.BOOK = {
      "medium": "布面油画",
      "medium_en": "Oil on canvas",
      "quote": "没有别的画作比他的《临摹委拉斯开兹的〈教皇英诺森十世肖像〉习作》（1953）更能概括出培根毕生致力于表现的那种受折磨的痛苦。",
-     "note": "教皇张口尖叫的形象来自《战舰波将金号》中的护士。仍受版权保护，只有英文维基百科上的一张小图（合理使用）。藏美国艾奥瓦州得梅因艺术中心。",
-     "note_en": "The pope's screaming mouth comes from the nurse in Battleship Potemkin. Still in copyright; the only image is a small fair-use file on English Wikipedia. Des Moines Art Center, Iowa.",
+     "note": "教皇张口尖叫的形象来自《战舰波将金号》中的护士。藏美国艾奥瓦州得梅因艺术中心。",
+     "note_en": "The pope's screaming mouth comes from the nurse in Battleship Potemkin. Des Moines Art Center, Iowa.",
      "links": [
       {
        "label": "Wikipedia",
@@ -2528,17 +2506,6 @@ window.BOOK = {
        "author": "Geist",
        "caption": "Geist 画廊提供",
        "caption_en": "Image from Geist gallery"
-      },
-      {
-       "thumb": "https://upload.wikimedia.org/wikipedia/en/5/56/Study_after_Velazquez%27s_Portrait_of_Pope_Innocent_X.jpg",
-       "thumb2x": null,
-       "full": "https://upload.wikimedia.org/wikipedia/en/5/56/Study_after_Velazquez%27s_Portrait_of_Pope_Innocent_X.jpg",
-       "page": "https://en.wikipedia.org/wiki/File:Study_after_Velazquez%27s_Portrait_of_Pope_Innocent_X.jpg",
-       "width": 276,
-       "height": 362,
-       "license": "Fair use",
-       "license_url": "",
-       "author": ""
       }
      ]
     },
@@ -3935,8 +3902,8 @@ window.BOOK = {
      "medium": "大理石",
      "medium_en": "Marble",
      "quote": "他用大理石雕刻的《沉睡的缪斯》（1909—1910）是一件完美艺术品，将上述三个传统之精髓融为一体。",
-     "note": "布朗库西一系列真人大小头像中的一件。他用同一造型做过多件大理石和青铜版本，书末附录列出的是纽约大都会艺术博物馆的一件。第一张照片没有注明是哪一件；第二张是 1914 年纽约 291 画廊布朗库西展的现场，右下角即《沉睡的缪斯》，由阿尔弗雷德·斯蒂格利茨拍摄。",
-     "note_en": "One of Brancusi's series of life-size heads. He made several marble and bronze versions of this form; the book's appendix lists the one in the Metropolitan Museum of Art, New York. The first photo does not say which version it shows. The second, by Alfred Stieglitz, shows Brancusi's 1914 exhibition at the 291 gallery in New York, with Sleeping Muse at lower right.",
+     "note": "布朗库西一系列真人大小头像中的一件。他用同一造型做过多件大理石和青铜版本，书末附录列出的是纽约大都会艺术博物馆的一件。第一张是纽约现代艺术博物馆藏的约 1910 年版本；第二张是 1914 年纽约 291 画廊布朗库西展的现场，右下角即《沉睡的缪斯》，由阿尔弗雷德·斯蒂格利茨拍摄。",
+     "note_en": "One of Brancusi's series of life-size heads. He made several marble and bronze versions of this form; the book's appendix lists the one in the Metropolitan Museum of Art, New York. The first image is the version of about 1910 at the Museum of Modern Art, New York. The second, by Alfred Stieglitz, shows Brancusi's 1914 exhibition at the 291 gallery in New York, with Sleeping Muse at lower right.",
      "links": [
       {
        "label": "Wikipedia",
@@ -3957,17 +3924,6 @@ window.BOOK = {
        "author": "MoMA",
        "caption": "约 1910 年，MoMA 藏",
        "caption_en": "c. 1910, Museum of Modern Art"
-      },
-      {
-       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Sleepingmuse1.jpg/500px-Sleepingmuse1.jpg",
-       "thumb2x": "https://upload.wikimedia.org/wikipedia/commons/8/83/Sleepingmuse1.jpg",
-       "full": "https://upload.wikimedia.org/wikipedia/commons/8/83/Sleepingmuse1.jpg",
-       "page": "https://commons.wikimedia.org/wiki/File:Sleepingmuse1.jpg",
-       "width": 814,
-       "height": 662,
-       "license": "CC BY-SA 4.0",
-       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-       "author": "Tabbycatlove"
       },
       {
        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/291-Brancusi-1014.jpg/500px-291-Brancusi-1014.jpg",
@@ -4176,8 +4132,8 @@ window.BOOK = {
      "medium": "粉色雪花石膏",
      "medium_en": "Pink alabaster",
      "quote": "1931年，赫普沃斯用石膏创作了一件抽象艺术雕塑——后来毁于第一次世界大战——名叫《穿孔之形》（1931）。",
-     "note": "赫普沃斯第一件穿孔的雕塑。原作是粉色雪花石膏（书中译作“石膏”），毁于第二次世界大战（书中误作第一次世界大战）。只留下摄影师保罗·莱布当年拍的照片，维基上只有一张很小的合理使用图。",
-     "note_en": "Hepworth's first pierced sculpture. It was carved in pink alabaster and destroyed in the Second World War (the Chinese text says the First). Only a period photograph by Paul Laib survives, and Wikipedia has just a small fair-use copy of it.",
+     "note": "赫普沃斯第一件穿孔的雕塑。原作是粉色雪花石膏（书中译作“石膏”），毁于第二次世界大战（书中误作第一次世界大战）。只留下摄影师保罗·莱布当年拍的照片。",
+     "note_en": "Hepworth's first pierced sculpture. It was carved in pink alabaster and destroyed in the Second World War (the Chinese text says the First). Only a period photograph by Paul Laib survives.",
      "links": [
       {
        "label": "Wikipedia：芭芭拉·赫普沃斯",
@@ -4198,19 +4154,6 @@ window.BOOK = {
        "author": "Paul Laib (Witt Library, Courtauld Institute of Art)",
        "caption": "保罗·莱布拍摄，赫普沃斯基金会网站",
        "caption_en": "Photograph by Paul Laib, from the Hepworth Estate website"
-      },
-      {
-       "thumb": "https://upload.wikimedia.org/wikipedia/en/e/ef/1932_Barbara_Hepworth_Pierced_Form%2C_Paul_Laib%2C_photographer%2C_courtauld_museum.jpg",
-       "thumb2x": null,
-       "full": "https://upload.wikimedia.org/wikipedia/en/e/ef/1932_Barbara_Hepworth_Pierced_Form%2C_Paul_Laib%2C_photographer%2C_courtauld_museum.jpg",
-       "page": "https://en.wikipedia.org/wiki/File:1932_Barbara_Hepworth_Pierced_Form,_Paul_Laib,_photographer,_courtauld_museum.jpg",
-       "width": 156,
-       "height": 200,
-       "license": "Fair use",
-       "license_url": "",
-       "author": "Paul Laib",
-       "caption": "保罗·莱布拍摄的原作照片",
-       "caption_en": "Paul Laib's photograph of the original"
       }
      ]
     },
@@ -4838,19 +4781,6 @@ window.BOOK = {
        "author": "The Broad",
        "caption": "蓝色版，The Broad 藏",
        "caption_en": "Blue version, The Broad, Los Angeles"
-      },
-      {
-       "thumb": "https://upload.wikimedia.org/wikipedia/en/6/65/Balloon_Dog_%28Blue%29_by_Jeff_Koons%2C_The_Broad.jpg",
-       "thumb2x": null,
-       "full": "https://upload.wikimedia.org/wikipedia/en/6/65/Balloon_Dog_%28Blue%29_by_Jeff_Koons%2C_The_Broad.jpg",
-       "page": "https://en.wikipedia.org/wiki/File:Balloon_Dog_(Blue)_by_Jeff_Koons,_The_Broad.jpg",
-       "width": 294,
-       "height": 339,
-       "license": "CC-BY-SA-4.0",
-       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-       "author": "Original work: Jeff Koons Depiction: Another Believer",
-       "caption": "蓝色版本，洛杉矶布罗德美术馆",
-       "caption_en": "The blue version, The Broad, Los Angeles"
       }
      ]
     },
@@ -4887,17 +4817,6 @@ window.BOOK = {
        "author": "White Cube",
        "caption": "1991 年原作，白立方画廊提供",
        "caption_en": "The 1991 work, image from White Cube"
-      },
-      {
-       "thumb": "https://upload.wikimedia.org/wikipedia/en/3/38/Hirst-Shark.jpg",
-       "thumb2x": null,
-       "full": "https://upload.wikimedia.org/wikipedia/en/3/38/Hirst-Shark.jpg",
-       "page": "https://en.wikipedia.org/wiki/File:Hirst-Shark.jpg",
-       "width": 389,
-       "height": 255,
-       "license": "Fair use",
-       "license_url": "",
-       "author": "Damien Hirst"
       },
       {
        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Sensation_Young_British_Artists_from_the_Saatchi_Collection_at_the_Brooklyn_Museum_14.jpg/500px-Sensation_Young_British_Artists_from_the_Saatchi_Collection_at_the_Brooklyn_Museum_14.jpg",
@@ -9467,17 +9386,6 @@ window.BOOK = {
        "author": "MoMA",
        "caption": "MoMA 藏",
        "caption_en": "Museum of Modern Art, New York"
-      },
-      {
-       "thumb": "https://upload.wikimedia.org/wikipedia/en/d/dd/The_Persistence_of_Memory.jpg",
-       "thumb2x": null,
-       "full": "https://upload.wikimedia.org/wikipedia/en/d/dd/The_Persistence_of_Memory.jpg",
-       "page": "https://en.wikipedia.org/wiki/File:The_Persistence_of_Memory.jpg",
-       "width": 371,
-       "height": 268,
-       "license": "Fair use",
-       "license_url": "",
-       "author": "Salvador Dalí (1904-1989)"
       }
      ]
     },
@@ -10009,17 +9917,6 @@ window.BOOK = {
        "author": "Tate",
        "caption": "泰特藏",
        "caption_en": "Tate"
-      },
-      {
-       "thumb": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/1c/Forest_and_Dove.jpg/500px-Forest_and_Dove.jpg",
-       "thumb2x": "https://upload.wikimedia.org/wikipedia/en/1/1c/Forest_and_Dove.jpg",
-       "full": "https://upload.wikimedia.org/wikipedia/en/1/1c/Forest_and_Dove.jpg",
-       "page": "https://en.wikipedia.org/wiki/File:Forest_and_Dove.jpg",
-       "width": 577,
-       "height": 735,
-       "license": "PD",
-       "license_url": "",
-       "author": "Max Ernst"
       }
      ]
     },
@@ -10256,17 +10153,6 @@ window.BOOK = {
        "author": "MoMA",
        "caption": "MoMA 藏",
        "caption_en": "Museum of Modern Art, New York"
-      },
-      {
-       "thumb": "https://upload.wikimedia.org/wikipedia/en/5/5d/Meret_Oppenheim._Object._Paris%2C_1936_-MoMA.png",
-       "thumb2x": null,
-       "full": "https://upload.wikimedia.org/wikipedia/en/5/5d/Meret_Oppenheim._Object._Paris%2C_1936_-MoMA.png",
-       "page": "https://en.wikipedia.org/wiki/File:Meret_Oppenheim._Object._Paris,_1936_-MoMA.png",
-       "width": 392,
-       "height": 254,
-       "license": "Fair use",
-       "license_url": "",
-       "author": "Meret Oppenheim"
       }
      ]
     },
@@ -10362,17 +10248,6 @@ window.BOOK = {
        "author": "Centre Pompidou",
        "caption": "蓬皮杜中心藏",
        "caption_en": "Centre Pompidou, Paris"
-      },
-      {
-       "thumb": "https://upload.wikimedia.org/wikipedia/en/2/21/The_Frame_%28Frida_Kahlo_painting%29.jpg",
-       "thumb2x": null,
-       "full": "https://upload.wikimedia.org/wikipedia/en/2/21/The_Frame_%28Frida_Kahlo_painting%29.jpg",
-       "page": "https://en.wikipedia.org/wiki/File:The_Frame_(Frida_Kahlo_painting).jpg",
-       "width": 272,
-       "height": 365,
-       "license": "PD",
-       "license_url": "",
-       "author": "Frida Kahlo"
       }
      ]
     },
@@ -11167,8 +11042,8 @@ window.BOOK = {
      "medium": "布面油彩、磁漆和炭笔",
      "medium_en": "Oil, enamel and charcoal on canvas",
      "quote": "当我们面对《女人1》（1950—1952）中那位饥饿的食人者（彩图22）时，不禁露齿一笑。",
-     "note": "德·库宁画了一年半后一度放弃，把它收了起来；后来在艺术史家迈耶·夏皮罗的劝说下才重新拿出来完成。藏纽约现代艺术博物馆（书末附录同）。维基上只有一张小图。",
-     "note_en": "After a year and a half de Kooning gave up on it and put it away. He took it out and finished it after the art historian Meyer Schapiro urged him to. Museum of Modern Art, New York, as the book's appendix says. Only a small image is available on Wikipedia.",
+     "note": "德·库宁画了一年半后一度放弃，把它收了起来；后来在艺术史家迈耶·夏皮罗的劝说下才重新拿出来完成。藏纽约现代艺术博物馆（书末附录同）。",
+     "note_en": "After a year and a half de Kooning gave up on it and put it away. He took it out and finished it after the art historian Meyer Schapiro urged him to. Museum of Modern Art, New York, as the book's appendix says.",
      "links": [
       {
        "label": "Wikipedia",
@@ -11189,17 +11064,6 @@ window.BOOK = {
        "author": "MoMA",
        "caption": "MoMA 藏",
        "caption_en": "Museum of Modern Art, New York"
-      },
-      {
-       "thumb": "https://upload.wikimedia.org/wikipedia/en/2/2a/Woman_I-Willem_de_Kooning.jpg",
-       "thumb2x": null,
-       "full": "https://upload.wikimedia.org/wikipedia/en/2/2a/Woman_I-Willem_de_Kooning.jpg",
-       "page": "https://en.wikipedia.org/wiki/File:Woman_I-Willem_de_Kooning.jpg",
-       "width": 276,
-       "height": 361,
-       "license": "Fair use",
-       "license_url": "",
-       "author": "Willem de Kooning"
       }
      ],
      "plate_en": 22
@@ -11251,8 +11115,8 @@ window.BOOK = {
      "medium": "布面油画，遮蔽胶带上油彩",
      "medium_en": "Oil on canvas and oil on masking tape",
      "quote": "43岁生日那天，在创作《太一1》（1948）的时候，他突破的时机到来了。",
-     "note": "纽曼的第一幅“拉链”画，只有约 69 × 41 厘米。中间那道橙红色的线就画在没揭掉的遮蔽胶带上。藏纽约现代艺术博物馆（书末附录同）。维基上只有一张小图。",
-     "note_en": "Newman's first “zip” painting, only about 69 × 41 cm. The orange-red stripe is painted over the masking tape he never pulled off. Museum of Modern Art, New York, as the book's appendix says. Only a small image is available on Wikipedia.",
+     "note": "纽曼的第一幅“拉链”画，只有约 69 × 41 厘米。中间那道橙红色的线就画在没揭掉的遮蔽胶带上。藏纽约现代艺术博物馆（书末附录同）。",
+     "note_en": "Newman's first “zip” painting, only about 69 × 41 cm. The orange-red stripe is painted over the masking tape he never pulled off. Museum of Modern Art, New York, as the book's appendix says.",
      "links": [
       {
        "label": "Wikipedia（艺术家）",
@@ -11273,17 +11137,6 @@ window.BOOK = {
        "author": "MoMA",
        "caption": "MoMA 藏",
        "caption_en": "Museum of Modern Art, New York"
-      },
-      {
-       "thumb": "https://upload.wikimedia.org/wikipedia/en/2/29/Newman-Onement_1.jpg",
-       "thumb2x": null,
-       "full": "https://upload.wikimedia.org/wikipedia/en/2/29/Newman-Onement_1.jpg",
-       "page": "https://en.wikipedia.org/wiki/File:Newman-Onement_1.jpg",
-       "width": 242,
-       "height": 410,
-       "license": "Fair use",
-       "license_url": "",
-       "author": "Barnett Newman"
       }
      ]
     },
@@ -11298,8 +11151,8 @@ window.BOOK = {
      "medium": "布面油画，约 2.4 × 5.4 米",
      "medium_en": "Oil on canvas, about 2.4 × 5.4 m",
      "quote": "《人，英勇而崇高》（1950—1951）于1951年在贝蒂·帕森斯画廊举办的展览上展出。",
-     "note": "藏纽约现代艺术博物馆。维基上只有一张小图。",
-     "note_en": "Museum of Modern Art, New York. Only a small image is available on Wikipedia.",
+     "note": "藏纽约现代艺术博物馆。",
+     "note_en": "Museum of Modern Art, New York.",
      "links": [
       {
        "label": "Wikipedia",
@@ -11320,17 +11173,6 @@ window.BOOK = {
        "author": "MoMA",
        "caption": "MoMA 藏",
        "caption_en": "Museum of Modern Art, New York"
-      },
-      {
-       "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Vir_Heroicus_Sublimis_-_Barnett_Newnan_1951_MOMA.png",
-       "thumb2x": null,
-       "full": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Vir_Heroicus_Sublimis_-_Barnett_Newnan_1951_MOMA.png",
-       "page": "https://commons.wikimedia.org/wiki/File:Vir_Heroicus_Sublimis_-_Barnett_Newnan_1951_MOMA.png",
-       "width": 450,
-       "height": 202,
-       "license": "CC BY-SA 2.0",
-       "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-       "author": "Jp1008 (Wikimedia Commons)"
       }
      ]
     },
@@ -11445,19 +11287,6 @@ window.BOOK = {
        "author": "Tate",
        "caption": "壁画之一《黑底上的栗色》（1959），泰特藏",
        "caption_en": "Black on Maroon (1959), one of the murals, Tate"
-      },
-      {
-       "thumb": "https://upload.wikimedia.org/wikipedia/en/b/b9/Seagram_murals.png",
-       "thumb2x": null,
-       "full": "https://upload.wikimedia.org/wikipedia/en/b/b9/Seagram_murals.png",
-       "page": "https://en.wikipedia.org/wiki/File:Seagram_murals.png",
-       "width": 422,
-       "height": 236,
-       "license": "Fair use",
-       "license_url": "",
-       "author": "Mark Rothko",
-       "caption": "泰特现代美术馆的罗斯科展室",
-       "caption_en": "The Rothko room at Tate Modern"
       },
       {
        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/A_galley_of_paintings_by_Mark_Rothko%2C_Tate_Modern.jpg/500px-A_galley_of_paintings_by_Mark_Rothko%2C_Tate_Modern.jpg",
@@ -11655,8 +11484,8 @@ window.BOOK = {
      "medium": "拼贴：印刷品裱于卡纸，35.9 × 23.8 厘米",
      "medium_en": "Collage: printed paper on card, 35.9 × 23.8 cm",
      "quote": "就在这一年，他制作了《我是一个有钱人的玩物》（1947，图26）",
-     "note": "藏于伦敦泰特美术馆。烟雾里那个红色的“POP!”是这个词很早被用在艺术里的例子。维基上只有一张较小的图片。",
-     "note_en": "In Tate, London. The red “POP!” in the gun smoke is a very early use of the word in art. Only a small image is available on Wikipedia.",
+     "note": "藏于伦敦泰特美术馆。烟雾里那个红色的“POP!”是这个词很早被用在艺术里的例子。",
+     "note_en": "In Tate, London. The red “POP!” in the gun smoke is a very early use of the word in art.",
      "links": [
       {
        "label": "Tate 藏品页",
@@ -11682,17 +11511,6 @@ window.BOOK = {
        "author": "Tate",
        "caption": "泰特藏",
        "caption_en": "Tate"
-      },
-      {
-       "thumb": "https://upload.wikimedia.org/wikipedia/en/d/d0/I_was_a_Rich_Man%27s_Plaything_1947.jpg",
-       "thumb2x": null,
-       "full": "https://upload.wikimedia.org/wikipedia/en/d/d0/I_was_a_Rich_Man%27s_Plaything_1947.jpg",
-       "page": "https://en.wikipedia.org/wiki/File:I_was_a_Rich_Man%27s_Plaything_1947.jpg",
-       "width": 259,
-       "height": 385,
-       "license": "Fair use",
-       "license_url": "",
-       "author": "Eduardo Paolozzi"
       }
      ],
      "fig_en": 27,
@@ -11810,8 +11628,8 @@ window.BOOK = {
      "medium": "胶合板上布面蜡画、油彩与拼贴，107.3 × 153.8 厘米",
      "medium_en": "Encaustic, oil and collage on fabric mounted on plywood, 107.3 × 153.8 cm",
      "quote": "琼斯著名的早期绘画《旗》（1954—1955）的主题——美国国旗所具有的无处不在的日常性质，在很大程度上要归功于杜尚。",
-     "note": "藏于纽约现代艺术博物馆。维基上只有较小的图片。第二张是局部，可见蜡层下面的报纸碎片，正是书中说的“走近仔细看看”才能看到的东西。",
-     "note_en": "In The Museum of Modern Art, New York. Only small images are available on Wikipedia. The second image is a detail, with the scraps of newspaper under the wax that the book says you see only up close.",
+     "note": "藏于纽约现代艺术博物馆。放大图片可以看到蜡层下面的报纸碎片，正是书中说的“走近仔细看看”才能看到的东西。",
+     "note_en": "In The Museum of Modern Art, New York. Zoom in to see the scraps of newspaper under the wax, which the book says you see only up close.",
      "links": [
       {
        "label": "Wikipedia",
@@ -11832,30 +11650,6 @@ window.BOOK = {
        "author": "MoMA",
        "caption": "MoMA 藏",
        "caption_en": "Museum of Modern Art, New York"
-      },
-      {
-       "thumb": "https://upload.wikimedia.org/wikipedia/en/6/6b/Jasper_Johns%27s_%27Flag%27%2C_Encaustic%2C_oil_and_collage_on_fabric_mounted_on_plywood%2C1954-55.jpg",
-       "thumb2x": null,
-       "full": "https://upload.wikimedia.org/wikipedia/en/6/6b/Jasper_Johns%27s_%27Flag%27%2C_Encaustic%2C_oil_and_collage_on_fabric_mounted_on_plywood%2C1954-55.jpg",
-       "page": "https://en.wikipedia.org/wiki/File:Jasper_Johns%27s_%27Flag%27,_Encaustic,_oil_and_collage_on_fabric_mounted_on_plywood,1954-55.jpg",
-       "width": 377,
-       "height": 264,
-       "license": "Fair use",
-       "license_url": "",
-       "author": "Jasper Johns"
-      },
-      {
-       "thumb": "https://upload.wikimedia.org/wikipedia/en/d/d5/Jasper_Johns%2C_Flag_%28detail%29.jpg",
-       "thumb2x": null,
-       "full": "https://upload.wikimedia.org/wikipedia/en/d/d5/Jasper_Johns%2C_Flag_%28detail%29.jpg",
-       "page": "https://en.wikipedia.org/wiki/File:Jasper_Johns,_Flag_(detail).jpg",
-       "width": 365,
-       "height": 273,
-       "license": "Fair use",
-       "license_url": "",
-       "author": "Jasper Johns",
-       "caption": "局部",
-       "caption_en": "Detail"
       }
      ]
     },
@@ -12046,6 +11840,19 @@ window.BOOK = {
      ],
      "images": [
       {
+       "thumb": "https://www.moma.org/media/W1siZiIsIjI1NjIyMCJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDUxMng1MTJcdTAwM2UiXV0.jpg?sha=a0c7e814cd1ce31d",
+       "thumb2x": "https://www.moma.org/media/W1siZiIsIjI1NjIyMCJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDEwMjR4MTAyNFx1MDAzZSJdXQ.jpg?sha=990bb0746af2a1bf",
+       "full": "https://www.moma.org/media/W1siZiIsIjI1NjIyMCJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDIwMDB4MjAwMFx1MDAzZSJdXQ.jpg?sha=8814cce5b43d881c",
+       "page": "https://www.moma.org/collection/works/163616",
+       "width": 1578,
+       "height": 2000,
+       "license": "Image © MoMA",
+       "license_url": "https://www.moma.org/collection/works/163616",
+       "author": "MoMA",
+       "caption": "比例记谱版乐谱，1952/1953，MoMA 藏",
+       "caption_en": "Score in proportional notation, 1952/1953, Museum of Modern Art"
+      },
+      {
        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/4%2733%27_%28John_Cage%29_Original_Cover.webp/500px-4%2733%27_%28John_Cage%29_Original_Cover.webp",
        "thumb2x": "https://upload.wikimedia.org/wikipedia/commons/8/89/4%2733%27_%28John_Cage%29_Original_Cover.webp",
        "full": "https://upload.wikimedia.org/wikipedia/commons/8/89/4%2733%27_%28John_Cage%29_Original_Cover.webp",
@@ -12129,17 +11936,6 @@ window.BOOK = {
        "caption_en": "The 1991 work, image from White Cube"
       },
       {
-       "thumb": "https://upload.wikimedia.org/wikipedia/en/3/38/Hirst-Shark.jpg",
-       "thumb2x": null,
-       "full": "https://upload.wikimedia.org/wikipedia/en/3/38/Hirst-Shark.jpg",
-       "page": "https://en.wikipedia.org/wiki/File:Hirst-Shark.jpg",
-       "width": 389,
-       "height": 255,
-       "license": "Fair use",
-       "license_url": "",
-       "author": "Damien Hirst"
-      },
-      {
        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Sensation_Young_British_Artists_from_the_Saatchi_Collection_at_the_Brooklyn_Museum_14.jpg/500px-Sensation_Young_British_Artists_from_the_Saatchi_Collection_at_the_Brooklyn_Museum_14.jpg",
        "thumb2x": "https://upload.wikimedia.org/wikipedia/commons/4/46/Sensation_Young_British_Artists_from_the_Saatchi_Collection_at_the_Brooklyn_Museum_14.jpg",
        "full": "https://upload.wikimedia.org/wikipedia/commons/4/46/Sensation_Young_British_Artists_from_the_Saatchi_Collection_at_the_Brooklyn_Museum_14.jpg",
@@ -12165,8 +11961,8 @@ window.BOOK = {
      "medium": "装置：床垫、床单、枕头及杂物",
      "medium_en": "Installation: mattress, linens, pillows and objects",
      "quote": "一只填塞表皮而成的山羊标本，催生了腌制的鲨鱼和乱糟糟的床铺",
-     "note": "书中只说“乱糟糟的床铺”，指的是这件作品。2014 年被私人买下，现长期借给泰特美术馆。维基上只有一张较小的图片。",
-     "note_en": "The book only says “unmade bed”; it means this work. A private buyer bought it in 2014 and lent it long-term to Tate. Only a small image is available on Wikipedia.",
+     "note": "书中只说“乱糟糟的床铺”，指的是这件作品。2014 年被私人买下，现长期借给泰特美术馆。",
+     "note_en": "The book only says “unmade bed”; it means this work. A private buyer bought it in 2014 and lent it long-term to Tate.",
      "links": [
       {
        "label": "Wikipedia",
@@ -12187,17 +11983,6 @@ window.BOOK = {
        "author": "Tate",
        "caption": "泰特藏（借展）",
        "caption_en": "Tate (on loan)"
-      },
-      {
-       "thumb": "https://upload.wikimedia.org/wikipedia/en/9/9d/Emin-My-Bed.jpg",
-       "thumb2x": null,
-       "full": "https://upload.wikimedia.org/wikipedia/en/9/9d/Emin-My-Bed.jpg",
-       "page": "https://en.wikipedia.org/wiki/File:Emin-My-Bed.jpg",
-       "width": 372,
-       "height": 267,
-       "license": "Fair use",
-       "license_url": "",
-       "author": ""
       }
      ]
     },
@@ -12539,8 +12324,8 @@ window.BOOK = {
      "medium": "两联布面丙烯与油彩，172.7 × 406.4 厘米",
      "medium_en": "Acrylic and oil on two canvases, 172.7 × 406.4 cm",
      "quote": "利希滕斯坦的绘画（见彩图26）与抽象表现主义相距甚远。",
-     "note": "书中正文没有点出作品名，只用了彩图 26 作例子。原画藏于伦敦泰特美术馆。维基上只有一张较小的图片。",
-     "note_en": "The text does not name the painting; it points to colour plate 26 as an example. In Tate, London. Only a small image is available on Wikipedia.",
+     "note": "书中正文没有点出作品名，只用了彩图 26 作例子。原画藏于伦敦泰特美术馆。",
+     "note_en": "The text does not name the painting; it points to colour plate 26 as an example. In Tate, London.",
      "links": [
       {
        "label": "Tate 藏品页",
@@ -12566,17 +12351,6 @@ window.BOOK = {
        "author": "Tate",
        "caption": "泰特藏",
        "caption_en": "Tate"
-      },
-      {
-       "thumb": "https://upload.wikimedia.org/wikipedia/en/b/b7/Roy_Lichtenstein_Whaam.jpg",
-       "thumb2x": null,
-       "full": "https://upload.wikimedia.org/wikipedia/en/b/b7/Roy_Lichtenstein_Whaam.jpg",
-       "page": "https://en.wikipedia.org/wiki/File:Roy_Lichtenstein_Whaam.jpg",
-       "width": 485,
-       "height": 206,
-       "license": "Fair use",
-       "license_url": "",
-       "author": "Roy Lichtenstein"
       }
      ],
      "plate_en": 26
@@ -13884,19 +13658,6 @@ window.BOOK = {
        "author": "MoMA",
        "caption": "系列代表：《峡谷》，1959，MoMA 藏",
        "caption_en": "Representative: Canyon, 1959, Museum of Modern Art"
-      },
-      {
-       "thumb": "https://upload.wikimedia.org/wikipedia/en/7/74/Robert_Rauschenberg%27s_%27Canyon%27%2C_1959.jpg",
-       "thumb2x": null,
-       "full": "https://upload.wikimedia.org/wikipedia/en/7/74/Robert_Rauschenberg%27s_%27Canyon%27%2C_1959.jpg",
-       "page": "https://en.wikipedia.org/wiki/File:Robert_Rauschenberg%27s_%27Canyon%27,_1959.jpg",
-       "width": 311,
-       "height": 321,
-       "license": "PD",
-       "license_url": "",
-       "author": "Robert Rauschenberg",
-       "caption": "《峡谷》，1959，纽约现代艺术博物馆",
-       "caption_en": "Canyon, 1959, Museum of Modern Art, New York"
       }
      ]
     },
@@ -13911,8 +13672,8 @@ window.BOOK = {
      "medium": "蜡画颜料、油彩、拼贴",
      "medium_en": "Encaustic, oil and collage",
      "quote": "一同展出的还有劳申伯格的“混合体”和贾斯培·琼斯的《目标与旗帜》（它曾给过斯特拉灵感）和几位其他艺术家的作品。",
-     "note": "书中泛指琼斯画的靶子和美国国旗系列，没有点出具体哪件。这里以纽约现代艺术博物馆藏的《旗》（1954—1955）为代表，书末附录列的就是这件。维基上只有小图。",
-     "note_en": "The book means Johns's targets and American flags in general and names none. The image shows Flag (1954–55), Museum of Modern Art, New York, the one the book's appendix lists. Wikipedia has only a small image.",
+     "note": "书中泛指琼斯画的靶子和美国国旗系列，没有点出具体哪件。这里以纽约现代艺术博物馆藏的《旗》（1954—1955）为代表，书末附录列的就是这件。",
+     "note_en": "The book means Johns's targets and American flags in general and names none. The image shows Flag (1954–55), Museum of Modern Art, New York, the one the book's appendix lists.",
      "links": [
       {
        "label": "Wikipedia（旗）",
@@ -13946,19 +13707,6 @@ window.BOOK = {
        "author": "MoMA",
        "caption": "《旗》，1954–55，MoMA 藏",
        "caption_en": "Flag, 1954–55, Museum of Modern Art"
-      },
-      {
-       "thumb": "https://upload.wikimedia.org/wikipedia/en/6/6b/Jasper_Johns%27s_%27Flag%27%2C_Encaustic%2C_oil_and_collage_on_fabric_mounted_on_plywood%2C1954-55.jpg",
-       "thumb2x": null,
-       "full": "https://upload.wikimedia.org/wikipedia/en/6/6b/Jasper_Johns%27s_%27Flag%27%2C_Encaustic%2C_oil_and_collage_on_fabric_mounted_on_plywood%2C1954-55.jpg",
-       "page": "https://en.wikipedia.org/wiki/File:Jasper_Johns%27s_%27Flag%27,_Encaustic,_oil_and_collage_on_fabric_mounted_on_plywood,1954-55.jpg",
-       "width": 377,
-       "height": 264,
-       "license": "Fair use",
-       "license_url": "",
-       "author": "Jasper Johns",
-       "caption": "《旗》，1954—1955，纽约现代艺术博物馆",
-       "caption_en": "Flag, 1954–55, Museum of Modern Art, New York"
       }
      ]
     },
@@ -14084,8 +13832,8 @@ window.BOOK = {
      "medium": "144 块镁板，每块 30 × 30 厘米，铺成 12 × 12 的正方形",
      "medium_en": "144 magnesium plates, each 12 × 12 in, laid in a square of 12 by 12",
      "quote": "以《144块镁方砖》（1969）为例，其中共有12行、每行12块方形镁砖（他还制作了分别为铝、铜、铅、钢、锌共五种版本的砖块），共有144块。",
-     "note": "参观者可以在上面行走。藏于伦敦泰特美术馆，书末附录同。维基上只有小图。",
-     "note_en": "Visitors may walk on it. Tate, London, as the book's appendix also lists. Wikipedia has only a small image.",
+     "note": "参观者可以在上面行走。藏于伦敦泰特美术馆，书末附录同。",
+     "note_en": "Visitors may walk on it. Tate, London, as the book's appendix also lists.",
      "links": [
       {
        "label": "Tate 藏品页",
@@ -14111,17 +13859,6 @@ window.BOOK = {
        "author": "Tate",
        "caption": "泰特藏",
        "caption_en": "Tate"
-      },
-      {
-       "thumb": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/c0/Carl_Andre_144_Magnesium_Square_144_thin_magnesium_plates_measuring_144_by_144_inches.jpg/500px-Carl_Andre_144_Magnesium_Square_144_thin_magnesium_plates_measuring_144_by_144_inches.jpg",
-       "thumb2x": "https://upload.wikimedia.org/wikipedia/en/c/c0/Carl_Andre_144_Magnesium_Square_144_thin_magnesium_plates_measuring_144_by_144_inches.jpg",
-       "full": "https://upload.wikimedia.org/wikipedia/en/c/c0/Carl_Andre_144_Magnesium_Square_144_thin_magnesium_plates_measuring_144_by_144_inches.jpg",
-       "page": "https://en.wikipedia.org/wiki/File:Carl_Andre_144_Magnesium_Square_144_thin_magnesium_plates_measuring_144_by_144_inches.jpg",
-       "width": 571,
-       "height": 175,
-       "license": "Fair use",
-       "license_url": "",
-       "author": "Carl Andre"
       }
      ]
     },
@@ -14471,8 +14208,8 @@ window.BOOK = {
      "medium": "黑白照片（明胶银盐）",
      "medium_en": "Gelatin silver print",
      "quote": "辛迪·舍曼（1954年出生）凭借《无题电影剧照》（1977—1980）系列（图30），成为后现代戏仿与扮演艺术的早期代表。",
-     "note": "书中图 30 是《无题电影剧照》系列（1977—1980）中的一幅，代表整个系列：舍曼戴着帽子，站在城市楼群前。全套藏于纽约现代艺术博物馆。书中说麦当娜赞助的是舍曼“1977 年”在现代艺术博物馆的展览，实际应是 1997 年的《无题电影剧照》全套展。维基上只有一张低分辨率图片。",
-     "note_en": "The book's figure 30 is one picture from the Untitled Film Stills series (1977–80) and stands for the whole series: Sherman in a hat, in front of city buildings. The Museum of Modern Art, New York, holds the complete set. The book says Madonna sponsored Sherman's “1977” MoMA show; it was the 1997 show of the complete Untitled Film Stills. Wikipedia has only a low-resolution image.",
+     "note": "书中图 30 是《无题电影剧照》系列（1977—1980）中的一幅，代表整个系列：舍曼戴着帽子，站在城市楼群前。全套藏于纽约现代艺术博物馆。书中说麦当娜赞助的是舍曼“1977 年”在现代艺术博物馆的展览，实际应是 1997 年的《无题电影剧照》全套展。",
+     "note_en": "The book's figure 30 is one picture from the Untitled Film Stills series (1977–80) and stands for the whole series: Sherman in a hat, in front of city buildings. The Museum of Modern Art, New York, holds the complete set. The book says Madonna sponsored Sherman's “1977” MoMA show; it was the 1997 show of the complete Untitled Film Stills.",
      "links": [
       {
        "label": "Wikipedia",
@@ -14493,17 +14230,6 @@ window.BOOK = {
        "author": "MoMA",
        "caption": "MoMA 藏",
        "caption_en": "Museum of Modern Art, New York"
-      },
-      {
-       "thumb": "https://upload.wikimedia.org/wikipedia/en/7/79/Untitled_Film_Still_21_%28Cindy_Sherman_photograph%29.jpg",
-       "thumb2x": null,
-       "full": "https://upload.wikimedia.org/wikipedia/en/7/79/Untitled_Film_Still_21_%28Cindy_Sherman_photograph%29.jpg",
-       "page": "https://en.wikipedia.org/wiki/File:Untitled_Film_Still_21_(Cindy_Sherman_photograph).jpg",
-       "width": 350,
-       "height": 279,
-       "license": "Fair use",
-       "license_url": "",
-       "author": "Cindy Sherman"
       }
      ],
      "fig_en": 31,
@@ -15395,17 +15121,6 @@ window.BOOK = {
        "caption_en": "The 1991 work, image from White Cube"
       },
       {
-       "thumb": "https://upload.wikimedia.org/wikipedia/en/3/38/Hirst-Shark.jpg",
-       "thumb2x": null,
-       "full": "https://upload.wikimedia.org/wikipedia/en/3/38/Hirst-Shark.jpg",
-       "page": "https://en.wikipedia.org/wiki/File:Hirst-Shark.jpg",
-       "width": 389,
-       "height": 255,
-       "license": "Fair use",
-       "license_url": "",
-       "author": "Damien Hirst"
-      },
-      {
        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Sensation_Young_British_Artists_from_the_Saatchi_Collection_at_the_Brooklyn_Museum_2.jpg/500px-Sensation_Young_British_Artists_from_the_Saatchi_Collection_at_the_Brooklyn_Museum_2.jpg",
        "thumb2x": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Sensation_Young_British_Artists_from_the_Saatchi_Collection_at_the_Brooklyn_Museum_2.jpg",
        "full": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Sensation_Young_British_Artists_from_the_Saatchi_Collection_at_the_Brooklyn_Museum_2.jpg",
@@ -15822,17 +15537,6 @@ window.BOOK = {
        "author": "Tate",
        "caption": "泰特藏（借展）",
        "caption_en": "Tate (on loan)"
-      },
-      {
-       "thumb": "https://upload.wikimedia.org/wikipedia/en/9/9d/Emin-My-Bed.jpg",
-       "thumb2x": null,
-       "full": "https://upload.wikimedia.org/wikipedia/en/9/9d/Emin-My-Bed.jpg",
-       "page": "https://en.wikipedia.org/wiki/File:Emin-My-Bed.jpg",
-       "width": 372,
-       "height": 267,
-       "license": "Fair use",
-       "license_url": "",
-       "author": "Tracey Emin"
       }
      ]
     },
