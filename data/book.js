@@ -4584,14 +4584,31 @@ window.BOOK = {
      "note_en": "Often called the first Cubist collage.",
      "links": [
       {
+       "label": "巴黎毕加索美术馆",
+       "label_en": "Musée national Picasso-Paris",
+       "url": "https://www.museepicassoparis.fr/fr/chefs-d-oeuvre/nature-morte-a-la-chaise-cannee/"
+      },
+      {
        "label": "Wikipedia",
        "label_en": "Wikipedia",
        "url": "https://en.wikipedia.org/wiki/Still_Life_with_Chair_Caning"
       }
      ],
-     "images": [],
-     "no_image": "仍受版权保护，维基百科和 Commons 上都没有图片",
-     "no_image_en": "Still in copyright; no image on Wikipedia or Commons"
+     "images": [
+      {
+       "thumb": "https://www.museepicassoparis.fr/wp-content/uploads/2026/05/nature-morte-a-la-chaise-canee-HD-OK.jpg",
+       "thumb2x": null,
+       "full": "https://www.museepicassoparis.fr/wp-content/uploads/2026/05/nature-morte-a-la-chaise-canee-HD-OK.jpg",
+       "page": "https://www.museepicassoparis.fr/fr/chefs-d-oeuvre/nature-morte-a-la-chaise-cannee/",
+       "width": 700,
+       "height": 560,
+       "license": "© Succession Picasso / Musée national Picasso-Paris",
+       "license_url": "https://www.museepicassoparis.fr/fr/chefs-d-oeuvre/nature-morte-a-la-chaise-cannee/",
+       "author": "Musée national Picasso-Paris",
+       "caption": "巴黎毕加索美术馆藏（MP36）",
+       "caption_en": "Musée national Picasso-Paris (MP36)"
+      }
+     ]
     },
     {
      "id": "braque-fruit-dish-glass",
