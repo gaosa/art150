@@ -59,6 +59,9 @@ button { font: inherit; color: inherit; }
 .toc a[aria-current="page"] .n, .toc a[aria-current="page"] .c { color: inherit; opacity: .7; }
 .toc .c { font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
 .toc .empty { opacity: .45; }
+.toc-lang { display: none; gap: 6px; padding: 4px 8px 14px; margin-bottom: 8px; border-bottom: 1px solid var(--line); }
+.toc-lang button { flex: 1; border: 1px solid var(--line); background: none; padding: 8px 0; border-radius: 4px; font-size: 14px; cursor: pointer; }
+.toc-lang button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
 
 .main { padding: 32px 36px 80px; min-width: 0; }
 .ch-head { max-width: 900px; margin-bottom: 28px; }
@@ -152,8 +155,13 @@ button { font: inherit; color: inherit; }
   .masthead { padding: 10px 16px; }
   .brand-zh { font-size: 18px; }
   .toc-toggle { display: block; }
+  .lang-toggle { display: none; }
+  .toc-lang { display: flex; }
   .layout { grid-template-columns: 1fr; }
-  .toc { display: none; position: fixed; top: 52px; left: 0; right: 0; bottom: 0; max-height: none; z-index: 6; background: var(--bg); border: 0; }
+  /* The open menu covers the page from the very top; the header sits above it (higher z-index), so
+     its 章节 button stays visible and tappable whatever height the header ends up. */
+  .masthead { z-index: 7; }
+  .toc { display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0; max-height: none; z-index: 6; background: var(--bg); border: 0; padding-top: 76px; }
   .toc.open { display: block; }
   .main { padding: 22px 16px 60px; }
   .ch-title { font-size: 26px; }

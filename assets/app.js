@@ -21,7 +21,7 @@
     zh: {
       htmlLang: "zh-CN",
       brand: "现代艺术 150 年",
-      brandSub: "What Are You Looking At? — 书中作品图录",
+      brandSub: "书中作品图录",
       site: "现代艺术 150 年 · 书中作品图录",
       switchTo: "EN", switchLabel: "Switch to English",
       toc: "章节",
@@ -113,7 +113,9 @@
   const tocToggle = $(".toc-toggle");
   const langToggle = $(".lang-toggle");
   const tocList = el("ol");
-  toc.append(tocList);
+  // On phones the header's language button is hidden, and the chapter menu carries this row instead.
+  const tocLang = el("div", { class: "toc-lang" });
+  toc.append(tocLang, tocList);
 
   function renderChrome() {
     document.documentElement.lang = S.htmlLang;
@@ -124,6 +126,8 @@
     langToggle.textContent = S.switchTo;
     langToggle.setAttribute("aria-label", S.switchLabel);
     langToggle.lang = lang === "zh" ? "en" : "zh-CN";
+    tocLang.replaceChildren(...[["zh", "中文", "zh-CN"], ["en", "English", "en"]].map(([code, label, l]) =>
+      el("button", { type: "button", lang: l, "data-lang": code, "aria-pressed": String(code === lang) }, label)));
     viewer.setAttribute("aria-label", S.viewer);
     for (const [act, [label, title]] of Object.entries(S.buttons)) {
       const b = $(`[data-act="${act}"]`, viewer);
@@ -145,8 +149,20 @@
     const open = toc.classList.toggle("open");
     tocToggle.setAttribute("aria-expanded", String(open));
   });
-  langToggle.addEventListener("click", () => {
-    lang = lang === "zh" ? "en" : "zh";
+  // Picking a chapter closes the menu, including the chapter already shown (its link does not
+  // change the address, so no hashchange arrives to close it).
+  tocList.addEventListener("click", (e) => {
+    if (!e.target.closest("a")) return;
+    toc.classList.remove("open");
+    tocToggle.setAttribute("aria-expanded", "false");
+  });
+  tocLang.addEventListener("click", (e) => {
+    const code = e.target.closest("[data-lang]")?.dataset.lang;
+    if (code && code !== lang) setLang(code);
+  });
+  langToggle.addEventListener("click", () => setLang(lang === "zh" ? "en" : "zh"));
+  function setLang(code) {
+    lang = code;
     S = STR[lang];
     store.set(lang);
     const y = window.scrollY;
@@ -160,7 +176,7 @@
       renderStatus();
       fit();
     }
-  });
+  }
 
   // Where the book prints this work: Chinese 图N in Chinese, English figure or plate in English.
   function bookFigure(art) {
