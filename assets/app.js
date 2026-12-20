@@ -261,6 +261,7 @@
   const stage = $(".stage", viewer);
   const stageImg = $(".stage-img", viewer);
   const info = $(".v-info", viewer);
+  const mini = $(".v-mini", viewer);
   const countEl = $(".v-count", viewer);
   const statusEl = $(".v-status", viewer);
   let pos = -1;            // index into current.items
@@ -325,6 +326,9 @@
   }
 
   function renderInfo(art, img, imgIndex) {
+    // The one-line title shown over the image while the caption panel is hidden.
+    mini.textContent = [S.title(f(art, "title")), f(art, "artist"), f(art, "date")].filter(Boolean).join(" · ");
+    mini.title = S.buttons.info[1];
     const n = art.images.length;
     const caption = f(img, "caption");
     const imgLine = [n > 1 ? S.imgOf(imgIndex + 1, n) : "", caption].filter(Boolean).join(S.captionSep);
