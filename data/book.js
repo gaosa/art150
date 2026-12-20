@@ -5471,9 +5471,14 @@ window.BOOK = {
      "medium": "布面油画，圆形，直径 134 厘米",
      "medium_en": "Oil on canvas, round, 134 cm across",
      "quote": "《共时的圆盘》（1912）将一直启发德国的先锋艺术和更晚些时候的美国抽象表现主义。",
-     "note": "法文名 Le Premier Disque（《第一个圆盘》），常被定年为 1912–13 年，私人收藏。画面被分成四块，同心圆环由不同颜色的弧段拼成，正是书中说的“分成四块的靶子”。维基上只有一张不到 1000 像素的图。",
-     "note_en": "Known in French as Le Premier Disque (The First Disc) and often dated 1912–13; private collection. The canvas is split into quarters, and each ring is built from arcs of different colours: the book's “target” cut into four. The only image on the wikis is under 1000 px.",
+     "note": "法文名 Le Premier Disque（《第一个圆盘》），常被定年为 1912–13 年，私人收藏。画面被分成四块，同心圆环由不同颜色的弧段拼成，正是书中说的“分成四块的靶子”。图片是 1991 年佳士得拍卖图录里的照片，来自特里梅因收藏的档案网站（这件作品曾是特里梅因夫妇的藏品）。",
+     "note_en": "Its French title is Le Premier Disque (The First Disc). It is often dated 1912–13 and is in a private collection. The canvas is split into four, and its rings are made of arcs in different colours: the “target divided into four” the book describes. The image is the photograph from Christie's 1991 sale catalogue, from the Tremaine Collection archive site (the Tremaines once owned the painting).",
      "links": [
+      {
+       "label": "特里梅因收藏",
+       "label_en": "The Tremaine Collection",
+       "url": "https://www.tremainecollection.org/work/900000100"
+      },
       {
        "label": "Wikipedia：德劳内",
        "label_en": "Wikipedia: Robert Delaunay",
@@ -5482,15 +5487,17 @@ window.BOOK = {
      ],
      "images": [
       {
-       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Robert_Delaunay%2C_1913%2C_Premier_Disque%2C_134_cm%2C_52.7_inches%2C_Private_collection.jpg/500px-Robert_Delaunay%2C_1913%2C_Premier_Disque%2C_134_cm%2C_52.7_inches%2C_Private_collection.jpg",
-       "thumb2x": "https://upload.wikimedia.org/wikipedia/commons/6/63/Robert_Delaunay%2C_1913%2C_Premier_Disque%2C_134_cm%2C_52.7_inches%2C_Private_collection.jpg",
-       "full": "https://upload.wikimedia.org/wikipedia/commons/6/63/Robert_Delaunay%2C_1913%2C_Premier_Disque%2C_134_cm%2C_52.7_inches%2C_Private_collection.jpg",
-       "page": "https://commons.wikimedia.org/wiki/File:Robert_Delaunay,_1913,_Premier_Disque,_134_cm,_52.7_inches,_Private_collection.jpg",
-       "width": 893,
-       "height": 900,
-       "license": "Public domain",
-       "license_url": "",
-       "author": "Robert Delaunay"
+       "thumb": "https://cdn.sanity.io/images/k2yjcvn0/production/05d445f619455454a62cca3678596422a909731b-1508x1518.jpg?w=800",
+       "thumb2x": null,
+       "full": "https://cdn.sanity.io/images/k2yjcvn0/production/05d445f619455454a62cca3678596422a909731b-1508x1518.jpg",
+       "page": "https://www.tremainecollection.org/work/900000100",
+       "width": 1508,
+       "height": 1518,
+       "license": "© 1991 Christie's Images Limited",
+       "license_url": "https://www.tremainecollection.org/work/900000100",
+       "author": "Christie's Images / Tremaine Collection",
+       "caption": "1991 年佳士得拍卖图录照片",
+       "caption_en": "Photograph from Christie's 1991 sale catalogue"
       }
      ]
     },
@@ -6019,19 +6026,28 @@ window.BOOK = {
      "medium": "木板油画",
      "medium_en": "Oil on wood",
      "quote": "他创作了一幅名为《奶牛与小提琴》（1913）的“宣言绘画”。",
-     "note": "藏于圣彼得堡俄罗斯国立博物馆。维基上只有一张较小的图片。",
-     "note_en": "In the State Russian Museum, St Petersburg. Only a small image is available on Wikimedia.",
+     "note": "藏于圣彼得堡俄罗斯国立博物馆。",
+     "note_en": "In the State Russian Museum, St Petersburg.",
      "images": [
       {
-       "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Cow_and_Fiddle%2C_by_Kazimir_Malevich.jpg",
+       "thumb": "https://rusmuseumvrm.ru/data/collections/painting/19_20/zhb_1550/20687_mainfoto_01.jpg",
        "thumb2x": null,
-       "full": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Cow_and_Fiddle%2C_by_Kazimir_Malevich.jpg",
-       "page": "https://commons.wikimedia.org/wiki/File:Cow_and_Fiddle,_by_Kazimir_Malevich.jpg",
-       "width": 377,
-       "height": 700,
-       "license": "Public domain",
-       "license_url": "",
-       "author": "Kazimir Malevich"
+       "full": "https://rusmuseumvrm.ru/data/collections/painting/19_20/zhb_1550/20687_mainfoto_01.jpg",
+       "page": "https://rusmuseumvrm.ru/data/collections/painting/19_20/zhb_1550/index.php?lang=en",
+       "width": 620,
+       "height": 1200,
+       "license": "© State Russian Museum",
+       "license_url": "https://rusmuseumvrm.ru/data/collections/painting/19_20/zhb_1550/index.php?lang=en",
+       "author": "State Russian Museum",
+       "caption": "俄罗斯国立博物馆藏（ЖБ-1550）",
+       "caption_en": "State Russian Museum (ZhB-1550)"
+      }
+     ],
+     "links": [
+      {
+       "label": "俄罗斯国立博物馆",
+       "label_en": "State Russian Museum",
+       "url": "https://rusmuseumvrm.ru/data/collections/painting/19_20/zhb_1550/index.php?lang=en"
       }
      ]
     },
@@ -6831,18 +6847,61 @@ window.BOOK = {
      "medium": "布面油画，三联画",
      "medium_en": "Oil on canvas, triptych",
      "quote": "罗琴科展出了一组三联画《纯红、纯蓝和纯黄》（1921），它们统称为《最后的画》或《绘画之死》。",
-     "note": "在莫斯科“5×5=25”展上首次展出。书末附录把它列在纽约现代艺术博物馆。",
-     "note_en": "First shown at the 5×5=25 exhibition in Moscow. The book's appendix lists it at the Museum of Modern Art, New York.",
+     "note": "在莫斯科“5×5=25”展上首次展出。三块画板各 62.5 × 52.5 厘米，现藏莫斯科罗琴科与斯捷潘诺娃档案馆；书末附录把它列在纽约现代艺术博物馆，大概是因为它出现在 MoMA 1998 年的罗琴科回顾展上。仍受版权保护，图片来自那次展览的网站，只有很小的图。蓝色那块在这张照片里暗得几乎像黑色。",
+     "note_en": "First shown at the 5×5=25 exhibition in Moscow. Each of the three panels is 62.5 × 52.5 cm, and they belong to the A. Rodchenko and V. Stepanova Archive, Moscow. The book's appendix lists the Museum of Modern Art, New York, probably because the work was in MoMA's 1998 Rodchenko retrospective. It is still in copyright; the images come from that exhibition's website and are very small. The blue panel looks almost black in this photograph.",
      "links": [
+      {
+       "label": "MoMA 1998 年罗琴科展",
+       "label_en": "MoMA's 1998 Rodchenko exhibition",
+       "url": "https://www.moma.org/interactives/exhibitions/1998/rodchenko/texts/death_of_painting_jpg.html"
+      },
       {
        "label": "Wikipedia：单色绘画",
        "label_en": "Wikipedia: Monochrome painting",
        "url": "https://en.wikipedia.org/wiki/Monochrome_painting"
       }
      ],
-     "images": [],
-     "no_image": "仍受版权保护，维基上没有图片",
-     "no_image_en": "Still in copyright; no image on Wikipedia or Commons"
+     "images": [
+      {
+       "thumb": "https://www.moma.org/interactives/exhibitions/1998/rodchenko/images/death_1_lg.jpg",
+       "thumb2x": null,
+       "full": "https://www.moma.org/interactives/exhibitions/1998/rodchenko/images/death_1_lg.jpg",
+       "page": "https://www.moma.org/interactives/exhibitions/1998/rodchenko/texts/death_of_painting_jpg.html",
+       "width": 166,
+       "height": 197,
+       "license": "© A. Rodchenko and V. Stepanova Archive",
+       "license_url": "https://www.moma.org/interactives/exhibitions/1998/rodchenko/texts/death_of_painting_jpg.html",
+       "author": "The Museum of Modern Art",
+       "caption": "《纯红》",
+       "caption_en": "Pure Red Color"
+      },
+      {
+       "thumb": "https://www.moma.org/interactives/exhibitions/1998/rodchenko/images/death_2_lg.jpg",
+       "thumb2x": null,
+       "full": "https://www.moma.org/interactives/exhibitions/1998/rodchenko/images/death_2_lg.jpg",
+       "page": "https://www.moma.org/interactives/exhibitions/1998/rodchenko/texts/death_of_painting_jpg.html",
+       "width": 166,
+       "height": 197,
+       "license": "© A. Rodchenko and V. Stepanova Archive",
+       "license_url": "https://www.moma.org/interactives/exhibitions/1998/rodchenko/texts/death_of_painting_jpg.html",
+       "author": "The Museum of Modern Art",
+       "caption": "《纯黄》",
+       "caption_en": "Pure Yellow Color"
+      },
+      {
+       "thumb": "https://www.moma.org/interactives/exhibitions/1998/rodchenko/images/death_3_lg.jpg",
+       "thumb2x": null,
+       "full": "https://www.moma.org/interactives/exhibitions/1998/rodchenko/images/death_3_lg.jpg",
+       "page": "https://www.moma.org/interactives/exhibitions/1998/rodchenko/texts/death_of_painting_jpg.html",
+       "width": 166,
+       "height": 197,
+       "license": "© A. Rodchenko and V. Stepanova Archive",
+       "license_url": "https://www.moma.org/interactives/exhibitions/1998/rodchenko/texts/death_of_painting_jpg.html",
+       "author": "The Museum of Modern Art",
+       "caption": "《纯蓝》",
+       "caption_en": "Pure Blue Color"
+      }
+     ]
     },
     {
      "id": "popova-model-of-a-dress",
