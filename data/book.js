@@ -16577,10 +16577,15 @@ window.BOOK = {
      "artist_en": "Takashi Murakami",
      "date": "1997",
      "date_en": "1997",
-     "medium": "玻璃钢、油彩、丙烯、铁",
-     "medium_en": "Fibreglass, oil paint, acrylic and iron",
+     "medium": "着色玻璃钢，188 × 61 × 88.9 厘米，3 件加 2 件艺术家试作",
+     "medium_en": "Painted fibreglass, 188 × 61 × 88.9 cm; edition of 3 plus 2 artist's proofs",
      "quote": "《Ko小姐》（1997）是一个胸部丰满、衣着暴露的女服务生",
      "links": [
+      {
+       "label": "佳士得",
+       "label_en": "Christie's",
+       "url": "https://www.christies.com/en/lot/lot-4101155"
+      },
       {
        "label": "Wikipedia",
        "label_en": "Wikipedia",
@@ -16588,8 +16593,8 @@ window.BOOK = {
       }
      ],
      "images": [],
-     "no_image": "仍受版权保护，维基百科和 Commons 上都没有图片",
-     "no_image_en": "Still in copyright; no image on Wikipedia or Commons"
+     "note": "村上隆做的第一件真人大小的动漫手办式雕塑，原型是游戏里穿女侍应制服的角色。图为 2003 年纽约佳士得拍卖的第 1 件（佳士得记录作于 1996 年），正反两面。",
+     "note_en": "Murakami's first life-size figure in the style of an anime model kit, based on a video-game character in a waitress uniform. The image shows cast 1 of the edition, sold at Christie's New York in 2003 (Christie's dates it 1996), from the front and the back."
     },
     {
      "id": "murakami-hiropon",
