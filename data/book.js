@@ -6990,16 +6990,21 @@ window.BOOK = {
      "id": "kraftwerk-the-man-machine",
      "title": "人机",
      "title_en": "The Man-Machine",
-     "artist": "发电厂乐队（封面：卡尔·克莱菲施）",
-     "artist_en": "Kraftwerk (sleeve by Karl Klefisch)",
+     "artist": "发电厂乐队（封面：卡尔·克莱菲施，摄影：京特·弗勒林）",
+     "artist_en": "Kraftwerk (sleeve by Karl Klefisch, photo by Günther Fröhling)",
      "date": "1978",
      "date_en": "1978",
      "medium": "唱片封面",
      "medium_en": "Album cover",
      "quote": "德国电子音乐先锋“发电厂”乐队的著名专辑《人机》的封面设计，很大程度上就借用了至上主义和构成主义美学。",
-     "note": "唱片的制作名单把封面的灵感归于埃尔·利西茨基。",
-     "note_en": "The album credits name El Lissitzky as the inspiration for the sleeve.",
+     "note": "唱片的制作名单把封面的灵感归于埃尔·利西茨基。纽约现代艺术博物馆收藏了这张封面。",
+     "note_en": "The album credits name El Lissitzky as the inspiration for the sleeve. The Museum of Modern Art, New York, has the sleeve in its collection.",
      "links": [
+      {
+       "label": "MoMA",
+       "label_en": "MoMA",
+       "url": "https://www.moma.org/collection/works/185417"
+      },
       {
        "label": "Wikipedia",
        "label_en": "Wikipedia",
@@ -7008,15 +7013,17 @@ window.BOOK = {
      ],
      "images": [
       {
-       "thumb": "https://upload.wikimedia.org/wikipedia/en/7/7f/Kraftwerk_-_The_Man-Machine.png",
+       "thumb": "https://www.moma.org/media/W1siZiIsIjMwNTQ2MyJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDUxMng1MTJcdTAwM2UiXV0.jpg?sha=1f307759759ed07d",
        "thumb2x": null,
-       "full": "https://upload.wikimedia.org/wikipedia/en/7/7f/Kraftwerk_-_The_Man-Machine.png",
-       "page": "https://en.wikipedia.org/wiki/File:Kraftwerk_-_The_Man-Machine.png",
-       "width": 300,
-       "height": 300,
-       "license": "Fair use",
-       "license_url": "",
-       "author": ""
+       "full": "https://www.moma.org/media/W1siZiIsIjMwNTQ2MyJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDIwMDB4MjAwMFx1MDAzZSJdXQ.jpg?sha=578c89db7ac8be67",
+       "page": "https://www.moma.org/collection/works/185417",
+       "width": 2000,
+       "height": 1969,
+       "license": "© Kraftwerk / The Museum of Modern Art",
+       "license_url": "https://www.moma.org/collection/works/185417",
+       "author": "The Museum of Modern Art",
+       "caption": "MoMA 藏（815.2014）",
+       "caption_en": "The Museum of Modern Art (815.2014)"
       }
      ]
     },
@@ -7467,9 +7474,14 @@ window.BOOK = {
      "medium": "木，未上色",
      "medium_en": "Unpainted wood",
      "quote": "里特费尔德的“扶手椅”（1918）更简洁，不过在艺术史上同样重要。",
-     "note": "红蓝椅的前身，还没有上色。照片就是凡·杜斯伯格登在《风格》上的那张；书中说是“第二期”，实际刊于第 2 卷第 11 期（1919 年 9 月）。原图很小。",
-     "note_en": "The forerunner of the Red-Blue Chair, before it was painted. The photo is the one Van Doesburg printed in De Stijl. The Chinese text calls it the “second issue”; it actually appeared in vol. 2, no. 11 (September 1919). The image is small.",
+     "note": "红蓝椅的前身，还没有上色。第一张是乌得勒支中央博物馆藏的一把未上色版，1919—1923 年间在里特费尔德的作坊做成，山毛榉木和悬铃木。第二张是凡·杜斯伯格登在《风格》上的那张照片；书中说是“第二期”，实际刊于第 2 卷第 11 期（1919 年 9 月），原图很小。",
+     "note_en": "The forerunner of the Red-Blue Chair, before it was painted. The first image is an unpainted example in the Centraal Museum, Utrecht, made in Rietveld's workshop between 1919 and 1923, in beech and plane wood. The second is the photo Van Doesburg printed in De Stijl. The Chinese text calls it the “second issue”; it actually appeared in vol. 2, no. 11 (September 1919). That image is small.",
      "links": [
+      {
+       "label": "乌得勒支中央博物馆",
+       "label_en": "Centraal Museum Utrecht",
+       "url": "https://www.centraalmuseum.nl/en/collection/29854-ongekleurde-lattenleunstoel-gerrit-rietveld"
+      },
       {
        "label": "Wikipedia：红蓝椅",
        "label_en": "Wikipedia: Red and Blue Chair",
@@ -7477,6 +7489,19 @@ window.BOOK = {
       }
      ],
      "images": [
+      {
+       "thumb": "https://cmu.adlibhosting.com/webapiimages/wwwopac.ashx?command=getcontent&server=limited&imageformat=jpg&value=OBJECTEN\\INVENTARISNUMMERS\\gecropt\\29854_03.tif&width=500&height=500",
+       "thumb2x": null,
+       "full": "https://cmu.adlibhosting.com/webapiimages/wwwopac.ashx?command=getcontent&server=limited&imageformat=jpg&value=OBJECTEN\\INVENTARISNUMMERS\\gecropt\\29854_03.tif&width=3000&height=3000",
+       "page": "https://www.centraalmuseum.nl/en/collection/29854-ongekleurde-lattenleunstoel-gerrit-rietveld",
+       "width": 533,
+       "height": 799,
+       "license": "Collectie Centraal Museum Utrecht / foto Ernst Moritz © Pictoright",
+       "license_url": "https://www.centraalmuseum.nl/en/collection/29854-ongekleurde-lattenleunstoel-gerrit-rietveld",
+       "author": "Ernst Moritz / Centraal Museum Utrecht",
+       "caption": "乌得勒支中央博物馆藏（29854）",
+       "caption_en": "Centraal Museum, Utrecht (29854)"
+      },
       {
        "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Gerrit_Rietveld_armchair.jpg",
        "thumb2x": null,
@@ -8427,19 +8452,38 @@ window.BOOK = {
      "artist_en": "Josef Albers",
      "date": "约 1927",
      "date_en": "c.1927",
-     "medium": "木框架、彩色玻璃桌面",
-     "medium_en": "Wooden frames with coloured glass tops",
+     "medium": "白蜡木贴面、黑漆、背面上色的玻璃，最大一张 62.6 × 60.1 × 40.3 厘米",
+     "medium_en": "Ash veneer, black lacquer and painted glass; overall 62.6 × 60.1 × 40.3 cm",
      "quote": "约瑟夫·亚伯斯正忙着设计“四嵌套桌组”（约1927）。",
      "links": [
+      {
+       "label": "亚伯斯基金会",
+       "label_en": "Albers Foundation",
+       "url": "https://www.albersfoundation.org/art/highlights/stacking-tables_2000-5-3"
+      },
       {
        "label": "Wikipedia（亚伯斯）",
        "label_en": "Wikipedia (Josef Albers)",
        "url": "https://en.wikipedia.org/wiki/Josef_Albers"
       }
      ],
-     "images": [],
-     "no_image": "仍受版权保护，维基上没有图片",
-     "no_image_en": "Still in copyright; no image on Wikipedia or Commons"
+     "images": [
+      {
+       "thumb": "https://admin.albersfoundation.org/images/ya5mE_Ib1lrhq9OnXJOiFXO1Qws=/1212/format-webp%7Cwidth-2880/2000-5-3.jpeg",
+       "thumb2x": null,
+       "full": "https://admin.albersfoundation.org/images/ya5mE_Ib1lrhq9OnXJOiFXO1Qws=/1212/format-webp%7Cwidth-2880/2000-5-3.jpeg",
+       "page": "https://www.albersfoundation.org/art/highlights/stacking-tables_2000-5-3",
+       "width": 2880,
+       "height": 1750,
+       "license": "© The Josef and Anni Albers Foundation",
+       "license_url": "https://www.albersfoundation.org/rights",
+       "author": "The Josef and Anni Albers Foundation",
+       "caption": "约瑟夫与安妮·亚伯斯基金会藏",
+       "caption_en": "The Josef and Anni Albers Foundation"
+      }
+     ],
+     "note": "亚伯斯在包豪斯时期设计的一套四张嵌套桌，桌面是从背面上色的玻璃。藏约瑟夫与安妮·亚伯斯基金会（2000.5.3a-d）。",
+     "note_en": "A set of four nesting tables Albers designed at the Bauhaus, with tops of glass painted on the underside. Josef and Anni Albers Foundation (2000.5.3a-d)."
     },
     {
      "id": "breuer-wassily-chair",
@@ -8737,18 +8781,37 @@ window.BOOK = {
      "medium": "木偶，由藏在背后帆布包里的人操纵",
      "medium_en": "Puppet, worked by a puppeteer hidden in a canvas bag behind it",
      "quote": "他提议给他的作品“Jolly Rotten Punk”（快活的坏蛋小流氓）——简称“Punki”——来一个突破。",
-     "note": "一个穿格子装、满嘴脏话的小木偶，模样是“性手枪”主唱约翰尼·罗顿。书中讲的是卡特兰提议让它在泰特现代美术馆的行为艺术周末里辱骂观众。",
-     "note_en": "A small, foul-mouthed puppet in tartan, modelled on Johnny Rotten of the Sex Pistols. The book tells how Cattelan proposed that it insult visitors during a performance weekend at Tate Modern.",
+     "note": "一个穿格子装、满嘴脏话的小木偶，模样是“性手枪”主唱约翰尼·罗顿。书中讲的是卡特兰提议让它在泰特现代美术馆的行为艺术周末里辱骂观众。图为 2007 年在泰特现代美术馆的演出现场，操纵木偶的是伯纳德·威尔逊，照片刊于《Flash Art》意大利版。",
+     "note_en": "A small, foul-mouthed puppet in tartan, modelled on Johnny Rotten of the Sex Pistols. The book tells how Cattelan proposed that it insult visitors during a performance weekend at Tate Modern. The photo shows the 2007 performance at Tate Modern, with Bernard Wilson working the puppet, as printed in Flash Art Italia.",
      "links": [
+      {
+       "label": "Flash Art：In Media Res",
+       "label_en": "Flash Art: In Media Res",
+       "url": "https://flash---art.it/article/in-media-res/"
+      },
       {
        "label": "Wikipedia（艺术家）",
        "label_en": "Wikipedia (the artist)",
        "url": "https://en.wikipedia.org/wiki/Maurizio_Cattelan"
       }
      ],
-     "images": [],
-     "no_image": "仍受版权保护，维基上没有这件作品的图片",
-     "no_image_en": "Still in copyright; no image of this work on Wikipedia or Commons"
+     "images": [
+      {
+       "thumb": "https://flash---art.it/wp-content/uploads/2015/07/Vanzo-OnemanyBodies2-683x1024.jpg",
+       "thumb2x": null,
+       "full": "https://flash---art.it/wp-content/uploads/2015/07/Vanzo-OnemanyBodies2.jpg",
+       "page": "https://flash---art.it/article/in-media-res/",
+       "width": 1440,
+       "height": 2159,
+       "license": "© Maurizio Cattelan / Attilio Maranzano",
+       "license_url": "https://flash---art.it/article/in-media-res/",
+       "author": "Attilio Maranzano",
+       "caption": "2007 年泰特现代美术馆演出现场",
+       "caption_en": "Performance at Tate Modern, 2007"
+      }
+     ],
+     "date": "2005",
+     "date_en": "2005"
     },
     {
      "id": "cattelan-nona-ora",
@@ -8758,21 +8821,38 @@ window.BOOK = {
      "artist_en": "Maurizio Cattelan",
      "date": "1999",
      "date_en": "1999",
-     "medium": "雕塑：真人大小的教皇约翰·保罗二世蜡像、陨石、地毯",
-     "medium_en": "Sculpture: life-size wax figure of Pope John Paul II, meteorite, carpet",
+     "medium": "雕塑：聚酯树脂、真发、服饰配件、石头、地毯，尺寸可变",
+     "medium_en": "Polyester resin, natural hair, accessories, stone, carpet; dimensions variable",
      "quote": "他以他更为著名的作品《第九时辰》（1999）为例，这是个真人大小的约翰·保罗二世的蜡像，拖着残腿躺倒在地，被一块陨石压在地上动弹不得，绝望地抓住巡游十字架以支撑自己的身体和精神。",
      "note": "教皇被从天而降的陨石砸倒在红地毯上。书中拿它说明卡特兰的作品只有放在美术馆里才成立。",
      "note_en": "The pope lies on a red carpet, struck down by a meteorite. The book uses it to show that Cattelan's work only works inside a museum.",
      "links": [
+      {
+       "label": "贝浩登画廊",
+       "label_en": "Perrotin",
+       "url": "https://www.perrotin.com/en/artists/maurizio-cattelan/artworks/la-nona-ora-1999-indoor-sculpture-15420"
+      },
       {
        "label": "Wikipedia（艺术家）",
        "label_en": "Wikipedia (the artist)",
        "url": "https://en.wikipedia.org/wiki/Maurizio_Cattelan"
       }
      ],
-     "images": [],
-     "no_image": "仍受版权保护，维基上没有这件作品的图片",
-     "no_image_en": "Still in copyright; no image of this work on Wikipedia or Commons"
+     "images": [
+      {
+       "thumb": "https://s3.perrotin.com/d:1800xauto/details/photo/maurizio-cattelan-15420_0@2x.jpg",
+       "thumb2x": null,
+       "full": "https://s3.perrotin.com/d:1800xauto/details/photo/maurizio-cattelan-15420_0@2x.jpg",
+       "page": "https://www.perrotin.com/en/artists/maurizio-cattelan/artworks/la-nona-ora-1999-indoor-sculpture-15420",
+       "width": 3072,
+       "height": 2048,
+       "license": "© Maurizio Cattelan, courtesy Perrotin",
+       "license_url": "https://www.perrotin.com/en/artists/maurizio-cattelan/artworks/la-nona-ora-1999-indoor-sculpture-15420",
+       "author": "Zeno Zotti / Perrotin",
+       "caption": "贝浩登画廊提供，摄影 Zeno Zotti",
+       "caption_en": "Courtesy Perrotin, photo by Zeno Zotti"
+      }
+     ]
     },
     {
      "id": "ball-cabaret-voltaire",
@@ -8789,6 +8869,11 @@ window.BOOK = {
      "note_en": "The book describes the evenings at the Cabaret Voltaire in Zurich in general: odd costumes, primitive masks, drums and a tuneless piano. It names no single night. The first image is the most quoted photo: Ball in his cardboard costume, in which he recited sound poems there in June 1916. The second is the poster for the club's opening in February 1916.",
      "links": [
       {
+       "label": "盖蒂研究所",
+       "label_en": "Getty Research Institute",
+       "url": "https://www.getty.edu/publications/scores/object-index/005/"
+      },
+      {
        "label": "Wikipedia",
        "label_en": "Wikipedia",
        "url": "https://en.wikipedia.org/wiki/Cabaret_Voltaire_(Zurich)"
@@ -8796,15 +8881,15 @@ window.BOOK = {
      ],
      "images": [
       {
-       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Hugo_Ball_Cabaret_Voltaire.jpg/500px-Hugo_Ball_Cabaret_Voltaire.jpg",
-       "thumb2x": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Hugo_Ball_Cabaret_Voltaire.jpg",
-       "full": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Hugo_Ball_Cabaret_Voltaire.jpg",
-       "page": "https://commons.wikimedia.org/wiki/File:Hugo_Ball_Cabaret_Voltaire.jpg",
-       "width": 507,
-       "height": 691,
-       "license": "Public domain",
-       "license_url": "",
-       "author": "Unknown photographer",
+       "thumb": "https://www.getty.edu/publications/scores/_assets/images/figures/thumbnails/r2016489_890164_b1_f52_001_th.jpg",
+       "thumb2x": null,
+       "full": "https://www.getty.edu/publications/scores/_assets/images/figures/r2016489_890164_b1_f52_001.jpg",
+       "page": "https://www.getty.edu/publications/scores/object-index/005/",
+       "width": 2537,
+       "height": 3575,
+       "license": "Getty Research Institute",
+       "license_url": "https://www.getty.edu/publications/scores/object-index/005/",
+       "author": "Getty Research Institute",
        "caption": "雨果·鲍尔身穿纸板服装，1916",
        "caption_en": "Hugo Ball in his cardboard costume, 1916"
       },
@@ -8834,18 +8919,35 @@ window.BOOK = {
      "medium": "宣言，在苏黎世瓦格行会大厅当众宣读",
      "medium_en": "Manifesto, read aloud at the Zunfthaus zur Waag, Zurich",
      "quote": "1916年7月14日（巴士底日，法国国庆）那一天，雨果·鲍尔在苏黎世瓦格大厅公开宣读这份声明，正式开启了达达主义运动。",
-     "note": "达达的第一份宣言。书中引了它的开头一段。",
-     "note_en": "The first Dada manifesto. The book quotes its opening.",
+     "note": "达达的第一份宣言。书中引了它的开头一段。图为瑞士文学档案馆藏的手稿，图很小。",
+     "note_en": "The first Dada manifesto. The book quotes its opening. The image is the manuscript in the Swiss Literary Archives, Bern, and it is small.",
      "links": [
+      {
+       "label": "瑞士国家图书馆：Dada original",
+       "label_en": "Swiss National Library: Dada original",
+       "url": "https://www.nb.admin.ch/de/dada-original"
+      },
       {
        "label": "Wikipedia",
        "label_en": "Wikipedia",
        "url": "https://en.wikipedia.org/wiki/Dada_Manifesto"
       }
      ],
-     "images": [],
-     "no_image": "是一篇文字，维基上没有原稿的图片",
-     "no_image_en": "A text; no image of the manuscript on Wikipedia or Commons"
+     "images": [
+      {
+       "thumb": "https://prod-nbadminch-hcms-sdweb.imgix.net/dam/de/sd-web/x99N7wazaWdY/dadaistisches_manifestvonhugoball.jpg",
+       "thumb2x": null,
+       "full": "https://prod-nbadminch-hcms-sdweb.imgix.net/dam/de/sd-web/x99N7wazaWdY/dadaistisches_manifestvonhugoball.jpg",
+       "page": "https://www.nb.admin.ch/de/dada-original",
+       "width": 307,
+       "height": 387,
+       "license": "SLA, Nachlass Hennings/Ball",
+       "license_url": "https://www.nb.admin.ch/de/dada-original",
+       "author": "Schweizerisches Literaturarchiv (SLA), Bern",
+       "caption": "手稿，瑞士文学档案馆藏",
+       "caption_en": "Manuscript, Swiss Literary Archives"
+      }
+     ]
     },
     {
      "id": "jarry-ubu-roi",
