@@ -2448,9 +2448,14 @@ window.BOOK = {
      "medium": "电影（黑白默片）",
      "medium_en": "Film (black-and-white, silent)",
      "quote": "他经常提及自己保存的一张取自谢尔盖·爱森斯坦的《战舰波将金号》（1925）的电影剧照，它表现了一名站在奥德萨阶梯上尖叫的护士，她的眼镜破碎，满脸是血。",
-     "note": "图为“奥德萨阶梯”一场中尖叫的护士，即培根保存的那个画面。维基上只有这张小图。",
-     "note_en": "The image is the screaming nurse from the Odessa Steps sequence, the frame Bacon kept. Only this small copy is on Wikipedia.",
+     "note": "第一张是“奥德萨阶梯”一场中尖叫的护士，即培根保存的那个画面，维基上只有这张小图。第二张来自培根遗产会的网站：一页印着这个镜头的纸，撕破了，沾满颜料。",
+     "note_en": "The first image is the screaming nurse from the Odessa Steps sequence, the frame Bacon kept; only this small copy is on Wikipedia. The second, from the Francis Bacon estate's website, is a torn, paint-stained printed page of the shot.",
      "links": [
+      {
+       "label": "培根遗产会：爱森斯坦",
+       "label_en": "Francis Bacon estate: Eisenstein",
+       "url": "https://www.francis-bacon.com/art/influence-inspiration/influence/sergei-eisenstein"
+      },
       {
        "label": "Wikipedia",
        "label_en": "Wikipedia",
@@ -2470,6 +2475,19 @@ window.BOOK = {
        "author": "Sergei Eisenstein",
        "caption": "奥德萨阶梯上的护士（剧照）",
        "caption_en": "The nurse on the Odessa Steps (film still)"
+      },
+      {
+       "thumb": "https://francis-bacon-prod.fra1.cdn.digitaloceanspaces.com/s3fs-public/2018-07/27.jpg",
+       "thumb2x": null,
+       "full": "https://francis-bacon-prod.fra1.cdn.digitaloceanspaces.com/s3fs-public/2018-07/27.jpg",
+       "page": "https://www.francis-bacon.com/art/influence-inspiration/influence/sergei-eisenstein",
+       "width": 2329,
+       "height": 3485,
+       "license": "© The Estate of Francis Bacon",
+       "license_url": "https://www.francis-bacon.com/art/influence-inspiration/influence/sergei-eisenstein",
+       "author": "The Estate of Francis Bacon",
+       "caption": "培根遗产会网站上的剧照印刷页",
+       "caption_en": "Printed page of the still, from the Francis Bacon estate"
       }
      ]
     },
@@ -5807,9 +5825,14 @@ window.BOOK = {
      "medium": "布面油画",
      "medium_en": "Oil on canvas",
      "quote": "《带圆的画》（1911）是康定斯基第一件完全抽象的艺术作品。",
-     "note": "藏于第比利斯格鲁吉亚国家博物馆。维基上只有一张很小的图（不到 400 像素）。",
-     "note_en": "In the Georgian National Museum, Tbilisi. The only image on the wikis is very small (under 400 px).",
+     "note": "藏于第比利斯格鲁吉亚国家博物馆。图片来自 WikiArt，博物馆网站上的图很小。",
+     "note_en": "In the Georgian National Museum, Tbilisi. The image comes from WikiArt; the museum's own image is small.",
      "links": [
+      {
+       "label": "WikiArt",
+       "label_en": "WikiArt",
+       "url": "https://www.wikiart.org/en/wassily-kandinsky/picture-with-a-circle-1911"
+      },
       {
        "label": "Wikipedia：康定斯基",
        "label_en": "Wikipedia: Wassily Kandinsky",
@@ -5818,15 +5841,17 @@ window.BOOK = {
      ],
      "images": [
       {
-       "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/53/Kandinsky_-_Picture_with_a_Circle%2C_1911.jpg",
+       "thumb": "https://uploads2.wikiart.org/00183/images/wassily-kandinsky/wassily-kandinsky-image-avec-cercles.jpg!Large.jpg",
        "thumb2x": null,
-       "full": "https://upload.wikimedia.org/wikipedia/commons/5/53/Kandinsky_-_Picture_with_a_Circle%2C_1911.jpg",
-       "page": "https://commons.wikimedia.org/wiki/File:Kandinsky_-_Picture_with_a_Circle,_1911.jpg",
-       "width": 339,
-       "height": 388,
+       "full": "https://uploads2.wikiart.org/00183/images/wassily-kandinsky/wassily-kandinsky-image-avec-cercles.jpg",
+       "page": "https://www.wikiart.org/en/wassily-kandinsky/picture-with-a-circle-1911",
+       "width": 1213,
+       "height": 1400,
        "license": "Public domain",
-       "license_url": "",
-       "author": "Wassily Kandinsky"
+       "license_url": "https://www.wikiart.org/en/wassily-kandinsky/picture-with-a-circle-1911",
+       "author": "WikiArt",
+       "caption": "格鲁吉亚国家博物馆藏",
+       "caption_en": "Georgian National Museum"
       }
      ]
     },
@@ -12557,9 +12582,14 @@ window.BOOK = {
      "medium": "布面丝网印刷与绘画",
      "medium_en": "Silkscreen and paint on canvas",
      "quote": "像飞机坠毁和死刑电椅那样令人毛骨悚然的图像，如果在报纸上和电视上反复出现，也会失掉其大部分能量。",
-     "note": "书中没有点出作品名，但飞机失事和电椅正是沃霍尔这一系列的题材。这里用《129 人死于空难！》（1962，科隆路德维希博物馆）作代表；维基上只有一张较小的图片。",
-     "note_en": "The book does not name the works, but plane crashes and the electric chair are the subjects of this Warhol series. 129 Die in Jet! (1962, Museum Ludwig, Cologne) stands for it here. Only a small image is available on Wikipedia.",
+     "note": "书中没有点出作品名，但飞机失事和电椅正是沃霍尔这一系列的题材。第一张是巴黎蓬皮杜中心藏的《大电椅》（1967—1968）；第二张是《129 人死于空难！》（1962，科隆路德维希博物馆），维基上只有小图。",
+     "note_en": "The book does not name the works, but plane crashes and the electric chair are the subjects of this Warhol series. The first image is Big Electric Chair (1967–68) in the Centre Pompidou, Paris. The second is 129 Die in Jet! (1962, Museum Ludwig, Cologne), of which Wikipedia has only a small image.",
      "links": [
+      {
+       "label": "蓬皮杜中心：《大电椅》",
+       "label_en": "Centre Pompidou: Big Electric Chair",
+       "url": "https://www.centrepompidou.fr/en/ressources/oeuvre/c49qzp"
+      },
       {
        "label": "Wikipedia",
        "label_en": "Wikipedia",
@@ -12567,6 +12597,19 @@ window.BOOK = {
       }
      ],
      "images": [
+      {
+       "thumb": "https://www.centrepompidou.fr/media/picture/a9/cc/a9cc768406afba74ce3b752a844a581d/thumb_large.jpg",
+       "thumb2x": null,
+       "full": "https://www.centrepompidou.fr/media/picture/a9/cc/a9cc768406afba74ce3b752a844a581d/thumb_large.jpg",
+       "page": "https://www.centrepompidou.fr/en/ressources/oeuvre/c49qzp",
+       "width": 800,
+       "height": 595,
+       "license": "© The Andy Warhol Foundation for the Visual Arts, Inc. / Adagp",
+       "license_url": "https://www.centrepompidou.fr/en/ressources/oeuvre/c49qzp",
+       "author": "Centre Pompidou",
+       "caption": "《大电椅》，1967—1968，蓬皮杜中心",
+       "caption_en": "Big Electric Chair, 1967–68, Centre Pompidou"
+      },
       {
        "thumb": "https://upload.wikimedia.org/wikipedia/en/5/53/Warhol_129_Die_In_Jet%21.jpg",
        "thumb2x": null,
@@ -13794,9 +13837,14 @@ window.BOOK = {
      "medium": "行为艺术：观众轮流上台剪去艺术家的衣服",
      "medium_en": "Performance: audience members take turns cutting away the artist's clothes",
      "quote": "《切片》（1964）是一部惊人的、强大的作品，它以令人不安的后果展现了观众如何能成为艺术品中的固有元素。",
-     "note": "1964 年 7 月 20 日在京都山一音乐厅首演。图片是梅索斯兄弟拍摄的 1965 年 3 月纽约卡内基独奏厅演出的影片截图。",
-     "note_en": "First performed on 20 July 1964 at the Yamaichi Concert Hall in Kyoto. The image is a still from the Maysles brothers' film of the March 1965 performance at Carnegie Recital Hall, New York.",
+     "note": "1964 年 7 月 20 日在京都山一音乐厅首演。第一张是新妻实拍的 1965 年纽约卡内基独奏厅演出的照片，来自毕尔巴鄂古根海姆博物馆；第二张是梅索斯兄弟拍的同一场演出的影片截图。",
+     "note_en": "First performed on 20 July 1964 at the Yamaichi Concert Hall in Kyoto. The first image is Minoru Niizuma's photograph of the 1965 performance at Carnegie Recital Hall, New York, from the Guggenheim Bilbao. The second is a still from the Maysles brothers' film of the same performance.",
      "links": [
+      {
+       "label": "毕尔巴鄂古根海姆",
+       "label_en": "Guggenheim Bilbao",
+       "url": "https://www.guggenheim-bilbao.eus/exposicion/pieza-corte-cut-piece-1964"
+      },
       {
        "label": "Wikipedia",
        "label_en": "Wikipedia",
@@ -13804,6 +13852,19 @@ window.BOOK = {
       }
      ],
      "images": [
+      {
+       "thumb": "https://cms.guggenheim-bilbao.eus/uploads/2021/04/IMG_Yoko_Ono_Cut_Piece_1965.jpeg",
+       "thumb2x": null,
+       "full": "https://cms.guggenheim-bilbao.eus/uploads/2021/04/IMG_Yoko_Ono_Cut_Piece_1965.jpeg",
+       "page": "https://www.guggenheim-bilbao.eus/exposicion/pieza-corte-cut-piece-1964",
+       "width": 426,
+       "height": 531,
+       "license": "© Yoko Ono",
+       "license_url": "https://www.guggenheim-bilbao.eus/exposicion/pieza-corte-cut-piece-1964",
+       "author": "Minoru Niizuma, courtesy Yoko Ono",
+       "caption": "卡内基独奏厅，1965，新妻实摄",
+       "caption_en": "Carnegie Recital Hall, 1965, photo by Minoru Niizuma"
+      },
       {
        "thumb": "https://upload.wikimedia.org/wikipedia/en/c/c6/CutPieceOno.jpeg",
        "thumb2x": null,
@@ -15350,9 +15411,14 @@ window.BOOK = {
      "medium": "16 毫米彩色有声影片，约 30 分钟",
      "medium_en": "16mm colour film with sound, about 30 minutes",
      "quote": "弗施利/韦斯的《天衣无缝的连锁反应》（1987）也有着相同效果。",
-     "note": "德文原名 Der Lauf der Dinge。维基上只有一张低分辨率剧照。",
-     "note_en": "The German title is Der Lauf der Dinge. Wikipedia has only a low-resolution still.",
+     "note": "德文原名 Der Lauf der Dinge。图为影片剧照，来自澳大利亚昆士兰美术馆的网站。",
+     "note_en": "The German title is Der Lauf der Dinge. The image is a still from the film, from the website of the Queensland Art Gallery | Gallery of Modern Art.",
      "links": [
+      {
+       "label": "昆士兰美术馆",
+       "label_en": "QAGOMA",
+       "url": "https://www.qagoma.qld.gov.au/burn/peter-fischli-and-david-weiss/"
+      },
       {
        "label": "Wikipedia",
        "label_en": "Wikipedia",
@@ -15361,15 +15427,15 @@ window.BOOK = {
      ],
      "images": [
       {
-       "thumb": "https://upload.wikimedia.org/wikipedia/en/1/1e/Still_from_the_way_things_go.jpg",
+       "thumb": "https://cdn.sanity.io/images/m2obzhc2/production/f080b608614ee26f63b87f76e5a4b4131e8e6f1d-4000x3004.jpg?w=800",
        "thumb2x": null,
-       "full": "https://upload.wikimedia.org/wikipedia/en/1/1e/Still_from_the_way_things_go.jpg",
-       "page": "https://en.wikipedia.org/wiki/File:Still_from_the_way_things_go.jpg",
-       "width": 391,
-       "height": 255,
-       "license": "Fair use",
-       "license_url": "",
-       "author": "Peter Fischli and David Weiss",
+       "full": "https://cdn.sanity.io/images/m2obzhc2/production/f080b608614ee26f63b87f76e5a4b4131e8e6f1d-4000x3004.jpg",
+       "page": "https://www.qagoma.qld.gov.au/burn/peter-fischli-and-david-weiss/",
+       "width": 4000,
+       "height": 3004,
+       "license": "© Peter Fischli and David Weiss",
+       "license_url": "https://www.qagoma.qld.gov.au/burn/peter-fischli-and-david-weiss/",
+       "author": "QAGOMA, courtesy the artists",
        "caption": "影片剧照",
        "caption_en": "Still from the film"
       }
