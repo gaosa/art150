@@ -16592,7 +16592,21 @@ window.BOOK = {
        "url": "https://en.wikipedia.org/wiki/Takashi_Murakami"
       }
      ],
-     "images": [],
+     "images": [
+      {
+       "thumb": "https://www.christies.com/lot-images/4101155/2003/NYR/2003_NYR_01232_0004_000(060123).jpg",
+       "thumb2x": null,
+       "full": "https://www.christies.com/lot-images/4101155/2003/NYR/2003_NYR_01232_0004_000(060123).jpg",
+       "page": "https://www.christies.com/en/lot/lot-4101155",
+       "width": 750,
+       "height": 616,
+       "license": "© Takashi Murakami / Kaikai Kiki Co., Ltd.",
+       "license_url": "https://www.christies.com/en/lot/lot-4101155",
+       "author": "Christie's",
+       "caption": "佳士得 2003 年拍卖图录",
+       "caption_en": "Christie's sale catalogue, 2003"
+      }
+     ],
      "note": "村上隆做的第一件真人大小的动漫手办式雕塑，原型是游戏里穿女侍应制服的角色。图为 2003 年纽约佳士得拍卖的第 1 件（佳士得记录作于 1996 年），正反两面。",
      "note_en": "Murakami's first life-size figure in the style of an anime model kit, based on a video-game character in a waitress uniform. The image shows cast 1 of the edition, sold at Christie's New York in 2003 (Christie's dates it 1996), from the front and the back."
     },
