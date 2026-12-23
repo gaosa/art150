@@ -88,9 +88,12 @@ button { font: inherit; color: inherit; }
 }
 .badge.more { left: auto; right: 8px; }
 .cap { padding: 10px 2px 0; line-height: 1.45; }
-.frame.placeholder { cursor: default; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; padding: 16px; text-align: center; border: 1px dashed var(--line); background: none; }
+.frame.placeholder { cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; padding: 16px; text-align: center; border: 1px dashed var(--line); background: none; }
 .ph-text { font-size: 13px; color: var(--muted); line-height: 1.5; }
 .ph-link { font-size: 13px; color: var(--accent); }
+.ph-open { font: inherit; font-size: 13px; color: var(--ink); background: none; border: 1px solid var(--line); border-radius: 4px; padding: 5px 12px; cursor: pointer; }
+.ph-open:hover { border-color: var(--accent); color: var(--accent); }
+.ph-open:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .cap .idx { font-size: 11px; color: var(--muted); font-variant-numeric: tabular-nums; letter-spacing: .06em; }
 .cap .idx .fig { color: var(--accent); }
 .cap .t { font-family: var(--serif); font-size: 17px; font-weight: 700; margin-top: 2px; }
@@ -149,6 +152,26 @@ button { font: inherit; color: inherit; }
 .v-info .links { margin-top: 8px; display: flex; flex-wrap: wrap; gap: 8px 16px; font-size: 13px; }
 .v-info .links a { color: #f3c9a8; text-decoration: none; border-bottom: 1px solid rgba(243,201,168,.4); }
 .v-info .links a:hover { border-color: currentColor; }
+.v-info .links.find { align-items: baseline; }
+.v-info .find-head { opacity: .7; }
+
+/* A work with no usable image: a box of leads where the image would be. The layer lets taps on the
+   empty backdrop through, so they still close the viewer. */
+.viewer.is-ph .stage { cursor: default; }
+.viewer.is-ph [data-act="fit"], .viewer.is-ph [data-act="actual"] { display: none; }
+.v-ph { position: absolute; left: 0; right: 0; display: flex; align-items: center; justify-content: center; padding: 0 56px; pointer-events: none; }
+.v-ph[hidden] { display: none; }
+.ph-box {
+  pointer-events: auto; max-width: 520px; max-height: 100%; overflow-y: auto; box-sizing: border-box;
+  padding: 22px 26px; border: 1px dashed rgba(255,255,255,.3); border-radius: 8px; text-align: center; line-height: 1.6;
+}
+.ph-title { font-family: var(--serif); font-size: 20px; font-weight: 700; }
+.ph-why { margin-top: 6px; opacity: .75; font-size: 14px; }
+.ph-head { margin-top: 16px; opacity: .7; font-size: 13px; }
+.ph-find { list-style: none; margin: 6px 0 0; padding: 0; font-size: 14px; }
+.ph-find li { margin-top: 6px; }
+.ph-find a { color: #f3c9a8; text-decoration: none; border-bottom: 1px solid rgba(243,201,168,.4); }
+.ph-find a:hover { border-color: currentColor; }
 
 @media (max-width: 820px) {
   :root { --row-h: 200px; }
@@ -169,6 +192,7 @@ button { font: inherit; color: inherit; }
   .card { min-width: 130px; }
   .v-nav { width: 36px; height: 72px; font-size: 30px; }
   .v-info { padding: 32px 16px 14px; }
+  .v-ph { padding: 0 40px; }
 }
 
 /* Phones: pinch-zoom replaces 1:1, and most phone browsers have no page fullscreen. */

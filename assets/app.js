@@ -38,6 +38,13 @@
       nImages: (n) => `${n} 张`,
       noImage: "未找到可用图片",
       search: "搜索图片",
+      openLeads: "查看找图线索",
+      phTitle: "暂时没有可用的图片",
+      findHere: "可以去这里找：",
+      findLarger: "更大的图可能在：",
+      searchImages: "Google 图片搜索",
+      searchWeb: "Google 搜索",
+      noImageStatus: "无图",
       context: "背景",
       imgOf: (i, n) => `第 ${i} / ${n} 张`,
       captionSep: "：",
@@ -76,6 +83,13 @@
       nImages: (n) => `${n} images`,
       noImage: "No usable image found",
       search: "Search for images",
+      openLeads: "Where to look",
+      phTitle: "No usable image yet",
+      findHere: "Where you might find it:",
+      findLarger: "A larger image may be at:",
+      searchImages: "Google Images",
+      searchWeb: "Google search",
+      noImageStatus: "No image",
       context: "Context",
       imgOf: (i, n) => `Image ${i} of ${n}`,
       captionSep: ": ",
@@ -173,6 +187,7 @@
     if (!viewer.hidden) {
       const { art, img, imgIndex } = current.items[pos];
       renderInfo(art, img, imgIndex);
+      if (!img) renderPlaceholder(art);
       renderStatus();
       fit();
     }
@@ -196,6 +211,19 @@
   // Licenses that require attribution next to the picture (CC BY, CC BY-SA, ...).
   const needsAttribution = (img) => /^CC BY/i.test(img.license || "");
 
+  // Leads to where an image might be found. A work with no image also gets two searches.
+  const newTab = (href, text) => el("a", { href, target: "_blank", rel: "noopener", text });
+  function findLinks(art, withSearches) {
+    const links = (art.find || []).map((l) => newTab(l.url, f(l, "label")));
+    if (withSearches) {
+      const enq = encodeURIComponent(`${art.artist_en} ${art.title_en}`);
+      const webq = encodeURIComponent(lang === "zh" ? `${art.artist} ${art.title}` : `${art.artist_en} "${art.title_en}"`);
+      links.push(newTab(`https://www.google.com/search?tbm=isch&q=${enq}`, S.searchImages),
+        newTab(`https://www.google.com/search?q=${webq}`, S.searchWeb));
+    }
+    return links;
+  }
+
   // ---------- Chapter page ----------
   const main = $("#main");
   let current = null; // { ch, items: [{art, img, imgIndex, artIndex}] }
@@ -205,9 +233,12 @@
   }
 
   function renderChapter(ch) {
+    // Every work is a stop in the viewer, in book order; a work with no image is one placeholder stop.
     const items = [];
-    ch.artworks.forEach((art, artIndex) =>
-      art.images.forEach((img, imgIndex) => items.push({ art, img, imgIndex, artIndex })));
+    ch.artworks.forEach((art, artIndex) => {
+      if (!art.images.length) items.push({ art, img: null, imgIndex: 0, artIndex });
+      art.images.forEach((img, imgIndex) => items.push({ art, img, imgIndex, artIndex }));
+    });
     current = { ch, items };
 
     main.replaceChildren();
@@ -229,7 +260,7 @@
 
   function renderCard(ch, art, artIndex) {
     const img = art.images[0];
-    if (!img) return renderMissingCard(art, artIndex);
+    if (!img) return renderMissingCard(ch, art, artIndex);
     const ar = img.width / img.height;
     const title = f(art, "title");
     const card = el("figure", { class: "card" + (art.kind === "context" ? " context" : ""), id: art.id });
@@ -255,16 +286,21 @@
   }
 
   // A work the book mentions but no usable image exists for: keep its place in the order.
-  function renderMissingCard(art, artIndex) {
+  // Clicking it opens the viewer's placeholder, which lists where the image might be found.
+  function renderMissingCard(ch, art, artIndex) {
     const title = f(art, "title");
     const q = encodeURIComponent(`${art.artist_en} ${art.title_en}`);
     const fig = bookFigure(art);
+    const open = () => go(ch.number, art.id, 0);
+    const frame = el("div", { class: "frame placeholder" },
+      el("span", { class: "ph-text", text: f(art, "no_image") || S.noImage }),
+      el("button", { type: "button", class: "ph-open", "aria-label": `${S.openLeads}: ${title}` }, S.openLeads),
+      el("a", { class: "ph-link", href: `https://www.google.com/search?tbm=isch&q=${q}`, target: "_blank", rel: "noopener", text: S.search }),
+      fig ? el("span", { class: "badge", text: fig.badge }) : null);
+    frame.addEventListener("click", (e) => { if (!e.target.closest("a")) open(); });
     return el("figure", { class: "card missing" + (art.kind === "context" ? " context" : ""), id: art.id,
       style: "flex: 0.8 1 calc(0.8 * var(--row-h))" },
-      el("div", { class: "frame placeholder" },
-        el("span", { class: "ph-text", text: f(art, "no_image") || S.noImage }),
-        el("a", { class: "ph-link", href: `https://www.google.com/search?tbm=isch&q=${q}`, target: "_blank", rel: "noopener", text: S.search }),
-        fig ? el("span", { class: "badge", text: fig.badge }) : null),
+      frame,
       el("figcaption", { class: "cap" },
         el("div", { class: "idx" }, pad(artIndex + 1), fig ? el("span", { class: "fig", text: ` · ${fig.label}` }) : null),
         el("div", { class: "t", "data-context": art.kind === "context" ? S.context : null }, S.title(title)),
@@ -280,11 +316,15 @@
   const mini = $(".v-mini", viewer);
   const countEl = $(".v-count", viewer);
   const statusEl = $(".v-status", viewer);
+  // Shown instead of the image for a work with no usable image.
+  const ph = el("div", { class: "v-ph", hidden: true });
+  stage.append(ph);
   let pos = -1;            // index into current.items
   let natW = 0, natH = 0;  // full image size, known from data before it loads
   let s = 1, tx = 0, ty = 0, fitS = 1;
   let loadToken = 0;
-  let loadState = "loading"; // "loading" | "loaded" | "failed"
+  let loadState = "loading"; // "loading" | "loaded" | "failed" | "none" (placeholder)
+  const isPh = () => viewer.classList.contains("is-ph");
 
   const apply = () => { stageImg.style.transform = `translate(${tx}px, ${ty}px) scale(${s})`; };
   // Fit inside the area between the top bar and the caption panel, so the caption never covers the work.
@@ -292,6 +332,7 @@
     const vw = stage.clientWidth;
     const top = 48;
     const bottom = viewer.classList.contains("no-info") ? 12 : Math.max(12, info.offsetHeight - 28);
+    if (isPh()) { s = fitS = 1; ph.style.top = `${top}px`; ph.style.bottom = `${bottom}px`; return; }
     const vh = Math.max(120, stage.clientHeight - top - bottom);
     fitS = Math.min((vw - 24) / natW, vh / natH, 4);
     s = fitS;
@@ -300,6 +341,7 @@
     apply();
   }
   function zoomAt(newS, cx, cy) {
+    if (isPh()) return;
     newS = Math.max(Math.min(fitS, 1), Math.min(newS, Math.max(4, fitS * 2)));
     tx = cx - (cx - tx) * (newS / s);
     ty = cy - (cy - ty) * (newS / s);
@@ -308,13 +350,36 @@
   }
   const centre = () => [stage.clientWidth / 2, stage.clientHeight / 2];
   const renderStatus = () => {
-    statusEl.textContent = loadState === "failed" ? S.failed : S[loadState](natW, natH);
+    statusEl.textContent = loadState === "none" ? S.noImageStatus : loadState === "failed" ? S.failed : S[loadState](natW, natH);
   };
+
+  function renderPlaceholder(art) {
+    ph.replaceChildren(el("div", { class: "ph-box" },
+      el("div", { class: "ph-title", text: S.phTitle }),
+      f(art, "no_image") ? el("div", { class: "ph-why", text: f(art, "no_image") }) : null,
+      el("div", { class: "ph-head", text: S.findHere }),
+      el("ul", { class: "ph-find" }, ...findLinks(art, true).map((a) => el("li", {}, a)))));
+  }
 
   function showItem(i) {
     const { items } = current;
     pos = (i + items.length) % items.length;
     const { art, img, imgIndex } = items[pos];
+    const token = ++loadToken;
+    countEl.textContent = `${pos + 1} / ${items.length}`;
+    viewer.classList.toggle("is-ph", !img);
+    ph.hidden = !!img;
+    stageImg.hidden = !img;
+    if (!img) {
+      stageImg.removeAttribute("src");
+      natW = natH = 0;
+      renderPlaceholder(art);
+      renderInfo(art, null, 0);
+      loadState = "none";
+      renderStatus();
+      fit();
+      return;
+    }
     natW = img.width; natH = img.height;
     stageImg.style.width = natW + "px";
     stageImg.style.height = natH + "px";
@@ -323,7 +388,6 @@
     fit();
 
     // Show the cached thumbnail at once, then swap in the original when it arrives.
-    const token = ++loadToken;
     stageImg.src = img.thumb2x || img.thumb;
     loadState = "loading";
     renderStatus();
@@ -333,11 +397,10 @@
     full.onerror = () => { if (token === loadToken) { loadState = "failed"; renderStatus(); } };
     full.src = img.full;
 
-    countEl.textContent = `${pos + 1} / ${items.length}`;
     // Preload neighbours' thumbnails so arrow-key paging feels instant.
     for (const d of [1, -1]) {
       const n = items[(pos + d + items.length) % items.length].img;
-      new Image().src = n.thumb2x || n.thumb;
+      if (n) new Image().src = n.thumb2x || n.thumb;
     }
   }
 
@@ -346,13 +409,17 @@
     mini.textContent = [S.title(f(art, "title")), f(art, "artist"), f(art, "date")].filter(Boolean).join(" · ");
     mini.title = S.buttons.info[1];
     const n = art.images.length;
-    const caption = f(img, "caption");
+    const caption = img ? f(img, "caption") : "";
     const imgLine = [n > 1 ? S.imgOf(imgIndex + 1, n) : "", caption].filter(Boolean).join(S.captionSep);
     const artist = lang === "zh" && art.artist_en ? `${art.artist}（${art.artist_en}）` : f(art, "artist");
     const links = el("div", { class: "links" },
-      el("a", { href: img.full, target: "_blank", rel: "noopener", text: S.original(img.width, img.height) }),
-      el("a", { href: img.page, target: "_blank", rel: "noopener", text: S.source }));
-    for (const l of art.links || []) links.append(el("a", { href: l.url, target: "_blank", rel: "noopener", text: f(l, "label") }));
+      img ? newTab(img.full, S.original(img.width, img.height)) : null,
+      img ? newTab(img.page, S.source) : null);
+    for (const l of art.links || []) links.append(newTab(l.url, f(l, "label")));
+    // For a work that has an image, `find` points to a larger one; the placeholder lists its own leads.
+    const larger = img && art.find?.length
+      ? el("div", { class: "links find" }, el("span", { class: "find-head", text: S.findLarger }), ...findLinks(art, false))
+      : null;
     info.replaceChildren(...[
       el("div", {}, el("span", { class: "t", text: S.title(f(art, "title")) }),
         lang === "zh" ? el("span", { class: "en", text: art.title_en }) : null),
@@ -361,8 +428,9 @@
       imgLine ? el("div", { class: "img-cap", text: imgLine }) : null,
       f(art, "quote") ? el("blockquote", { text: f(art, "quote") }) : null,
       f(art, "note") ? el("div", { class: "note", text: f(art, "note") }) : null,
-      el("div", { class: "img-credit" }, credit(img, true)),
-      links].filter(Boolean));
+      img ? el("div", { class: "img-credit" }, credit(img, true)) : null,
+      links.childNodes.length ? links : null,
+      larger].filter(Boolean));
   }
 
   function openViewer(artId, imgIndex) {
@@ -383,7 +451,7 @@
     stageImg.removeAttribute("src");
     if (document.fullscreenElement) document.exitFullscreen();
     const art = current.items[pos]?.art;
-    if (art) document.getElementById(art.id)?.querySelector(".frame")?.focus({ preventScroll: false });
+    if (art) document.getElementById(art.id)?.querySelector("button.frame, .ph-open")?.focus({ preventScroll: false });
   }
   const step = (d) => {
     const it = current.items[(pos + d + current.items.length) % current.items.length];

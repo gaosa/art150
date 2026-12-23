@@ -1105,7 +1105,14 @@ window.BOOK = {
        "url": "https://en.wikipedia.org/wiki/Marcantonio_Raimondi"
       }
      ],
-     "images": []
+     "images": [],
+     "find": [
+      {
+       "label": "大都会艺术博物馆：雷蒙迪依据拉斐尔设计刻的版画",
+       "label_en": "The Met: Raimondi's engraving after Raphael's design",
+       "url": "https://www.metmuseum.org/art/collection/search?q=Raimondi%20Judgment%20of%20Paris"
+      }
+     ]
     },
     {
      "id": "rubens-judgement-paris",
@@ -6211,6 +6218,13 @@ window.BOOK = {
        "license_url": "",
        "author": "Kazimir Malevich"
       }
+     ],
+     "find": [
+      {
+       "label": "约克大学博士论文 PDF 第 59 页，图 1.6",
+       "label_en": "University of York PhD thesis, PDF page 59, fig. 1.6",
+       "url": "https://etheses.whiterose.ac.uk/id/eprint/38500/1/Burrows_203027209_CorrectedThesisClean_WhiteRoseEthesesOnlineRenamedVersion.pdf#page=59"
+      }
      ]
     },
     {
@@ -6975,6 +6989,13 @@ window.BOOK = {
        "caption": "《纯蓝》",
        "caption_en": "Pure Blue Color"
       }
+     ],
+     "find": [
+      {
+       "label": "GES-2 展览手册 PDF 第 15 页",
+       "label_en": "GES-2 exhibition booklet, PDF page 15",
+       "url": "https://cdn.v-a-c.org/v-a-c-static/store/document/412/file/6893a601ee50dc7e117994e552ec014e.pdf#page=15"
+      }
      ]
     },
     {
@@ -7010,7 +7031,14 @@ window.BOOK = {
        "author": "Lyubov Popova"
       }
      ],
-     "plate_en": 17
+     "plate_en": 17,
+     "find": [
+      {
+       "label": "学术期刊 PDF 第 161 页",
+       "label_en": "Academic journal, PDF page 161",
+       "url": "https://sbc.org.pl/Content/365748/PDF/rusycystyczne_studia_literaturoznawcze_26.pdf#page=161"
+      }
+     ]
     },
     {
      "id": "rodchenko-problems-of-everyday-life",
@@ -7025,7 +7053,14 @@ window.BOOK = {
      "quote": "他为列夫·托洛茨基的书《日常生活之问题》设计的封面，很大程度上要归功于马列维奇和塔特林的非客观艺术。",
      "images": [],
      "no_image": "仍受版权保护，维基上没有图片",
-     "no_image_en": "Still in copyright; no image on Wikipedia or Commons"
+     "no_image_en": "Still in copyright; no image on Wikipedia or Commons",
+     "find": [
+      {
+       "label": "哈佛论文 PDF 第 4 页，图 2b",
+       "label_en": "Harvard paper, PDF page 4, fig. 2b",
+       "url": "https://scholar.harvard.edu/files/ccrawford/files/crawford_innovative_potential_of_scarcity_archidoct_vol1_iss2.pdf#page=4"
+      }
+     ]
     },
     {
      "id": "lissitzky-red-wedge",
@@ -9129,6 +9164,13 @@ window.BOOK = {
        "caption": "刊出这首诗的文集《伏尔泰酒馆》扉页，1916",
        "caption_en": "Title page of the anthology Cabaret Voltaire, which printed the poem, 1916"
       }
+     ],
+     "find": [
+      {
+       "label": "爱荷华大学达达档案：《伏尔泰酒馆》第 6—7 页",
+       "label_en": "University of Iowa Dada archive: Cabaret Voltaire, pp. 6–7",
+       "url": "https://dada.lib.uiowa.edu/items/show/177"
+      }
      ]
     },
     {
@@ -9153,7 +9195,14 @@ window.BOOK = {
      ],
      "images": [],
      "no_image": "是一段文字说明，维基上没有原刊的图片",
-     "no_image_en": "A set of written instructions; no image of the original printing on Wikipedia or Commons"
+     "no_image_en": "A set of written instructions; no image of the original printing on Wikipedia or Commons",
+     "find": [
+      {
+       "label": "爱荷华大学达达档案：《文学》第 15 期第 18 页",
+       "label_en": "University of Iowa Dada archive: Littérature no. 15, p. 18",
+       "url": "https://dada.lib.uiowa.edu/files/show/2392"
+      }
+     ]
     },
     {
      "id": "arp-laws-of-chance",
@@ -9299,6 +9348,13 @@ window.BOOK = {
       }
      ],
      "fig_en": 20,
+     "find": [
+      {
+       "label": "保罗·克利中心新闻资料 PDF（图 09、10）",
+       "label_en": "Zentrum Paul Klee press kit, PDF (images 09 and 10)",
+       "url": "https://www.zpk.org/en/api/files/2026-02/Press-kit_ZPK_Schwitters.pdf"
+      }
+     ],
      "figure": 19
     },
     {
@@ -10452,6 +10508,13 @@ window.BOOK = {
        "caption": "蓬皮杜中心藏（AM 1995-281 (986)）",
        "caption_en": "Centre Pompidou (AM 1995-281 (986))"
       }
+     ],
+     "find": [
+      {
+       "label": "休斯敦美术馆（需要先通过人机验证）",
+       "label_en": "Museum of Fine Arts, Houston (needs a human check first)",
+       "url": "https://emuseum.mfah.org/objects/53537/erotiquevoilee"
+      }
      ]
     },
     {
@@ -11116,6 +11179,13 @@ window.BOOK = {
       }
      ],
      "fig_en": 26,
+     "find": [
+      {
+       "label": "摩根图书馆（需要先通过人机验证）",
+       "label_en": "The Morgan Library & Museum (needs a human check first)",
+       "url": "https://www.themorgan.org/photographs/447554"
+      }
+     ],
      "figure": 25
     },
     {
@@ -12417,7 +12487,14 @@ window.BOOK = {
      "note_en": "The book does not name the work; it is listed from the description. The exact drawing is not confirmed here.",
      "images": [],
      "no_image": "仍受版权保护，维基百科和 Commons 上都没有图片",
-     "no_image_en": "Still in copyright; no image on Wikipedia or Commons"
+     "no_image_en": "Still in copyright; no image on Wikipedia or Commons",
+     "find": [
+      {
+       "label": "惠特尼 2018 年展览资料 PDF 第 51 页（布兰特基金会藏的圆珠笔画）",
+       "label_en": "Whitney 2018 press kit, PDF page 51 (the Brant Foundation's ballpoint drawing)",
+       "url": "https://whitneymedia.org/assets/generic_file/945/Warhol_Press_Kit_Draft.11.5.18_AC_Final__1_.pdf#page=51"
+      }
+     ]
     },
     {
      "id": "warhol-truman-capote",
@@ -12434,7 +12511,19 @@ window.BOOK = {
      "note_en": "The book does not name the work. Warhol showed drawings based on Capote's writing at the Hugo Gallery, New York, in 1952, and drew Capote many times after that. Which drawing the book means is not confirmed here.",
      "images": [],
      "no_image": "仍受版权保护，维基百科和 Commons 上都没有图片",
-     "no_image_en": "Still in copyright; no image on Wikipedia or Commons"
+     "no_image_en": "Still in copyright; no image on Wikipedia or Commons",
+     "find": [
+      {
+       "label": "惠特尼 2018 年展签 PDF 第 10 页（沃霍尔博物馆藏）",
+       "label_en": "Whitney 2018 labels, PDF page 10 (Andy Warhol Museum)",
+       "url": "https://whitneymedia.org/assets/generic_file/944/19_Warhol_Labels_FL5_11-5E.pdf#page=10"
+      },
+      {
+       "label": "惠特尼 2018 年展览资料 PDF 第 51 页",
+       "label_en": "Whitney 2018 press kit, PDF page 51",
+       "url": "https://whitneymedia.org/assets/generic_file/945/Warhol_Press_Kit_Draft.11.5.18_AC_Final__1_.pdf#page=51"
+      }
+     ]
     },
     {
      "id": "warhol-chess-player",
@@ -12712,7 +12801,14 @@ window.BOOK = {
        "author": "Andy Warhol"
       }
      ],
-     "plate_en": 25
+     "plate_en": 25,
+     "find": [
+      {
+       "label": "DACS 图片授权（收费）",
+       "label_en": "DACS image licensing (paid)",
+       "url": "https://www.dacs.org.uk/artwork/marilyn-diptych-1962-51983"
+      }
+     ]
     },
     {
      "id": "kornman-monroe-niagara",
@@ -12746,6 +12842,13 @@ window.BOOK = {
        "license": "Public domain",
        "license_url": "",
        "author": "Gene Kornman"
+      }
+     ],
+     "find": [
+      {
+       "label": "英国国家肖像馆（需要先通过人机验证）",
+       "label_en": "National Portrait Gallery, London (needs a human check first)",
+       "url": "https://www.npg.org.uk/collections/search/portrait/mw309464/Marilyn-Monroe"
       }
      ]
     },
@@ -13117,7 +13220,14 @@ window.BOOK = {
      ],
      "images": [],
      "no_image": "一篇文章，维基上没有它的图片",
-     "no_image_en": "An essay; no image of it on Wikipedia or Commons"
+     "no_image_en": "An essay; no image of it on Wikipedia or Commons",
+     "find": [
+      {
+       "label": "圣母大学档案：《艺术论坛》1967 年 6 月号",
+       "label_en": "University of Notre Dame archive: Artforum, June 1967",
+       "url": "https://archivesspace.library.nd.edu/repositories/3/archival_objects/876608"
+      }
+     ]
     },
     {
      "id": "duchamp-fountain",
@@ -13213,7 +13323,14 @@ window.BOOK = {
      ],
      "images": [],
      "no_image": "一次性的活动，维基上没有它的照片",
-     "no_image_en": "A one-off event; no photo of it on Wikipedia or Commons"
+     "no_image_en": "A one-off event; no photo of it on Wikipedia or Commons",
+     "find": [
+      {
+       "label": "坎宁安基金会：《戏剧作品第一号》",
+       "label_en": "Merce Cunningham Trust: Theater Piece No. 1",
+       "url": "https://www.mercecunningham.org/the-work/choreography/theatre-piece-1952/"
+      }
+     ]
     },
     {
      "id": "cage-4-33",
@@ -13287,7 +13404,14 @@ window.BOOK = {
      ],
      "images": [],
      "no_image": "一篇文章，维基上没有它的图片",
-     "no_image_en": "An essay; no image of it on Wikipedia or Commons"
+     "no_image_en": "An essay; no image of it on Wikipedia or Commons",
+     "find": [
+      {
+       "label": "MoMA 出版物 PDF 第 86 页（转载全文）",
+       "label_en": "MoMA publication, PDF page 86 (reprints the essay)",
+       "url": "https://assets.moma.org/documents/moma_catalogue_226_300198614.pdf#page=86"
+      }
+     ]
     },
     {
      "id": "pollock-drip-paintings",
@@ -13489,6 +13613,13 @@ window.BOOK = {
        "author": "Yves Klein",
        "caption": "乐谱",
        "caption_en": "The score"
+      }
+     ],
+     "find": [
+      {
+       "label": "伊夫·克莱因档案馆：乐谱（需要先通过人机验证）",
+       "label_en": "Yves Klein Archives: the score (needs a human check first)",
+       "url": "https://www.yvesklein.com/en/archives/view/artwork/650/score-for-symphonie-monoton-silence-monotone-silence-symphony"
       }
      ]
     },
@@ -13949,7 +14080,19 @@ window.BOOK = {
      ],
      "images": [],
      "no_image": "仍受版权保护，维基上没有图片",
-     "no_image_en": "Still in copyright; no image on Wikipedia or Commons"
+     "no_image_en": "Still in copyright; no image on Wikipedia or Commons",
+     "find": [
+      {
+       "label": "圣路易斯当代美术馆导览 PDF 第 2 页",
+       "label_en": "Contemporary Art Museum St. Louis guide, PDF page 2",
+       "url": "https://camstl.org/wp-content/uploads/2018/01/gallery-guide-bruce-nauman.pdf#page=2"
+      },
+      {
+       "label": "RACAR 期刊 PDF 第 6 页",
+       "label_en": "RACAR journal, PDF page 6",
+       "url": "https://www.erudit.org/fr/revues/racar/2012-v37-n1-racar05079/1066735ar.pdf#page=6"
+      }
+     ]
     },
     {
      "id": "nauman-square-dance",
@@ -15723,6 +15866,13 @@ window.BOOK = {
        "caption": "古根海姆博物馆，2008",
        "caption_en": "Guggenheim Museum, 2008"
       }
+     ],
+     "find": [
+      {
+       "label": "《卫报》2008 年报道",
+       "label_en": "The Guardian, 2008",
+       "url": "https://www.theguardian.com/artanddesign/2008/aug/27/museums"
+      }
      ]
     },
     {
@@ -16478,7 +16628,14 @@ window.BOOK = {
      ],
      "images": [],
      "no_image": "维基百科和 Commons 上都没有图片",
-     "no_image_en": "No image on Wikipedia or Commons"
+     "no_image_en": "No image on Wikipedia or Commons",
+     "find": [
+      {
+       "label": "白立方：“我的主要回顾 1963–1993”展",
+       "label_en": "White Cube: My Major Retrospective 1963–1993",
+       "url": "https://www.whitecube.com/gallery-exhibitions/my-major-retrospective-1963-1993"
+      }
+     ]
     },
     {
      "id": "emin-my-bed",
@@ -16541,7 +16698,14 @@ window.BOOK = {
      ],
      "images": [],
      "no_image": "维基百科和 Commons 上都没有图片",
-     "no_image_en": "No image on Wikipedia or Commons"
+     "no_image_en": "No image on Wikipedia or Commons",
+     "find": [
+      {
+       "label": "伊顿公学档案：Panache 杂志材料（1980—1981）",
+       "label_en": "Eton College archive: material for Panache (1980–81)",
+       "url": "https://catalogue.etoncollege.com/ed-535"
+      }
+     ]
     },
     {
      "id": "odoherty-inside-white-cube",
@@ -16566,7 +16730,14 @@ window.BOOK = {
      ],
      "images": [],
      "no_image": "维基百科和 Commons 上都没有图片",
-     "no_image_en": "No image on Wikipedia or Commons"
+     "no_image_en": "No image on Wikipedia or Commons",
+     "find": [
+      {
+       "label": "Google 图书：1986 年版",
+       "label_en": "Google Books: the 1986 edition",
+       "url": "https://books.google.com/books/about/Inside_the_White_Cube.html?id=XHlPAAAAMAAJ"
+      }
+     ]
     },
     {
      "id": "emin-hotel-international",
@@ -17431,6 +17602,13 @@ window.BOOK = {
       }
      ],
      "fig_en": 39,
+     "find": [
+      {
+       "label": "Black Card 杂志 PDF 第 3 页（Pest Control 署名照片）",
+       "label_en": "Black Card magazine, PDF page 3 (photo credited to Pest Control)",
+       "url": "https://jasonkaufman.com/wp-content/uploads/2016/11/Banksy-Kaufman-Black-Card-Mag.pdf#page=3"
+      }
+     ],
      "figure": 38
     }
    ]
