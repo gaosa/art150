@@ -15713,9 +15713,14 @@ window.BOOK = {
      "medium": "玻璃、钢、中密度纤维板、灭虫灯、牛头、苍蝇、蛆、糖、水",
      "medium_en": "Glass, steel, MDF board, insect-o-cutor, cow's head, flies, maggots, sugar and water",
      "quote": "1990年，他创作了《一千年》（图34）——一件构思出色、制作超群的作品，成功达到了既具病态又积极向上的效果。",
-     "note": "书中又称它为“飞物”。维基上只有这张 1999 年“轰动”展在布鲁克林博物馆的展厅照片：右边的黑色钢架玻璃柜就是它。",
-     "note_en": "The book also calls it “the flies piece”. The only image on Wikipedia or Commons is this 1999 gallery view of Sensation at the Brooklyn Museum: it is the black-framed vitrine on the right.",
+     "note": "书中又称它为“飞物”。图片来自白立方画廊：第一张是整个玻璃柜，第二张是灭虫灯的特写。",
+     "note_en": "The book also calls it “the flies piece”. The images come from White Cube: the first shows the whole vitrine, the second a close-up of the insect killer.",
      "links": [
+      {
+       "label": "白立方画廊",
+       "label_en": "White Cube",
+       "url": "https://www.whitecube.com/artworks/damien-hirst-a-thousand-years-1974"
+      },
       {
        "label": "Wikipedia",
        "label_en": "Wikipedia",
@@ -15724,17 +15729,30 @@ window.BOOK = {
      ],
      "images": [
       {
-       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Sensation_Young_British_Artists_from_the_Saatchi_Collection_at_the_Brooklyn_Museum_9.jpg/500px-Sensation_Young_British_Artists_from_the_Saatchi_Collection_at_the_Brooklyn_Museum_9.jpg",
-       "thumb2x": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Sensation_Young_British_Artists_from_the_Saatchi_Collection_at_the_Brooklyn_Museum_9.jpg",
-       "full": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Sensation_Young_British_Artists_from_the_Saatchi_Collection_at_the_Brooklyn_Museum_9.jpg",
-       "page": "https://commons.wikimedia.org/wiki/File:Sensation_Young_British_Artists_from_the_Saatchi_Collection_at_the_Brooklyn_Museum_9.jpg",
-       "width": 768,
-       "height": 510,
-       "license": "No restrictions",
-       "license_url": "",
-       "author": "Brooklyn Museum",
-       "caption": "“轰动”展，布鲁克林博物馆，1999",
-       "caption_en": "Sensation exhibition, Brooklyn Museum, 1999"
+       "thumb": "https://white-cube.transforms.svdcdn.com/production/imported-artworks/Damien-Hirst/A-Thousand-Years/a4064.jpg?w=720&q=80&auto=format&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&dm=1688014823&s=4a8348e5cede28e37df708d807b639b6",
+       "thumb2x": null,
+       "full": "https://white-cube.transforms.svdcdn.com/production/imported-artworks/Damien-Hirst/A-Thousand-Years/a4064.jpg?w=2360&q=80&auto=format&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&dm=1688014823&s=a248ebe413bf965d8ef708d5d44b1baf",
+       "page": "https://www.whitecube.com/artworks/damien-hirst-a-thousand-years-1974",
+       "width": 2360,
+       "height": 1936,
+       "license": "© Damien Hirst and Science Ltd. All rights reserved, DACS",
+       "license_url": "https://www.whitecube.com/artworks/damien-hirst-a-thousand-years-1974",
+       "author": "White Cube",
+       "caption": "白立方画廊提供",
+       "caption_en": "Courtesy White Cube"
+      },
+      {
+       "thumb": "https://white-cube.transforms.svdcdn.com/production/imported-artworks/Damien-Hirst/A-Thousand-Years/a9279.jpg?w=2360&q=80&auto=format&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&dm=1688014824&s=e152fe4c04e21cf7c7fa691d4386e433",
+       "thumb2x": null,
+       "full": "https://white-cube.transforms.svdcdn.com/production/imported-artworks/Damien-Hirst/A-Thousand-Years/a9279.jpg?w=2360&q=80&auto=format&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&dm=1688014824&s=e152fe4c04e21cf7c7fa691d4386e433",
+       "page": "https://www.whitecube.com/artworks/damien-hirst-a-thousand-years-1974",
+       "width": 2360,
+       "height": 1595,
+       "license": "© Damien Hirst and Science Ltd. All rights reserved, DACS",
+       "license_url": "https://www.whitecube.com/artworks/damien-hirst-a-thousand-years-1974",
+       "author": "White Cube",
+       "caption": "灭虫灯特写",
+       "caption_en": "Close-up of the insect killer"
       }
      ],
      "fig_en": 35,
@@ -15752,9 +15770,14 @@ window.BOOK = {
      "medium": "保守党竞选海报",
      "medium_en": "Conservative Party campaign poster",
      "quote": "这对企业家兄弟，与其说是撒切尔的孩子，不如说是撒切尔的护航员，通过制作一系列高效的宣传海报帮助这位领导人上台掌权。",
-     "note": "不是艺术品。书中没有点名海报；这是那批海报里最有名的一张，画着排在失业办公室外的长队，帮撒切尔赢得了 1979 年大选。",
-     "note_en": "Not an artwork. The book names no poster; this is the most famous of them. It shows a queue outside an unemployment office and helped Thatcher win the 1979 election.",
+     "note": "不是艺术品。书中没有点名海报；这是那批海报里最有名的一张，画着排在失业办公室外的长队，帮撒切尔赢得了 1979 年大选。图为 1978 年的原版海报，来自政治广告史网站 politicaladvertising.co.uk。",
+     "note_en": "Not an artwork. The book names no poster; this is the most famous of them. It shows a queue outside an unemployment office and helped Thatcher win the 1979 election. The image shows the original 1978 poster, from the political advertising history site politicaladvertising.co.uk.",
      "links": [
+      {
+       "label": "politicaladvertising.co.uk",
+       "label_en": "politicaladvertising.co.uk",
+       "url": "https://politicaladvertising.co.uk/2014/02/20/labour-isnt-working-the-history/"
+      },
       {
        "label": "Wikipedia",
        "label_en": "Wikipedia",
@@ -15763,15 +15786,17 @@ window.BOOK = {
      ],
      "images": [
       {
-       "thumb": "https://upload.wikimedia.org/wikipedia/en/8/80/Labour_Isnt_Working.jpg",
+       "thumb": "https://politicaladvertising.co.uk/wp-content/uploads/2014/02/labour-isnt-working.jpg",
        "thumb2x": null,
-       "full": "https://upload.wikimedia.org/wikipedia/en/8/80/Labour_Isnt_Working.jpg",
-       "page": "https://en.wikipedia.org/wiki/File:Labour_Isnt_Working.jpg",
-       "width": 380,
-       "height": 190,
-       "license": "Fair use",
-       "license_url": "",
-       "author": "Saatchi & Saatchi, for the Conservative Party"
+       "full": "https://politicaladvertising.co.uk/wp-content/uploads/2014/02/labour-isnt-working.jpg",
+       "page": "https://politicaladvertising.co.uk/2014/02/20/labour-isnt-working-the-history/",
+       "width": 1493,
+       "height": 727,
+       "license": "© Conservative Party",
+       "license_url": "https://politicaladvertising.co.uk/2014/02/20/labour-isnt-working-the-history/",
+       "author": "Saatchi & Saatchi / Conservative Party",
+       "caption": "1978 年原版海报",
+       "caption_en": "The original 1978 poster"
       }
      ]
     },
@@ -15873,9 +15898,14 @@ window.BOOK = {
      "medium": "布面丙烯",
      "medium_en": "Acrylic on canvas",
      "quote": "达米恩·赫斯特的老朋友马克斯·哈维展出了他的画作《迈拉》（1995）。",
-     "note": "根据迈拉·欣德利 1965 年的警方档案照片放大绘成，画面由一个孩子手掌的石膏模印反复拍印而成。1997 年在皇家艺术学院展出时被观众泼过墨水和鸡蛋。第二张是 1999 年在布鲁克林博物馆的展厅照片。",
-     "note_en": "Painted from Myra Hindley's 1965 police photograph, built up from repeated prints of a cast of a child's hand. At the Royal Academy in 1997 visitors threw ink and eggs at it. The second image is a 1999 gallery view at the Brooklyn Museum.",
+     "note": "根据迈拉·欣德利 1965 年的警方档案照片放大绘成，画面由一个孩子手掌的石膏模印反复拍印而成。1997 年在皇家艺术学院展出时被观众泼过墨水和鸡蛋。第一张来自萨奇画廊；第二张是 1999 年在布鲁克林博物馆的展厅照片。",
+     "note_en": "Painted from Myra Hindley's 1965 police photograph, built up from repeated prints of a cast of a child's hand. At the Royal Academy in 1997 visitors threw ink and eggs at it. The first image comes from the Saatchi Gallery; the second is a 1999 gallery view at the Brooklyn Museum.",
      "links": [
+      {
+       "label": "萨奇画廊",
+       "label_en": "Saatchi Gallery",
+       "url": "https://www.saatchigallery.com/artist/marcus_harvey"
+      },
       {
        "label": "Wikipedia",
        "label_en": "Wikipedia",
@@ -15884,15 +15914,17 @@ window.BOOK = {
      ],
      "images": [
       {
-       "thumb": "https://upload.wikimedia.org/wikipedia/en/1/1a/Marcus-Harvey-Myra.jpg",
+       "thumb": "https://6d49d47bd32a151032ae-907965fc79c9900a93c12efeb23103bd.ssl.cf1.rackcdn.com/artworks/20140409052155_HARVEYmyraHRV0012.jpg",
        "thumb2x": null,
-       "full": "https://upload.wikimedia.org/wikipedia/en/1/1a/Marcus-Harvey-Myra.jpg",
-       "page": "https://en.wikipedia.org/wiki/File:Marcus-Harvey-Myra.jpg",
-       "width": 278,
-       "height": 358,
-       "license": "Fair use",
-       "license_url": "",
-       "author": "Marcus Harvey"
+       "full": "https://6d49d47bd32a151032ae-907965fc79c9900a93c12efeb23103bd.ssl.cf1.rackcdn.com/artworks/20140409052155_HARVEYmyraHRV0012.jpg",
+       "page": "https://www.saatchigallery.com/artist/marcus_harvey",
+       "width": 576,
+       "height": 730,
+       "license": "© Marcus Harvey",
+       "license_url": "https://www.saatchigallery.com/artist/marcus_harvey",
+       "author": "Saatchi Gallery",
+       "caption": "萨奇画廊提供",
+       "caption_en": "Courtesy Saatchi Gallery"
       },
       {
        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Sensation_Young_British_Artists_from_the_Saatchi_Collection_at_the_Brooklyn_Museum_14.jpg/500px-Sensation_Young_British_Artists_from_the_Saatchi_Collection_at_the_Brooklyn_Museum_14.jpg",
@@ -15920,13 +15952,18 @@ window.BOOK = {
      "medium": "动物尸体、玻璃、钢、甲醛溶液",
      "medium_en": "Animal carcasses, glass, steel and formaldehyde solution",
      "quote": "还有他的《自然历史》系列——各种浸泡在福尔马林中的动物尸体",
-     "note": "一个系列，鲨鱼也属于它。两张都是 1999 年“轰动”展在布鲁克林博物馆的展厅照片：第一张是十二个玻璃柜装着切开的两头牛的《从接受万物固有的谎言中获得些许安慰》（1996），第二张左下角是装着一只羊的《离群》（1994），泰特藏有它的一个版本。",
-     "note_en": "A series; the shark belongs to it too. Both images are 1999 gallery views of Sensation at the Brooklyn Museum. The first shows Some Comfort Gained from the Acceptance of the Inherent Lies in Everything (1996), two cows cut up in twelve tanks. The second shows Away from the Flock (1994), a sheep in a tank, at lower left; Tate owns a version of it.",
+     "note": "一个系列，鲨鱼也属于它。第一张是洛杉矶布罗德美术馆藏的《离群》（1994），一只羊泡在玻璃柜里，泰特和苏格兰国家美术馆也各有一个版本。后两张是 1999 年“轰动”展在布鲁克林博物馆的展厅照片：第二张是十二个玻璃柜装着切开的两头牛的《从接受万物固有的谎言中获得些许安慰》（1996），第三张左下角又是《离群》。",
+     "note_en": "A series; the shark belongs to it too. The first image is Away from the Flock (1994), a sheep in a tank, in The Broad, Los Angeles; Tate and the National Galleries of Scotland each hold a version too. The other two are 1999 gallery views of Sensation at the Brooklyn Museum: the second shows Some Comfort Gained from the Acceptance of the Inherent Lies in Everything (1996), two cows cut up in twelve tanks, and the third shows Away from the Flock again at lower left.",
      "links": [
       {
        "label": "Wikipedia",
        "label_en": "Wikipedia",
        "url": "https://en.wikipedia.org/wiki/Damien_Hirst"
+      },
+      {
+       "label": "布罗德美术馆：《离群》",
+       "label_en": "The Broad: Away from the Flock",
+       "url": "https://www.thebroad.org/art/damien-hirst/away-flock"
       },
       {
        "label": "Tate 藏品页（离群）",
@@ -15935,6 +15972,19 @@ window.BOOK = {
       }
      ],
      "images": [
+      {
+       "thumb": "https://www.thebroad.org/sites/default/files/art/hirst_away_from_the_flock.jpg",
+       "thumb2x": null,
+       "full": "https://www.thebroad.org/sites/default/files/art/hirst_away_from_the_flock.jpg",
+       "page": "https://www.thebroad.org/art/damien-hirst/away-flock",
+       "width": 1351,
+       "height": 1080,
+       "license": "© Damien Hirst and Science Ltd. All rights reserved, DACS",
+       "license_url": "https://www.thebroad.org/art/damien-hirst/away-flock",
+       "author": "The Broad",
+       "caption": "《离群》，1994，布罗德美术馆",
+       "caption_en": "Away from the Flock, 1994, The Broad"
+      },
       {
        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Sensation_Young_British_Artists_from_the_Saatchi_Collection_at_the_Brooklyn_Museum_1.jpg/500px-Sensation_Young_British_Artists_from_the_Saatchi_Collection_at_the_Brooklyn_Museum_1.jpg",
        "thumb2x": "https://upload.wikimedia.org/wikipedia/commons/1/17/Sensation_Young_British_Artists_from_the_Saatchi_Collection_at_the_Brooklyn_Museum_1.jpg",
@@ -15974,9 +16024,14 @@ window.BOOK = {
      "medium": "布面家用油漆，在旋转的画布上泼洒而成",
      "medium_en": "Household paint poured onto a spinning canvas",
      "quote": "以及一幅旋转画和一幅圆点画",
-     "note": "一个系列。图中是 2003 年的一幅，题为《美丽的旋转括约肌，哎呀棕色画》。",
-     "note_en": "A series. The image shows one from 2003, titled Beautiful revolving sphincter, oops brown painting.",
+     "note": "一个系列，1995 年开始。图中是苏格兰国家美术馆藏的《美丽的 C 画》（1996），布面家用光漆，直径约 183 厘米。",
+     "note_en": "A series, begun in 1995. The image shows Beautiful C painting (1996), gloss household paint on canvas, about 183 cm across, in the National Galleries of Scotland.",
      "links": [
+      {
+       "label": "苏格兰国家美术馆",
+       "label_en": "National Galleries of Scotland",
+       "url": "https://www.nationalgalleries.org/art-and-artists/68069/beautiful-c-painting"
+      },
       {
        "label": "Wikipedia",
        "label_en": "Wikipedia",
@@ -15985,15 +16040,17 @@ window.BOOK = {
      ],
      "images": [
       {
-       "thumb": "https://upload.wikimedia.org/wikipedia/en/b/b1/Hirst-Beautiful.jpg",
+       "thumb": "https://s3-eu-west-2.amazonaws.com/ngs-mw-prod-v2/6/04/41406/41406.jpg",
        "thumb2x": null,
-       "full": "https://upload.wikimedia.org/wikipedia/en/b/b1/Hirst-Beautiful.jpg",
-       "page": "https://en.wikipedia.org/wiki/File:Hirst-Beautiful.jpg",
-       "width": 327,
-       "height": 304,
-       "license": "Fair use",
-       "license_url": "",
-       "author": "Damien Hirst"
+       "full": "https://s3-eu-west-2.amazonaws.com/ngs-mw-prod-v2/6/04/41406/41406.jpg",
+       "page": "https://www.nationalgalleries.org/art-and-artists/68069/beautiful-c-painting",
+       "width": 600,
+       "height": 595,
+       "license": "© Damien Hirst and Science Ltd. All rights reserved, DACS",
+       "license_url": "https://www.nationalgalleries.org/art-and-artists/68069/beautiful-c-painting",
+       "author": "National Galleries of Scotland",
+       "caption": "《美丽的 C 画》，1996，苏格兰国家美术馆",
+       "caption_en": "Beautiful C painting, 1996, National Galleries of Scotland"
       }
      ]
     },
@@ -16012,6 +16069,11 @@ window.BOOK = {
      "note_en": "It is set with 8,601 diamonds. The book's appendix lists it at White Cube, London.",
      "links": [
       {
+       "label": "白立方画廊",
+       "label_en": "White Cube",
+       "url": "https://www.whitecube.com/artworks/damien-hirst-for-the-love-of-god-15563"
+      },
+      {
        "label": "Wikipedia",
        "label_en": "Wikipedia",
        "url": "https://en.wikipedia.org/wiki/For_the_Love_of_God"
@@ -16019,15 +16081,17 @@ window.BOOK = {
      ],
      "images": [
       {
-       "thumb": "https://upload.wikimedia.org/wikipedia/en/6/6d/Hirst-Love-Of-God.jpg",
+       "thumb": "https://white-cube.transforms.svdcdn.com/production/imported-artworks/Damien-Hirst/For-the-Love-of-God/a18320.jpg?w=2360&q=80&auto=format&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&dm=1688014348&s=53b1acca56eadd0d3356e436469a1677",
        "thumb2x": null,
-       "full": "https://upload.wikimedia.org/wikipedia/en/6/6d/Hirst-Love-Of-God.jpg",
-       "page": "https://en.wikipedia.org/wiki/File:Hirst-Love-Of-God.jpg",
-       "width": 264,
-       "height": 377,
-       "license": "Fair use",
-       "license_url": "",
-       "author": "Damien Hirst"
+       "full": "https://white-cube.transforms.svdcdn.com/production/imported-artworks/Damien-Hirst/For-the-Love-of-God/a18320.jpg?w=2360&q=80&auto=format&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&dm=1688014348&s=53b1acca56eadd0d3356e436469a1677",
+       "page": "https://www.whitecube.com/artworks/damien-hirst-for-the-love-of-god-15563",
+       "width": 2360,
+       "height": 3384,
+       "license": "© Damien Hirst and Science Ltd. All rights reserved, DACS",
+       "license_url": "https://www.whitecube.com/artworks/damien-hirst-for-the-love-of-god-15563",
+       "author": "White Cube",
+       "caption": "白立方画廊提供",
+       "caption_en": "Courtesy White Cube"
       }
      ]
     },
@@ -16044,15 +16108,34 @@ window.BOOK = {
      "quote": "受到这些启发，她创作了雕塑《两个煎鸡蛋和一根烤肉串》（1992，彩图28），这件作品从此成为英国青年艺术家（YBAs）早熟的象征。",
      "links": [
       {
+       "label": "萨奇画廊",
+       "label_en": "Saatchi Gallery",
+       "url": "https://www.saatchigallery.com/artist/sarah_lucas"
+      },
+      {
        "label": "Wikipedia",
        "label_en": "Wikipedia",
        "url": "https://en.wikipedia.org/wiki/Sarah_Lucas"
       }
      ],
-     "images": [],
-     "no_image": "仍受版权保护，维基百科和 Commons 上没有这件作品的图片（Commons 上唯一一张展览照片是 WebP 格式，网页无法显示）",
-     "no_image_en": "Still in copyright; no image on Wikipedia or Commons (the one Commons exhibition photo is a WebP file, which the site cannot show)",
-     "plate_en": 28
+     "images": [
+      {
+       "thumb": "https://6d49d47bd32a151032ae-907965fc79c9900a93c12efeb23103bd.ssl.cf1.rackcdn.com/artworks/sarah_lucas_2.jpg",
+       "thumb2x": null,
+       "full": "https://6d49d47bd32a151032ae-907965fc79c9900a93c12efeb23103bd.ssl.cf1.rackcdn.com/artworks/sarah_lucas_2.jpg",
+       "page": "https://www.saatchigallery.com/artist/sarah_lucas",
+       "width": 700,
+       "height": 547,
+       "license": "© Sarah Lucas",
+       "license_url": "https://www.saatchigallery.com/artist/sarah_lucas",
+       "author": "Saatchi Gallery",
+       "caption": "萨奇画廊提供",
+       "caption_en": "Courtesy Saatchi Gallery"
+      }
+     ],
+     "plate_en": 28,
+     "note": "一张桌子上摆着两个煎鸡蛋、一根烤肉串和一张照片，拼出一个女人的身体。图片来自萨奇画廊。",
+     "note_en": "A table with two fried eggs, a kebab and a photograph, arranged into a woman's body. The image comes from the Saatchi Gallery."
     },
     {
      "id": "lucas-au-naturel",
@@ -16062,12 +16145,17 @@ window.BOOK = {
      "artist_en": "Sarah Lucas",
      "date": "1994",
      "date_en": "1994",
-     "medium": "床垫、水桶、甜瓜、橙子、黄瓜",
-     "medium_en": "Mattress, water bucket, melons, oranges and cucumber",
+     "medium": "床垫、水桶、甜瓜、橙子、黄瓜，84 × 168 × 145 厘米",
+     "medium_en": "Mattress, water bucket, melons, oranges and cucumber, 84 × 168 × 145 cm",
      "quote": "几年后，卢卡斯创作了《裸体》（1994），另一件使用日常材料制作的粗野的（英语“crude”既有“粗糙的”之意，同时也表示“露骨的”，这里两种意思都有）雕塑作品。",
-     "note": "照片是 1999 年“轰动”展在布鲁克林博物馆的展厅照片，左下角的床垫就是它。",
-     "note_en": "The photo is a 1999 gallery view of Sensation at the Brooklyn Museum; the work is the mattress at lower left.",
+     "note": "第一张来自萨奇画廊；第二张是 1999 年“轰动”展在布鲁克林博物馆的展厅照片，左下角的床垫就是它。",
+     "note_en": "The first image comes from the Saatchi Gallery. The second is a 1999 gallery view of Sensation at the Brooklyn Museum; the work is the mattress at lower left.",
      "links": [
+      {
+       "label": "萨奇画廊",
+       "label_en": "Saatchi Gallery",
+       "url": "https://www.saatchigallery.com/artist/sarah_lucas"
+      },
       {
        "label": "Wikipedia",
        "label_en": "Wikipedia",
@@ -16075,6 +16163,19 @@ window.BOOK = {
       }
      ],
      "images": [
+      {
+       "thumb": "https://6d49d47bd32a151032ae-907965fc79c9900a93c12efeb23103bd.ssl.cf1.rackcdn.com/artworks/sarah_lucas_1.jpg",
+       "thumb2x": null,
+       "full": "https://6d49d47bd32a151032ae-907965fc79c9900a93c12efeb23103bd.ssl.cf1.rackcdn.com/artworks/sarah_lucas_1.jpg",
+       "page": "https://www.saatchigallery.com/artist/sarah_lucas",
+       "width": 700,
+       "height": 560,
+       "license": "© Sarah Lucas",
+       "license_url": "https://www.saatchigallery.com/artist/sarah_lucas",
+       "author": "Saatchi Gallery",
+       "caption": "萨奇画廊提供",
+       "caption_en": "Courtesy Saatchi Gallery"
+      },
       {
        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Sensation_Young_British_Artists_from_the_Saatchi_Collection_at_the_Brooklyn_Museum_3.jpg/500px-Sensation_Young_British_Artists_from_the_Saatchi_Collection_at_the_Brooklyn_Museum_3.jpg",
        "thumb2x": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Sensation_Young_British_Artists_from_the_Saatchi_Collection_at_the_Brooklyn_Museum_3.jpg",
@@ -16101,9 +16202,14 @@ window.BOOK = {
      "medium": "帐篷内缝贴布字母、床垫、灯",
      "medium_en": "Appliquéd tent, mattress and light",
      "quote": "把她过去所有情人的名字钉在一顶帐篷上（《1963至1995年曾经和我睡在一起的每一个人》，1995，彩图29）",
-     "note": "帐篷里缝着 102 个名字，不只是情人，也有家人和她流产的孩子。2004 年在伦敦 Momart 仓库的大火中烧毁。第一张是 1999 年在布鲁克林博物馆的展厅照片，第二张是帐篷内部。",
-     "note_en": "The tent holds 102 names: not only lovers but also family members and her aborted foetuses. It was destroyed in the 2004 fire at the Momart warehouse in London. The first image is a 1999 gallery view at the Brooklyn Museum; the second shows the inside.",
+     "note": "帐篷里缝着 102 个名字，不只是情人，也有家人和她流产的孩子。2004 年在伦敦 Momart 仓库的大火中烧毁。第一张来自泽维尔·于夫肯斯画廊，第二张是帐篷内部。",
+     "note_en": "The tent holds 102 names: not only lovers but also family members and her aborted foetuses. It was destroyed in the 2004 fire at the Momart warehouse in London. The first image comes from Xavier Hufkens; the second shows the inside.",
      "links": [
+      {
+       "label": "泽维尔·于夫肯斯画廊",
+       "label_en": "Xavier Hufkens",
+       "url": "https://www.xavierhufkens.com/artworks/tracey-emin-everyone-i-have-ever-slept-with-1963-1995"
+      },
       {
        "label": "Wikipedia",
        "label_en": "Wikipedia",
@@ -16112,17 +16218,17 @@ window.BOOK = {
      ],
      "images": [
       {
-       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Sensation_Young_British_Artists_from_the_Saatchi_Collection_at_the_Brooklyn_Museum_13.jpg/500px-Sensation_Young_British_Artists_from_the_Saatchi_Collection_at_the_Brooklyn_Museum_13.jpg",
-       "thumb2x": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Sensation_Young_British_Artists_from_the_Saatchi_Collection_at_the_Brooklyn_Museum_13.jpg",
-       "full": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Sensation_Young_British_Artists_from_the_Saatchi_Collection_at_the_Brooklyn_Museum_13.jpg",
-       "page": "https://commons.wikimedia.org/wiki/File:Sensation_Young_British_Artists_from_the_Saatchi_Collection_at_the_Brooklyn_Museum_13.jpg",
-       "width": 768,
-       "height": 513,
-       "license": "No restrictions",
-       "license_url": "",
-       "author": "Brooklyn Museum",
-       "caption": "“轰动”展，布鲁克林博物馆，1999",
-       "caption_en": "Sensation exhibition, Brooklyn Museum, 1999"
+       "thumb": "https://xavierhufkens.imgix.net/artworks/emin-te561-1053x726.69818342868.jpg",
+       "thumb2x": null,
+       "full": "https://xavierhufkens.imgix.net/artworks/emin-te561-1053x726.69818342868.jpg",
+       "page": "https://www.xavierhufkens.com/artworks/tracey-emin-everyone-i-have-ever-slept-with-1963-1995",
+       "width": 1053,
+       "height": 727,
+       "license": "© Tracey Emin, all rights reserved, DACS",
+       "license_url": "https://www.xavierhufkens.com/artworks/tracey-emin-everyone-i-have-ever-slept-with-1963-1995",
+       "author": "Xavier Hufkens",
+       "caption": "泽维尔·于夫肯斯画廊提供",
+       "caption_en": "Courtesy Xavier Hufkens"
       },
       {
        "thumb": "https://upload.wikimedia.org/wikipedia/en/a/a5/Emin-Tent-Interior.jpg",
@@ -16151,18 +16257,35 @@ window.BOOK = {
      "medium": "手工印字 T 恤衫",
      "medium_en": "Hand-printed T-shirts",
      "quote": "她们制作了许多T恤衫，上面印有一行标语，包括有“完整的屁眼”“精子数”“我是如此混账”。",
-     "note": "1993 年两人在伦敦东区贝斯纳尔格林路开了半年“商店”（The Shop），出售自制的 T 恤、烟灰缸等小物件。",
-     "note_en": "In 1993 the two ran The Shop on Bethnal Green Road in east London for six months, selling home-made T-shirts, ashtrays and other small objects.",
+     "note": "1993 年两人在伦敦东区贝斯纳尔格林路开了半年“商店”（The Shop），出售自制的 T 恤、烟灰缸等小物件。书中说的 T 恤没有找到合适的图。这里用泰特藏的《商店的最后一夜 3.7.93》作参照：关店那晚两人把店里剩下的徽章等小物件缝在一块布上。",
+     "note_en": "In 1993 the two ran The Shop on Bethnal Green Road in east London for six months, selling home-made T-shirts, ashtrays and other small objects. No suitable image of the T-shirts the book mentions was found. For comparison, the image shows Tate's The Last Night of the Shop 3.7.93: on the night The Shop closed, the two sewed the badges and other small items left in the shop onto a cloth.",
      "links": [
+      {
+       "label": "泰特：《商店的最后一夜 3.7.93》",
+       "label_en": "Tate: The Last Night of the Shop 3.7.93",
+       "url": "https://www.tate.org.uk/art/artworks/emin-lucas-the-last-night-of-the-shop-3-7-93-t07605"
+      },
       {
        "label": "Wikipedia",
        "label_en": "Wikipedia",
        "url": "https://en.wikipedia.org/wiki/Tracey_Emin"
       }
      ],
-     "images": [],
-     "no_image": "仍受版权保护，维基百科和 Commons 上都没有图片",
-     "no_image_en": "Still in copyright; no image on Wikipedia or Commons"
+     "images": [
+      {
+       "thumb": "https://media.tate.org.uk/art/images/work/T/T07/T07605_9.jpg",
+       "thumb2x": "https://media.tate.org.uk/art/images/work/T/T07/T07605_10.jpg",
+       "full": "https://media.tate.org.uk/art/images/work/T/T07/T07605_10.jpg",
+       "page": "https://www.tate.org.uk/art/artworks/emin-lucas-the-last-night-of-the-shop-3-7-93-t07605",
+       "width": 1284,
+       "height": 1536,
+       "license": "Photo © Tate",
+       "license_url": "https://www.tate.org.uk/art/artworks/emin-lucas-the-last-night-of-the-shop-3-7-93-t07605",
+       "author": "Tate",
+       "caption": "参照：《商店的最后一夜 3.7.93》，泰特",
+       "caption_en": "For comparison: The Last Night of the Shop 3.7.93, Tate"
+      }
+     ]
     },
     {
      "id": "emin-letters",
