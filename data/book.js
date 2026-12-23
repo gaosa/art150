@@ -13244,18 +13244,48 @@ window.BOOK = {
      "medium": "即兴演出，纽约鲁本美术馆",
      "medium_en": "Happening at the Reuben Gallery, New York",
      "quote": "这一作品称为《6处18次即兴演出》（1959），按计划分成六幕，每一幕有三个即兴表演。",
-     "note": "这是卡普罗第一件以“即兴演出”（Happening）为名公开展示的作品。",
-     "note_en": "It was the first work Kaprow showed in public under the name Happening.",
+     "note": "这是卡普罗第一件以“即兴演出”（Happening）为名公开展示的作品。图为弗雷德·麦克达拉当时拍的照片，纽约现代艺术博物馆藏有 14 张。",
+     "note_en": "It was the first work Kaprow showed in public under the name Happening. The images are photographs Fred W. McDarrah took at the time; the Museum of Modern Art, New York, holds fourteen of them.",
      "links": [
+      {
+       "label": "MoMA：14 张现场照片",
+       "label_en": "MoMA: 14 photographs",
+       "url": "https://www.moma.org/collection/works/associatedworks/173008"
+      },
       {
        "label": "Wikipedia（艾伦·卡普罗）",
        "label_en": "Wikipedia (Allan Kaprow)",
        "url": "https://en.wikipedia.org/wiki/Allan_Kaprow"
       }
      ],
-     "images": [],
-     "no_image": "仍受版权保护，维基上没有这次演出的照片",
-     "no_image_en": "Still in copyright; no photo of the event on Wikipedia or Commons"
+     "images": [
+      {
+       "thumb": "https://www.moma.org/media/W1siZiIsIjMwMjA4MCJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA4MCAtcmVzaXplIDI1NngyNTZcdTAwM2UiXV0.jpg?sha=a7ce46af0aa35f1e",
+       "thumb2x": null,
+       "full": "https://www.moma.org/media/W1siZiIsIjMwMjA4MCJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDIwMDB4MjAwMFx1MDAzZSJdXQ.jpg?sha=2fb4df5afdc0e236",
+       "page": "https://www.moma.org/collection/works/173009",
+       "width": 1966,
+       "height": 2000,
+       "license": "© Fred W. McDarrah Estate",
+       "license_url": "https://www.moma.org/collection/works/173009",
+       "author": "Fred W. McDarrah / MoMA",
+       "caption": "鲁本美术馆，1959 年 10 月，麦克达拉摄",
+       "caption_en": "Reuben Gallery, October 1959, photo by Fred W. McDarrah"
+      },
+      {
+       "thumb": "https://www.moma.org/media/W1siZiIsIjMwMjA4NSJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA4MCAtcmVzaXplIDI1NngyNTZcdTAwM2UiXV0.jpg?sha=ef9d75bb2fc5437a",
+       "thumb2x": null,
+       "full": "https://www.moma.org/media/W1siZiIsIjMwMjA4NSJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDIwMDB4MjAwMFx1MDAzZSJdXQ.jpg?sha=4ee7f321005694fc",
+       "page": "https://www.moma.org/collection/works/173015",
+       "width": 2000,
+       "height": 1997,
+       "license": "© Fred W. McDarrah Estate",
+       "license_url": "https://www.moma.org/collection/works/173015",
+       "author": "Fred W. McDarrah / MoMA",
+       "caption": "现场在墙上作画",
+       "caption_en": "Painting a wall during the event"
+      }
+     ]
     },
     {
      "id": "klein-blue-monochromes",
@@ -13422,18 +13452,35 @@ window.BOOK = {
      "medium": "行为艺术：在都灵街头推着报纸球行走",
      "medium_en": "Performance: rolling a newspaper sphere through the streets of Turin",
      "quote": "60年代中期，在一次奇异有趣的行为艺术《行走的雕塑》（1967）里，他便实践了这一理念，当时他带着用报纸制成的一米高的巨球《报纸球》（1966）在都灵大街上行走，五花八门的人与其为伴。",
-     "note": "意大利文原名 Scultura da passeggio。",
-     "note_en": "Its Italian title is Scultura da passeggio.",
+     "note": "意大利文原名 Scultura da passeggio。1967 年 12 月 4 日在都灵街头进行。图为乌戈·内斯波洛的影片《早安，米开朗基罗》（1968）里的几帧画面，来自艺术家官网。",
+     "note_en": "Its Italian title is Scultura da passeggio. It took place in the streets of Turin on 4 December 1967. The image shows frames from Ugo Nespolo's film Buongiorno Michelangelo (1968), from the artist's website.",
      "links": [
+      {
+       "label": "皮斯特莱托官网",
+       "label_en": "Pistoletto's website",
+       "url": "https://www.pistoletto.it/eng/gallerie/amz02.htm"
+      },
       {
        "label": "Wikipedia（米开朗基罗·皮斯特莱托）",
        "label_en": "Wikipedia (Michelangelo Pistoletto)",
        "url": "https://en.wikipedia.org/wiki/Michelangelo_Pistoletto"
       }
      ],
-     "images": [],
-     "no_image": "仍受版权保护，维基上没有这次表演的照片",
-     "no_image_en": "Still in copyright; no photo of the performance on Wikipedia or Commons"
+     "images": [
+      {
+       "thumb": "https://www.pistoletto.it/img/as_mc_zoo/passeggiataconlasfera.jpg",
+       "thumb2x": null,
+       "full": "https://www.pistoletto.it/img/as_mc_zoo/passeggiataconlasfera.jpg",
+       "page": "https://www.pistoletto.it/eng/gallerie/amz02.htm",
+       "width": 860,
+       "height": 500,
+       "license": "© Michelangelo Pistoletto",
+       "license_url": "https://www.pistoletto.it/eng/gallerie/amz02.htm",
+       "author": "Ugo Nespolo / Fondazione Pistoletto",
+       "caption": "内斯波洛影片中的画面",
+       "caption_en": "Frames from Ugo Nespolo's film"
+      }
+     ]
     },
     {
      "id": "pistoletto-newspaper-sphere",
@@ -13525,18 +13572,35 @@ window.BOOK = {
      "medium": "装置：拴在画廊墙边的 12 匹活马",
      "medium_en": "Installation: 12 live horses tethered to the gallery walls",
      "quote": "1969年，他在罗马的一家美术馆展出了他的装置艺术《无题（12匹马）》，由12匹打着响鼻、嘶鸣着的活马构成",
-     "note": "展于罗马的阿提科画廊（Galleria L'Attico）。",
-     "note_en": "Shown at the Galleria L'Attico in Rome.",
+     "note": "展于罗马的阿提科画廊（Galleria L'Attico）。图为克劳迪奥·阿巴特当时拍的照片，来自圣艾蒂安现代艺术博物馆的网站，图很小。",
+     "note_en": "Shown at the Galleria L'Attico in Rome. The image shows Claudio Abate's photographs from the time, from the website of the Musée d'art moderne et contemporain de Saint-Étienne, and it is small.",
      "links": [
+      {
+       "label": "圣艾蒂安现代艺术博物馆",
+       "label_en": "MAMC Saint-Étienne",
+       "url": "https://mamc.saint-etienne-metropole.fr/fr/visite-entrare-nellopera"
+      },
       {
        "label": "Wikipedia（简尼斯·库奈利斯）",
        "label_en": "Wikipedia (Jannis Kounellis)",
        "url": "https://en.wikipedia.org/wiki/Jannis_Kounellis"
       }
      ],
-     "images": [],
-     "no_image": "仍受版权保护，维基上没有图片",
-     "no_image_en": "Still in copyright; no image on Wikipedia or Commons"
+     "images": [
+      {
+       "thumb": "https://mamc.saint-etienne-metropole.fr/sites/default/files/upload/medias/images/VISITE-CONFINEE-Entrare-03-Kounellis-dodicicavallivivi-600.jpg",
+       "thumb2x": null,
+       "full": "https://mamc.saint-etienne-metropole.fr/sites/default/files/upload/medias/images/VISITE-CONFINEE-Entrare-03-Kounellis-dodicicavallivivi-600.jpg",
+       "page": "https://mamc.saint-etienne-metropole.fr/fr/visite-entrare-nellopera",
+       "width": 600,
+       "height": 264,
+       "license": "© Adagp, Paris; photos Claudio Abate",
+       "license_url": "https://mamc.saint-etienne-metropole.fr/fr/visite-entrare-nellopera",
+       "author": "Claudio Abate",
+       "caption": "阿提科画廊，1969，阿巴特摄",
+       "caption_en": "Galleria L'Attico, 1969, photos by Claudio Abate"
+      }
+     ]
     },
     {
      "id": "beuys-the-pack",
@@ -13617,9 +13681,19 @@ window.BOOK = {
      "medium": "行为艺术，纽约勒内·布洛克画廊",
      "medium_en": "Action at the René Block Gallery, New York",
      "quote": "在一个名为《我爱美国，美国爱我》（1974）的行为艺术“行动”中，博伊斯将自己关在一个笼子里长达一周，只有一只产于北美原野的小狼相伴。",
-     "note": "书中说一周；通常的记载是连续三天、每天八小时，与一只郊狼同处画廊里一个用铁丝网隔开的空间。图片是当时的记录照片。",
-     "note_en": "The book says a week. Most accounts give three days, eight hours a day, shut in with a coyote behind a wire-mesh partition in the gallery. The image is a documentary photo of the action.",
+     "note": "书中说一周；通常的记载是连续三天、每天八小时，与一只郊狼同处画廊里一个用铁丝网隔开的空间。第一张是卡罗琳·蒂斯德尔 1974 年 5 月拍的照片，来自杜塞尔多夫北威州艺术收藏馆的新闻资料；第二张是记录影片的截图，旧金山现代艺术博物馆藏。",
+     "note_en": "The book says a week. Most accounts give three days, eight hours a day, shut in with a coyote behind a wire-mesh partition in the gallery. The first image is Caroline Tisdall's photograph of May 1974, from the press material of the Kunstsammlung Nordrhein-Westfalen, Düsseldorf. The second is a still from the film of the action, in SFMOMA.",
      "links": [
+      {
+       "label": "北威州艺术收藏馆",
+       "label_en": "Kunstsammlung NRW",
+       "url": "https://www.kunstsammlung.de/en/press/everyone-is-an-artist-cosmopolitical-exercises-with-joseph-beuys"
+      },
+      {
+       "label": "SFMOMA",
+       "label_en": "SFMOMA",
+       "url": "https://www.sfmoma.org/artwork/2014.6/"
+      },
       {
        "label": "Wikipedia",
        "label_en": "Wikipedia",
@@ -13628,30 +13702,30 @@ window.BOOK = {
      ],
      "images": [
       {
-       "thumb": "https://www.moma.org/media/W1siZiIsIjI1NTAyNCJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDUxMng1MTJcdTAwM2UiXV0.jpg?sha=4d8b78bcc7f66428",
-       "thumb2x": "https://www.moma.org/media/W1siZiIsIjI1NTAyNCJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDEwMjR4MTAyNFx1MDAzZSJdXQ.jpg?sha=de04f513b6c92616",
-       "full": "https://www.moma.org/media/W1siZiIsIjI1NTAyNCJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDIwMDB4MjAwMFx1MDAzZSJdXQ.jpg?sha=45ff986d93eae6a2",
-       "page": "https://www.moma.org/collection/works/118241",
-       "width": 640,
-       "height": 480,
-       "license": "Image © MoMA",
-       "license_url": "https://www.moma.org/collection/works/118241",
-       "author": "MoMA",
-       "caption": "1974，MoMA 藏",
-       "caption_en": "1974, Museum of Modern Art"
+       "thumb": "https://www.kunstsammlung.de/press/9__Beuys_america__5_sw_beuys_stoff_coyote_raum_1.jpg",
+       "thumb2x": null,
+       "full": "https://www.kunstsammlung.de/press/9__Beuys_america__5_sw_beuys_stoff_coyote_raum_1.jpg",
+       "page": "https://www.kunstsammlung.de/en/press/everyone-is-an-artist-cosmopolitical-exercises-with-joseph-beuys",
+       "width": 2532,
+       "height": 1924,
+       "license": "Photo © Caroline Tisdall, VG Bild-Kunst, Bonn",
+       "license_url": "https://www.kunstsammlung.de/en/press/everyone-is-an-artist-cosmopolitical-exercises-with-joseph-beuys",
+       "author": "Caroline Tisdall",
+       "caption": "勒内·布洛克画廊，1974 年 5 月，蒂斯德尔摄",
+       "caption_en": "René Block Gallery, May 1974, photo by Caroline Tisdall"
       },
       {
-       "thumb": "https://upload.wikimedia.org/wikipedia/en/e/e3/I_Like_America_and_America_Likes_Me.jpg",
+       "thumb": "https://d1hhug17qm51in.cloudfront.net/www-media/2022/01/28230705/2014.6_I_Like_America_0047679_300DPI-Large-TIFF_4000-pixels-long-scaled.jpg",
        "thumb2x": null,
-       "full": "https://upload.wikimedia.org/wikipedia/en/e/e3/I_Like_America_and_America_Likes_Me.jpg",
-       "page": "https://en.wikipedia.org/wiki/File:I_Like_America_and_America_Likes_Me.jpg",
-       "width": 391,
-       "height": 255,
-       "license": "Fair use",
-       "license_url": "",
-       "author": "",
-       "caption": "现场记录照片，1974",
-       "caption_en": "Documentary photo, 1974"
+       "full": "https://d1hhug17qm51in.cloudfront.net/www-media/2022/01/28230705/2014.6_I_Like_America_0047679_300DPI-Large-TIFF_4000-pixels-long-scaled.jpg",
+       "page": "https://www.sfmoma.org/artwork/2014.6/",
+       "width": 2560,
+       "height": 1814,
+       "license": "© Estate of Joseph Beuys / VG Bild-Kunst",
+       "license_url": "https://www.sfmoma.org/artwork/2014.6/",
+       "author": "San Francisco Museum of Modern Art",
+       "caption": "影片截图，SFMOMA 藏",
+       "caption_en": "Film still, SFMOMA"
       }
      ]
     },
@@ -13666,18 +13740,48 @@ window.BOOK = {
      "medium": "行为艺术，杜塞尔多夫施梅拉画廊",
      "medium_en": "Action at the Galerie Schmela, Düsseldorf",
      "quote": "但还有一次更怪诞的，给人留下的印象也更深刻：《怎样向一只死兔子解释绘画》（1965），这是我衷心希望能参加的事件之一。",
-     "note": "1965 年 11 月 26 日在博伊斯首次个展开幕时上演。",
-     "note_en": "Performed on 26 November 1965 at the opening of Beuys's first solo show at the gallery.",
+     "note": "1965 年 11 月 26 日在博伊斯首次个展开幕时上演。观众被挡在门外，只能隔着橱窗看。第一张是乌特·克洛普豪斯拍的照片；第二张是同一场的现场照片，门口挤着观众。都来自达姆施塔特黑森州立博物馆“博伊斯展厅”（Block Beuys）的网站。",
+     "note_en": "Performed on 26 November 1965 at the opening of Beuys's first solo show at the gallery. The audience was kept outside and watched through the window. The first image is Ute Klophaus's photograph; the second is another photo of the action, with the audience crowding the doorway. Both come from the Block Beuys website of the Hessisches Landesmuseum Darmstadt.",
      "links": [
+      {
+       "label": "Block Beuys（达姆施塔特）",
+       "label_en": "Block Beuys, Darmstadt",
+       "url": "https://blockbeuys.hlmd.de/de/geschichte/aktionen/wie-man-dem-toten-hasen-die-bilder-erklaert-1965"
+      },
       {
        "label": "Wikipedia",
        "label_en": "Wikipedia",
        "url": "https://en.wikipedia.org/wiki/How_to_Explain_Pictures_to_a_Dead_Hare"
       }
      ],
-     "images": [],
-     "no_image": "仍受版权保护，维基上没有这次表演的照片",
-     "no_image_en": "Still in copyright; no photo of the action on Wikipedia or Commons"
+     "images": [
+      {
+       "thumb": "https://img2.storyblok.com/640x0/filters:quality(80)/f/128870/2259x3376/5e1c92ffbb/aktion-wie-man-dem-toten-hasen.jpg",
+       "thumb2x": null,
+       "full": "https://a.storyblok.com/f/128870/2259x3376/5e1c92ffbb/aktion-wie-man-dem-toten-hasen.jpg",
+       "page": "https://blockbeuys.hlmd.de/de/geschichte/aktionen/wie-man-dem-toten-hasen-die-bilder-erklaert-1965",
+       "width": 2259,
+       "height": 3376,
+       "license": "© Stiftung Museum Schloss Moyland",
+       "license_url": "https://blockbeuys.hlmd.de/de/geschichte/aktionen/wie-man-dem-toten-hasen-die-bilder-erklaert-1965",
+       "author": "Ute Klophaus",
+       "caption": "克洛普豪斯摄，1965",
+       "caption_en": "Photo by Ute Klophaus, 1965"
+      },
+      {
+       "thumb": "https://img2.storyblok.com/960x596/filters:quality(80)/f/128870/4227x2623/8729579c5a/aktion-wie-man-dem-toten-hasen.jpg",
+       "thumb2x": null,
+       "full": "https://a.storyblok.com/f/128870/4227x2623/8729579c5a/aktion-wie-man-dem-toten-hasen.jpg",
+       "page": "https://blockbeuys.hlmd.de/de/geschichte/aktionen/wie-man-dem-toten-hasen-die-bilder-erklaert-1965",
+       "width": 4227,
+       "height": 2623,
+       "license": "© VG Bild-Kunst",
+       "license_url": "https://blockbeuys.hlmd.de/de/geschichte/aktionen/wie-man-dem-toten-hasen-die-bilder-erklaert-1965",
+       "author": "Block Beuys, Hessisches Landesmuseum Darmstadt",
+       "caption": "施梅拉画廊，门口的观众",
+       "caption_en": "Galerie Schmela, with the audience at the door"
+      }
+     ]
     },
     {
      "id": "ono-cut-piece",
@@ -13786,14 +13890,33 @@ window.BOOK = {
      "quote": "《收藏家》（1990—1992）是阿里斯拍摄的一部电影，他在其中拖着一只装有磁铁轮的玩具狗，一边走一边沿街收集金属薄片、大头钉和硬币。",
      "links": [
       {
+       "label": "阿里斯官网",
+       "label_en": "Francis Alÿs's website",
+       "url": "https://francisalys.com/the-collector-2/"
+      },
+      {
        "label": "Wikipedia（弗朗西斯·阿里斯）",
        "label_en": "Wikipedia (Francis Alÿs)",
        "url": "https://en.wikipedia.org/wiki/Francis_Al%C3%BFs"
       }
      ],
-     "images": [],
-     "no_image": "仍受版权保护，维基上没有图片",
-     "no_image_en": "Still in copyright; no image on Wikipedia or Commons"
+     "images": [
+      {
+       "thumb": "https://francisalys.com/wp-content/uploads/2024/07/TheCollector_Full-768x508.jpg",
+       "thumb2x": null,
+       "full": "https://francisalys.com/wp-content/uploads/2024/07/TheCollector_Full.jpg",
+       "page": "https://francisalys.com/the-collector-2/",
+       "width": 1000,
+       "height": 662,
+       "license": "© Francis Alÿs",
+       "license_url": "https://francisalys.com/the-collector-2/",
+       "author": "Francis Alÿs",
+       "caption": "墨西哥城，1990—1992",
+       "caption_en": "Mexico City, 1990–92"
+      }
+     ],
+     "note": "阿里斯拖着这只带磁铁轮子的小玩具在街上走，让它沿路吸起金属碎屑。图片来自艺术家官网。",
+     "note_en": "Alÿs pulled the small magnetic toy through the streets so that it picked up scraps of metal along the way. The image comes from the artist's website."
     },
     {
      "id": "alys-re-enactments",
