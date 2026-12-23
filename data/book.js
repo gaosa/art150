@@ -11168,13 +11168,18 @@ window.BOOK = {
      "medium": "布面油画（共六幅）",
      "medium_en": "Oil on canvas (six paintings)",
      "quote": "他创作于1950—1953年间的最著名的《女人》系列（共六幅画）恰好证实了这一点。",
-     "note": "系列共六幅，《女人1》到《女人6》。这里以《女人3》（私人收藏）和《女人6》（匹兹堡卡内基艺术博物馆）为例；《女人1》见本章下文。仍受版权保护，维基上只有小图。",
-     "note_en": "The series has six paintings, Woman I to Woman VI. The images show Woman III (private collection) and Woman VI (Carnegie Museum of Art, Pittsburgh) as examples; Woman I has its own entry below. The series is still in copyright, so Wikipedia has only small images.",
+     "note": "系列共六幅，《女人1》到《女人6》。这里以《女人3》（私人收藏）和《女人6》（匹兹堡卡内基艺术博物馆）为例；《女人1》见本章下文。《女人3》维基上只有小图；《女人6》的图来自卡内基艺术博物馆。",
+     "note_en": "The series has six paintings, Woman I to Woman VI. The images show Woman III (private collection) and Woman VI (Carnegie Museum of Art, Pittsburgh) as examples; Woman I has its own entry below. Wikipedia has only a small image of Woman III. The image of Woman VI comes from the Carnegie Museum of Art.",
      "links": [
       {
        "label": "Wikipedia（《女人3》）",
        "label_en": "Wikipedia (Woman III)",
        "url": "https://en.wikipedia.org/wiki/Woman_III"
+      },
+      {
+       "label": "卡内基艺术博物馆",
+       "label_en": "Carnegie Museum of Art",
+       "url": "https://carnegieart.org/resource/g-david-thompson-a-pittsburgh-art-patron-and-his-collection/"
       }
      ],
      "images": [
@@ -11192,15 +11197,15 @@ window.BOOK = {
        "caption_en": "Woman III, 1951–53"
       },
       {
-       "thumb": "https://upload.wikimedia.org/wikipedia/en/4/48/Woman_VI_by_Willem_de_Kooning_1953.jpg",
+       "thumb": "https://carnegieart.org/wp-content/uploads/2015/08/1009422_1600px-768x900.jpg",
        "thumb2x": null,
-       "full": "https://upload.wikimedia.org/wikipedia/en/4/48/Woman_VI_by_Willem_de_Kooning_1953.jpg",
-       "page": "https://en.wikipedia.org/wiki/File:Woman_VI_by_Willem_de_Kooning_1953.jpg",
-       "width": 279,
-       "height": 325,
-       "license": "Fair use",
-       "license_url": "",
-       "author": "Willem de Kooning",
+       "full": "https://carnegieart.org/wp-content/uploads/2015/08/1009422_1600px.jpg",
+       "page": "https://carnegieart.org/resource/g-david-thompson-a-pittsburgh-art-patron-and-his-collection/",
+       "width": 1600,
+       "height": 1874,
+       "license": "© The Willem de Kooning Foundation / ARS",
+       "license_url": "https://carnegieart.org/resource/g-david-thompson-a-pittsburgh-art-patron-and-his-collection/",
+       "author": "Carnegie Museum of Art",
        "caption": "《女人6》，1953，卡内基艺术博物馆",
        "caption_en": "Woman VI, 1953, Carnegie Museum of Art"
       }
@@ -11849,16 +11854,35 @@ window.BOOK = {
      "title_en": "Light Bulb",
      "artist": "贾斯培·琼斯",
      "artist_en": "Jasper Johns",
-     "date": "书中作 1961",
-     "date_en": "1961 in the book",
-     "medium": "纸上素描",
-     "medium_en": "Drawing on paper",
+     "date": "1958（书中作 1961）",
+     "date_en": "1958 (1961 in the book)",
+     "medium": "纸上石墨淡彩和石墨，约 17.8 × 24.1 厘米",
+     "medium_en": "Graphite wash and graphite on paper, about 17.8 × 24.1 cm",
      "quote": "沃霍尔买了琼斯在1961年创作的描绘一个电灯泡的作品",
-     "note": "书中没有点出作品名。一般的说法是沃霍尔 1961 年在卡斯泰利画廊买下琼斯一幅画灯泡的素描（约 1958 年），书中写成了 1961 年创作；具体是哪一幅未能确认。",
-     "note_en": "The book does not name the work. The usual account is that Warhol bought a Johns drawing of a light bulb (c.1958) at the Castelli gallery in 1961; the book gives 1961 as the date it was made. Which drawing it was is not confirmed here.",
-     "images": [],
-     "no_image": "仍受版权保护，作品也未能确认，维基上没有图片",
-     "no_image_en": "Still in copyright, and the exact work is not confirmed; no image on Wikipedia or Commons"
+     "note": "书中没有点出作品名。一般的说法是沃霍尔 1961 年在卡斯泰利画廊买下琼斯一幅画灯泡的素描，书中写成了 1961 年创作。这里很可能就是那一幅：威斯康星大学查森艺术博物馆藏的《灯泡》（1958），来源记录是卡斯泰利画廊 → 沃霍尔 → 1988 年苏富比沃霍尔遗产拍卖（第 3353 号拍品）。购买年份未能独立核实。",
+     "note_en": "The book does not name the work. The usual account is that Warhol bought a Johns drawing of a light bulb at the Castelli gallery in 1961; the book gives 1961 as the date it was made. This is very likely that drawing: Light Bulb (1958) in the Chazen Museum of Art, University of Wisconsin. Its provenance runs from Leo Castelli Gallery to Warhol, then to his estate sale at Sotheby's in 1988 (lot 3353). The year of the purchase is not independently confirmed.",
+     "images": [
+      {
+       "thumb": "https://chaz-embark2.doit.wisc.edu/Media/images/Final_Web_size/2010s/2012_54_60.jpg",
+       "thumb2x": null,
+       "full": "https://chaz-embark2.doit.wisc.edu/Media/images/Final_Web_size/2010s/2012_54_60.jpg",
+       "page": "https://chazen.wisc.edu/collection/21721/light-bulb/",
+       "width": 1000,
+       "height": 754,
+       "license": "© Jasper Johns / VAGA at ARS, New York",
+       "license_url": "https://chazen.wisc.edu/collection/21721/light-bulb/",
+       "author": "Chazen Museum of Art",
+       "caption": "查森艺术博物馆藏（2012.54.60）",
+       "caption_en": "Chazen Museum of Art (2012.54.60)"
+      }
+     ],
+     "links": [
+      {
+       "label": "查森艺术博物馆",
+       "label_en": "Chazen Museum of Art",
+       "url": "https://chazen.wisc.edu/collection/21721/light-bulb/"
+      }
+     ]
     },
     {
      "id": "johns-flag",
@@ -11907,9 +11931,14 @@ window.BOOK = {
      "medium": "组合：油彩、纸、布、印刷品、金属、木头、橡胶鞋跟和网球，置于带轮木台上的安哥拉山羊标本与橡胶轮胎",
      "medium_en": "Combine: oil, paper, fabric, printed reproductions, metal, wood, rubber shoe heel and tennis ball, with a stuffed Angora goat and a rubber tyre on a wooden platform on four castors",
      "quote": "这使他在如《字母组合》（1955—1959，彩图24）这类作品中找到了他的艺术之声。",
-     "note": "藏于斯德哥尔摩现代美术馆。维基上没有最终版（第三版，山羊站在带轮木台上）的图片；这里是两张早期状态的照片，正好对应书中的过程：先把山羊靠在一块面板前（第一版，1955），后来给它套上轮胎（第二版，1956）。",
-     "note_en": "In the Moderna Museet, Stockholm. Wikipedia has no image of the final, third state, with the goat on a wheeled platform. These two photos show earlier states, which match the story in the book: first the goat against a panel (first state, 1955), then with the tyre (second state, 1956).",
+     "note": "藏于斯德哥尔摩现代美术馆。第一张是最终版（第三版，山羊套着轮胎站在带轮木台上），来自劳申伯格基金会。后两张是早期状态的照片，正好对应书中的过程：先把山羊靠在一块面板前（第一版，1955），后来给它套上轮胎（第二版，1956）。",
+     "note_en": "In the Moderna Museet, Stockholm. The first image is the final, third state, with the goat in its tyre on a wheeled platform, from the Robert Rauschenberg Foundation. The other two show earlier states, which match the story in the book: first the goat against a panel (first state, 1955), then with the tyre (second state, 1956).",
      "links": [
+      {
+       "label": "劳申伯格基金会",
+       "label_en": "Robert Rauschenberg Foundation",
+       "url": "https://www.rauschenbergfoundation.org/art/artwork/monogram"
+      },
       {
        "label": "Wikipedia",
        "label_en": "Wikipedia",
@@ -11917,6 +11946,19 @@ window.BOOK = {
       }
      ],
      "images": [
+      {
+       "thumb": "https://www.rauschenbergfoundation.org/sites/default/files/2026-12/59.024_00.jpg",
+       "thumb2x": null,
+       "full": "https://www.rauschenbergfoundation.org/sites/default/files/2026-12/59.024_00.jpg",
+       "page": "https://www.rauschenbergfoundation.org/art/artwork/monogram",
+       "width": 2000,
+       "height": 1681,
+       "license": "© Robert Rauschenberg Foundation",
+       "license_url": "https://www.rauschenbergfoundation.org/art/artwork/monogram",
+       "author": "Robert Rauschenberg Foundation",
+       "caption": "最终版，1959，斯德哥尔摩现代美术馆",
+       "caption_en": "Final state, 1959, Moderna Museet"
+      },
       {
        "thumb": "https://upload.wikimedia.org/wikipedia/en/9/90/Monogram_First_State_%28Robert_Rauschenberg%29.jpeg",
        "thumb2x": null,
@@ -11986,11 +12028,30 @@ window.BOOK = {
      "medium": "布面白色家用涂料，一至七块画板不等",
      "medium_en": "White house paint on canvas, in one to seven panels",
      "quote": "他还创作了一系列《白色绘画》（1951），对抽象表现主义戏弄了一番",
-     "note": "书末附录把它列在旧金山现代艺术博物馆。",
-     "note_en": "The book's appendix lists it at the San Francisco Museum of Modern Art.",
-     "images": [],
-     "no_image": "仍受版权保护，维基百科和 Commons 上都没有图片",
-     "no_image_en": "Still in copyright; no image on Wikipedia or Commons"
+     "note": "书末附录把它列在旧金山现代艺术博物馆。图为该馆藏的三联版（98.308.A-C），布面乳胶漆，182.9 × 274.3 厘米。",
+     "note_en": "The book's appendix lists it at the San Francisco Museum of Modern Art. The image shows that museum's three-panel version (98.308.A-C), latex paint on canvas, 182.9 × 274.3 cm.",
+     "images": [
+      {
+       "thumb": "https://d1hhug17qm51in.cloudfront.net/www-media/2026/08/12220321/98.308.A-C_01_H02-300x203.jpg",
+       "thumb2x": null,
+       "full": "https://d1hhug17qm51in.cloudfront.net/www-media/2026/08/12220321/98.308.A-C_01_H02.jpg",
+       "page": "https://www.sfmoma.org/artwork/98.308.A-C/",
+       "width": 2048,
+       "height": 1386,
+       "license": "© Robert Rauschenberg Foundation",
+       "license_url": "https://www.sfmoma.org/artwork/98.308.A-C/",
+       "author": "San Francisco Museum of Modern Art",
+       "caption": "三联版，SFMOMA 藏",
+       "caption_en": "Three-panel version, SFMOMA"
+      }
+     ],
+     "links": [
+      {
+       "label": "SFMOMA",
+       "label_en": "SFMOMA",
+       "url": "https://www.sfmoma.org/artwork/98.308.A-C/"
+      }
+     ]
     },
     {
      "id": "malevich-white-on-white",
@@ -12037,9 +12098,14 @@ window.BOOK = {
      "medium": "纸上素描材料的残迹，带标签和镀金画框",
      "medium_en": "Traces of drawing media on paper, with label and gilded frame",
      "quote": "他让他的朋友贾斯培·琼斯制作了作品标题的排印——《擦除的德·库宁绘画》（1953），宣布新艺术品的完成。",
-     "note": "藏于旧金山现代艺术博物馆（书末附录同）。框下的标签是琼斯手写的标题。维基上只有一张较小的图片。",
-     "note_en": "In the San Francisco Museum of Modern Art, as the book's appendix says. The label under the drawing carries the title lettered by Johns. Only a small image is available on Wikipedia.",
+     "note": "藏于旧金山现代艺术博物馆（书末附录同）。框下的标签是琼斯手写的标题，第二张是标签特写。",
+     "note_en": "In the San Francisco Museum of Modern Art, as the book's appendix says. The label under the drawing carries the title lettered by Johns; the second image is a close-up of it.",
      "links": [
+      {
+       "label": "SFMOMA",
+       "label_en": "SFMOMA",
+       "url": "https://www.sfmoma.org/artwork/98.298/"
+      },
       {
        "label": "Wikipedia",
        "label_en": "Wikipedia",
@@ -12048,15 +12114,30 @@ window.BOOK = {
      ],
      "images": [
       {
-       "thumb": "https://upload.wikimedia.org/wikipedia/en/0/08/Eraseddekooning.jpg",
+       "thumb": "https://d1hhug17qm51in.cloudfront.net/www-media/2026/08/14004057/98.298_01_B02-262x300.jpg",
        "thumb2x": null,
-       "full": "https://upload.wikimedia.org/wikipedia/en/0/08/Eraseddekooning.jpg",
-       "page": "https://en.wikipedia.org/wiki/File:Eraseddekooning.jpg",
-       "width": 294,
-       "height": 340,
-       "license": "Fair use",
-       "license_url": "",
-       "author": "Robert Rauschenberg"
+       "full": "https://d1hhug17qm51in.cloudfront.net/www-media/2026/08/14004057/98.298_01_B02.jpg",
+       "page": "https://www.sfmoma.org/artwork/98.298/",
+       "width": 1786,
+       "height": 2048,
+       "license": "© Robert Rauschenberg Foundation",
+       "license_url": "https://www.sfmoma.org/artwork/98.298/",
+       "author": "San Francisco Museum of Modern Art",
+       "caption": "SFMOMA 藏（98.298）",
+       "caption_en": "SFMOMA (98.298)"
+      },
+      {
+       "thumb": "https://d1hhug17qm51in.cloudfront.net/www-media/2018/08/02232823/EDeK_98.298_049-300x217.jpg",
+       "thumb2x": null,
+       "full": "https://d1hhug17qm51in.cloudfront.net/www-media/2018/08/02232823/EDeK_98.298_049.jpg",
+       "page": "https://www.sfmoma.org/research-materials/edek_98-298_049/",
+       "width": 1024,
+       "height": 740,
+       "license": "© Robert Rauschenberg Foundation",
+       "license_url": "https://www.sfmoma.org/artwork/98.298/",
+       "author": "San Francisco Museum of Modern Art",
+       "caption": "标签特写",
+       "caption_en": "Close-up of the label"
       }
      ]
     },
@@ -12121,13 +12202,18 @@ window.BOOK = {
      "medium": "唱片封套：白底，压凹印出乐队名",
      "medium_en": "Record sleeve: plain white, with the band's name embossed",
      "quote": "当理查德·汉密尔顿应披头士乐队之邀为其《白色专辑》设计封面时，《白色绘画》一定也萦绕在他脑海：专辑封面是一只纯白色的袖子，乐队的名称凸印在上面，几乎看不出来。",
-     "note": "专辑正式名为《披头士》（The Beatles），因封面全白而被称作《白色专辑》。初版每张还印有编号。",
-     "note_en": "The album's title is The Beatles; it is called the White Album because of its all-white sleeve. Each first-pressing sleeve also carried a serial number.",
+     "note": "专辑正式名为《披头士》（The Beatles），因封面全白而被称作《白色专辑》。初版每张还印有编号。第二张是汉密尔顿为这张专辑设计的内附海报，藏巴塞罗那当代艺术博物馆。",
+     "note_en": "The album's title is The Beatles; it is called the White Album because of its all-white sleeve. Each first-pressing sleeve also carried a serial number. The second image is the poster Hamilton designed to go inside the album, in the MACBA, Barcelona.",
      "links": [
       {
        "label": "Wikipedia",
        "label_en": "Wikipedia",
        "url": "https://en.wikipedia.org/wiki/The_Beatles_(album)"
+      },
+      {
+       "label": "巴塞罗那当代艺术博物馆",
+       "label_en": "MACBA",
+       "url": "https://www.macba.cat/en/obra/r3524-the-beatles/"
       }
      ],
      "images": [
@@ -12141,6 +12227,19 @@ window.BOOK = {
        "license": "Public domain",
        "license_url": "",
        "author": "Beat 768"
+      },
+      {
+       "thumb": "https://d2zy2h1755x359.cloudfront.net/public/DigitalAsset/204291/9447e3cdbf0a557875a927bfa6dc6288/full/large/0/default.jpg",
+       "thumb2x": null,
+       "full": "https://d2zy2h1755x359.cloudfront.net/public/DigitalAsset/204291/9447e3cdbf0a557875a927bfa6dc6288/full/large/0/default.jpg",
+       "page": "https://www.macba.cat/en/obra/r3524-the-beatles/",
+       "width": 1268,
+       "height": 1920,
+       "license": "© Richard Hamilton Estate",
+       "license_url": "https://www.macba.cat/en/obra/r3524-the-beatles/",
+       "author": "MACBA",
+       "caption": "内附海报，巴塞罗那当代艺术博物馆藏",
+       "caption_en": "The poster insert, MACBA"
       }
      ]
     },
@@ -12274,11 +12373,30 @@ window.BOOK = {
      "medium": "纸上素描",
      "medium_en": "Drawing on paper",
      "quote": "以及受超现实主义启发而作的一名棋手的画像——这幅作品显示了马塞尔·杜尚对这位崭露头角的艺术家的重要影响。",
-     "note": "书中没有点出作品名和年代，这里按描述列出；未能确认是哪一幅。下棋的人让人想到杜尚，他晚年几乎只下棋。",
-     "note_en": "The book gives neither title nor date; the work is listed from the description and is not identified here. A chess player points to Duchamp, who in later life gave most of his time to chess.",
-     "images": [],
-     "no_image": "仍受版权保护，维基百科和 Commons 上都没有图片",
-     "no_image_en": "Still in copyright; no image on Wikipedia or Commons"
+     "note": "书中没有点出作品名和年代，这里按描述列出。图为苏格兰国家美术馆藏的《棋手》（1954，纸上墨水和染料，53.4 × 43.3 厘米），画一个年轻人在巨大的棋子之间下棋。下棋的人让人想到杜尚，他晚年几乎只下棋。",
+     "note_en": "The book gives neither title nor date; the work is listed from the description. The image shows Chess Player (1954, ink and dye on paper, 53.4 × 43.3 cm) in the National Galleries of Scotland: a young man playing chess among giant chess pieces. A chess player points to Duchamp, who in later life gave most of his time to chess.",
+     "images": [
+      {
+       "thumb": "https://s3-eu-west-2.amazonaws.com/ngs-mw-prod-v2/8/24/50428/50428.jpg",
+       "thumb2x": null,
+       "full": "https://s3-eu-west-2.amazonaws.com/ngs-mw-prod-v2/8/24/50428/50428.jpg",
+       "page": "https://www.nationalgalleries.org/art-and-artists/93078/chess-player-1954",
+       "width": 600,
+       "height": 791,
+       "license": "© The Andy Warhol Foundation for the Visual Arts, Inc. Licensed by DACS",
+       "license_url": "https://www.nationalgalleries.org/art-and-artists/93078/chess-player-1954",
+       "author": "National Galleries of Scotland",
+       "caption": "《棋手》，1954，苏格兰国家美术馆藏",
+       "caption_en": "Chess Player, 1954, National Galleries of Scotland"
+      }
+     ],
+     "links": [
+      {
+       "label": "苏格兰国家美术馆",
+       "label_en": "National Galleries of Scotland",
+       "url": "https://www.nationalgalleries.org/art-and-artists/93078/chess-player-1954"
+      }
+     ]
     },
     {
      "id": "warhol-coca-cola",
