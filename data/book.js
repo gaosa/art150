@@ -16257,9 +16257,14 @@ window.BOOK = {
      "medium": "手工印字 T 恤衫",
      "medium_en": "Hand-printed T-shirts",
      "quote": "她们制作了许多T恤衫，上面印有一行标语，包括有“完整的屁眼”“精子数”“我是如此混账”。",
-     "note": "1993 年两人在伦敦东区贝斯纳尔格林路开了半年“商店”（The Shop），出售自制的 T 恤、烟灰缸等小物件。书中说的 T 恤没有找到合适的图。这里用泰特藏的《商店的最后一夜 3.7.93》作参照：关店那晚两人把店里剩下的徽章等小物件缝在一块布上。",
-     "note_en": "In 1993 the two ran The Shop on Bethnal Green Road in east London for six months, selling home-made T-shirts, ashtrays and other small objects. No suitable image of the T-shirts the book mentions was found. For comparison, the image shows Tate's The Last Night of the Shop 3.7.93: on the night The Shop closed, the two sewed the badges and other small items left in the shop onto a cloth.",
+     "note": "1993 年两人在伦敦东区贝斯纳尔格林路开了半年“商店”（The Shop），出售自制的 T 恤、烟灰缸等小物件。第一张是挂在店里的两件手写 T 恤，来自《卫报》2013 年的报道，图很小。第二张是泰特藏的《商店的最后一夜 3.7.93》：关店那晚两人把店里剩下的徽章等小物件缝在一块布上。",
+     "note_en": "In 1993 the two ran The Shop on Bethnal Green Road in east London for six months, selling home-made T-shirts, ashtrays and other small objects. The first image shows two hand-lettered T-shirts hanging in the shop, from a 2013 Guardian report, and it is small. The second is Tate's The Last Night of the Shop 3.7.93: on the night The Shop closed, the two sewed the badges and other small items left in the shop onto a cloth.",
      "links": [
+      {
+       "label": "《卫报》：Emin 和 Lucas 的“商店”",
+       "label_en": "The Guardian: Emin and Lucas's The Shop",
+       "url": "https://www.theguardian.com/artanddesign/2013/aug/12/tracey-emin-sarah-lucas-shop"
+      },
       {
        "label": "泰特：《商店的最后一夜 3.7.93》",
        "label_en": "Tate: The Last Night of the Shop 3.7.93",
@@ -16273,6 +16278,19 @@ window.BOOK = {
      ],
      "images": [
       {
+       "thumb": "https://static.guim.co.uk/sys-images/Guardian/Pix/pictures/2013/8/12/1376325735514/Two-of-the-T-shirt-design-010.jpg",
+       "thumb2x": null,
+       "full": "https://static.guim.co.uk/sys-images/Guardian/Pix/pictures/2013/8/12/1376325735514/Two-of-the-T-shirt-design-010.jpg",
+       "page": "https://www.theguardian.com/artanddesign/2013/aug/12/tracey-emin-sarah-lucas-shop",
+       "width": 460,
+       "height": 276,
+       "license": "© Tracey Emin and Sarah Lucas",
+       "license_url": "https://www.theguardian.com/artanddesign/2013/aug/12/tracey-emin-sarah-lucas-shop",
+       "author": "The Guardian",
+       "caption": "店里的两件 T 恤",
+       "caption_en": "Two of the T-shirts in The Shop"
+      },
+      {
        "thumb": "https://media.tate.org.uk/art/images/work/T/T07/T07605_9.jpg",
        "thumb2x": "https://media.tate.org.uk/art/images/work/T/T07/T07605_10.jpg",
        "full": "https://media.tate.org.uk/art/images/work/T/T07/T07605_10.jpg",
@@ -16282,8 +16300,8 @@ window.BOOK = {
        "license": "Photo © Tate",
        "license_url": "https://www.tate.org.uk/art/artworks/emin-lucas-the-last-night-of-the-shop-3-7-93-t07605",
        "author": "Tate",
-       "caption": "参照：《商店的最后一夜 3.7.93》，泰特",
-       "caption_en": "For comparison: The Last Night of the Shop 3.7.93, Tate"
+       "caption": "《商店的最后一夜 3.7.93》，泰特",
+       "caption_en": "The Last Night of the Shop 3.7.93, Tate"
       }
      ]
     },
