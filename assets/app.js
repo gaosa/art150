@@ -557,17 +557,38 @@
   });
 
   // ---------- Routing: #/<chapter>[/<artwork-id>[/<image-index>]] ----------
+  // The hash drives the page. On the published site the address also carries ?c=<chapter>&w=<work>,
+  // because Cloudflare Web Analytics reports only the path and query: a new query entered with
+  // pushState counts as one page view. Paging inside the viewer uses replaceState, so it is not
+  // counted. Pages opened from file:// keep plain hash routing, as pushState is unreliable there.
+  const canPush = /^https?:$/.test(location.protocol);
+  const queryFor = (chNum, artId) => `?c=${chNum}` + (artId ? `&w=${encodeURIComponent(artId)}` : "");
   function go(chNum, artId, imgIndex = 0, replace = false) {
     const hash = artId ? `#/${chNum}/${artId}/${imgIndex}` : `#/${chNum}`;
-    if (replace) { history.replaceState(null, "", hash); route(); }
+    if (canPush) {
+      const url = location.pathname + queryFor(chNum, artId) + hash;
+      const same = url === location.pathname + location.search + location.hash;
+      history[replace || same ? "replaceState" : "pushState"](null, "", url);
+      route();
+    } else if (replace) { history.replaceState(null, "", hash); route(); }
     else location.hash = hash;
   }
+  // In-page links (#/...) go through go() on the published site, so they get a counted address too.
+  document.addEventListener("click", (e) => {
+    if (!canPush || e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    const a = e.target.closest('a[href^="#/"]');
+    if (!a) return;
+    e.preventDefault();
+    const [chPart, artId, imgPart] = a.getAttribute("href").slice(2).split("/");
+    const home = (chapters.find((c) => c.artworks.length) || chapters[0]).number; // the brand link is #/
+    go(chPart || home, artId ? decodeURIComponent(artId) : null, Number(imgPart) || 0);
+  });
   function route() {
     const [chPart, artId, imgPart] = location.hash.replace(/^#\/?/, "").split("/");
     let ch = chapters.find((c) => String(c.number) === chPart);
     if (!ch) {
       ch = chapters.find((c) => c.artworks.length) || chapters[0];
-      history.replaceState(null, "", `#/${ch.number}`);
+      history.replaceState(null, "", `${location.pathname}${location.search}#/${ch.number}`);
     }
     if (!current || current.ch !== ch) {
       renderChapter(ch);
@@ -581,9 +602,17 @@
     toc.classList.remove("open");
     document.body.classList.remove("toc-open");
     tocToggle.setAttribute("aria-expanded", "false");
-    if (!(artId && openViewer(decodeURIComponent(artId), Number(imgPart) || 0))) closeViewer();
+    const opened = artId && openViewer(decodeURIComponent(artId), Number(imgPart) || 0);
+    if (!opened) closeViewer();
+    // Keep the query in step with the hash (a typed address, an old shared link, the first load).
+    // replaceState does not count a view; the beacon counts the first load with this address.
+    if (canPush) {
+      const q = queryFor(ch.number, opened ? decodeURIComponent(artId) : null);
+      if (location.search !== q) history.replaceState(null, "", location.pathname + q + location.hash);
+    }
   }
   window.addEventListener("hashchange", route);
+  window.addEventListener("popstate", route);
   renderChrome();
   route();
 })();
