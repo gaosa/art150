@@ -181,11 +181,11 @@ button { font: inherit; color: inherit; }
   .lang-toggle { display: none; }
   .toc-lang { display: flex; }
   .layout { grid-template-columns: 1fr; }
-  /* The open menu covers the page from the very top; the header sits above it (higher z-index), so
-     its 章节 button stays visible and tappable whatever height the header ends up. */
-  .masthead { z-index: 7; }
-  .toc { display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0; max-height: none; z-index: 6; background: var(--bg); border: 0; padding-top: 76px; }
+  /* On phones the open chapter menu becomes the page itself: the chapter is hidden and the list
+     scrolls with the page, rather than sitting over it as an overlay. */
+  .toc { display: none; position: static; max-height: none; overflow: visible; border: 0; padding: 14px 8px 48px; }
   .toc.open { display: block; }
+  .toc-open .main { display: none; }
   .main { padding: 22px 16px 60px; }
   .ch-title { font-size: 26px; }
   .grid { gap: 22px 12px; }

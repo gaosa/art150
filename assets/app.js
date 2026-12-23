@@ -159,16 +159,22 @@
           el("span", { class: "c", text: count ? String(count) : "" })));
     }));
   }
-  tocToggle.addEventListener("click", () => {
-    const open = toc.classList.toggle("open");
+  // On phones the open menu replaces the chapter (see style.css), so opening it starts at the top,
+  // and closing it without picking another chapter returns to where the reader was.
+  let tocScrollY = 0;
+  function setToc(open, restore) {
+    if (open === toc.classList.contains("open")) return;
+    toc.classList.toggle("open", open);
+    document.body.classList.toggle("toc-open", open);
     tocToggle.setAttribute("aria-expanded", String(open));
-  });
+    if (open) { tocScrollY = window.scrollY; window.scrollTo(0, 0); }
+    else if (restore) window.scrollTo(0, tocScrollY);
+  }
+  tocToggle.addEventListener("click", () => setToc(!toc.classList.contains("open"), true));
   // Picking a chapter closes the menu, including the chapter already shown (its link does not
   // change the address, so no hashchange arrives to close it).
   tocList.addEventListener("click", (e) => {
-    if (!e.target.closest("a")) return;
-    toc.classList.remove("open");
-    tocToggle.setAttribute("aria-expanded", "false");
+    if (e.target.closest("a")) setToc(false, true);
   });
   tocLang.addEventListener("click", (e) => {
     const code = e.target.closest("[data-lang]")?.dataset.lang;
@@ -573,6 +579,7 @@
       }
     }
     toc.classList.remove("open");
+    document.body.classList.remove("toc-open");
     tocToggle.setAttribute("aria-expanded", "false");
     if (!(artId && openViewer(decodeURIComponent(artId), Number(imgPart) || 0))) closeViewer();
   }
