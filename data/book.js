@@ -6123,9 +6123,14 @@ window.BOOK = {
      "medium": "未来主义歌剧，1913 年 12 月在圣彼得堡月神公园剧院首演",
      "medium_en": "Futurist opera, first performed in December 1913 at the Luna Park Theatre, St Petersburg",
      "quote": "他们推出一部令人难以理解的未来主义主题歌剧，名为《征服太阳》（1913），随之开始了艺术上的征程。",
-     "note": "演出本身没有留下完整记录。这里是马列维奇为首演画的服装和布景草图：第一张是“运动员”的服装设计，第二张是第一幕第一场的布景草图。",
-     "note_en": "The performance itself was not recorded. The images are Malevich's designs for the first production: the costume for the Sportsman, and the set sketch for Act 1, Scene 1.",
+     "note": "演出本身没有留下完整记录。这里是马列维奇为首演画的服装和布景草图：第一张是“运动员”的服装设计，第二张是第一幕第一场的布景草图。第三张是 1913 年出版的剧本，封面由马列维奇设计，藏纽约现代艺术博物馆。",
+     "note_en": "The performance itself was not recorded. The images are Malevich's designs for the first production: the costume for the Sportsman, and the set sketch for Act 1, Scene 1. The third is the libretto published in 1913, with a cover by Malevich, in the Museum of Modern Art, New York.",
      "links": [
+      {
+       "label": "MoMA：1913 年剧本",
+       "label_en": "MoMA: the 1913 libretto",
+       "url": "https://www.moma.org/collection/works/13657"
+      },
       {
        "label": "Wikipedia",
        "label_en": "Wikipedia",
@@ -6158,6 +6163,19 @@ window.BOOK = {
        "author": "К. Малевич",
        "caption": "马列维奇的布景草图：第一幕第一场，1913",
        "caption_en": "Malevich's set sketch: Act 1, Scene 1, 1913"
+      },
+      {
+       "thumb": "https://www.moma.org/media/W1siZiIsIjIyODc2NyJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDUxMng1MTJcdTAwM2UiXV0.jpg?sha=c09ece1cc91221ad",
+       "thumb2x": null,
+       "full": "https://www.moma.org/media/W1siZiIsIjIyODc2NyJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDIwMDB4MjAwMFx1MDAzZSJdXQ.jpg?sha=1b5f9d6e4c9070ea",
+       "page": "https://www.moma.org/collection/works/13657",
+       "width": 1418,
+       "height": 2000,
+       "license": "Public domain; image © The Museum of Modern Art",
+       "license_url": "https://www.moma.org/collection/works/13657",
+       "author": "The Museum of Modern Art",
+       "caption": "1913 年出版的剧本，封面由马列维奇设计，MoMA 藏",
+       "caption_en": "The 1913 libretto, cover by Malevich, MoMA"
       }
      ]
     },
@@ -6352,9 +6370,14 @@ window.BOOK = {
      "medium": "唱片封套设计",
      "medium_en": "Record sleeve design",
      "quote": "汤姆·福特的“看”系列、铂傲的产品、工厂唱片公司的封面、伦敦地铁标志、巴西利亚、无边界泳池，它们都有着相同的蓝本，那就是至上主义的几何抽象艺术。",
-     "note": "书中泛指曼彻斯特这家唱片公司的封面设计。这里举一例：彼得·萨维尔为新秩序乐队单曲《Blue Monday》（1983）设计的封面，仿照一张软盘，右边的色块是一套颜色密码。",
-     "note_en": "The book means the Manchester label's sleeves in general. One example is shown: Peter Saville's sleeve for New Order's single Blue Monday (1983), designed to look like a floppy disk. The coloured blocks on the right are a colour code.",
+     "note": "书中泛指曼彻斯特这家唱片公司的封面设计。第一张是彼得·萨维尔为新秩序乐队单曲《Blue Monday》（1983）设计的封面，仿照一张软盘，右边的色块是一套颜色密码。后两张也是萨维尔的设计，藏纽约现代艺术博物馆：快乐分裂乐队的《未知的快乐》（1979），和新秩序的《权力、腐败与谎言》（1983），后者右上角又用了那套颜色密码。",
+     "note_en": "The book means the record sleeves of the Manchester label in general. The first image is Peter Saville's sleeve for New Order's single Blue Monday (1983), designed like a floppy disk, with a colour code in the blocks at the right. The other two, also by Saville, are in the Museum of Modern Art, New York: Joy Division's Unknown Pleasures (1979) and New Order's Power, Corruption & Lies (1983), which uses the same colour code at top right.",
      "links": [
+      {
+       "label": "MoMA：彼得·萨维尔",
+       "label_en": "MoMA: Peter Saville",
+       "url": "https://www.moma.org/artists/39654-peter-saville"
+      },
       {
        "label": "Wikipedia：工厂唱片",
        "label_en": "Wikipedia: Factory Records",
@@ -6379,6 +6402,32 @@ window.BOOK = {
        "author": "",
        "caption": "新秩序《Blue Monday》封面，彼得·萨维尔设计，1983",
        "caption_en": "New Order, Blue Monday, sleeve by Peter Saville, 1983"
+      },
+      {
+       "thumb": "https://www.moma.org/media/W1siZiIsIjMwNTYzNyJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDUxMng1MTJcdTAwM2UiXV0.jpg?sha=d107a87338959af5",
+       "thumb2x": null,
+       "full": "https://www.moma.org/media/W1siZiIsIjMwNTYzNyJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDIwMDB4MjAwMFx1MDAzZSJdXQ.jpg?sha=8fd227af58a5d281",
+       "page": "https://www.moma.org/collection/works/186051",
+       "width": 2000,
+       "height": 1983,
+       "license": "© Peter Saville",
+       "license_url": "https://www.moma.org/collection/works/186051",
+       "author": "The Museum of Modern Art",
+       "caption": "快乐分裂《未知的快乐》，1979，MoMA 藏",
+       "caption_en": "Joy Division, Unknown Pleasures, 1979, MoMA"
+      },
+      {
+       "thumb": "https://www.moma.org/media/W1siZiIsIjMwNTUyOSJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDUxMng1MTJcdTAwM2UiXV0.jpg?sha=2cd69bd6f2c9e9bb",
+       "thumb2x": null,
+       "full": "https://www.moma.org/media/W1siZiIsIjMwNTUyOSJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDIwMDB4MjAwMFx1MDAzZSJdXQ.jpg?sha=e401d672204240b7",
+       "page": "https://www.moma.org/collection/works/185438",
+       "width": 2000,
+       "height": 1977,
+       "license": "© Peter Saville",
+       "license_url": "https://www.moma.org/collection/works/185438",
+       "author": "The Museum of Modern Art",
+       "caption": "新秩序《权力、腐败与谎言》，1983，MoMA 藏",
+       "caption_en": "New Order, Power, Corruption & Lies, 1983, MoMA"
       }
      ]
     },
@@ -13917,12 +13966,30 @@ window.BOOK = {
      "note_en": "The “square” is a one-metre square Nauman marked on his studio floor with tape.",
      "links": [
       {
+       "label": "惠特尼美术馆",
+       "label_en": "Whitney Museum",
+       "url": "https://whitney.org/collection/works/35314"
+      },
+      {
        "label": "Wikipedia（布鲁斯·瑙曼）",
        "label_en": "Wikipedia (Bruce Nauman)",
        "url": "https://en.wikipedia.org/wiki/Bruce_Nauman"
       }
      ],
      "images": [
+      {
+       "thumb": "https://whitneymedia.org/assets/artwork/35314/2010_146_still.jpg",
+       "thumb2x": null,
+       "full": "https://whitneymedia.org/assets/artwork/35314/2010_146_still.jpg",
+       "page": "https://whitney.org/collection/works/35314",
+       "width": 2048,
+       "height": 1536,
+       "license": "© Bruce Nauman / Artists Rights Society (ARS), New York; courtesy Electronic Arts Intermix",
+       "license_url": "https://whitney.org/collection/works/35314",
+       "author": "Whitney Museum of American Art",
+       "caption": "影片剧照，惠特尼美术馆藏",
+       "caption_en": "Film still, Whitney Museum of American Art"
+      },
       {
        "thumb": "https://www.moma.org/media/W1siZiIsIjE1MTU3NSJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDUxMng1MTJcdTAwM2UiXV0.jpg?sha=2823240d07e265fe",
        "thumb2x": "https://www.moma.org/media/W1siZiIsIjE1MTU3NSJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDEwMjR4MTAyNFx1MDAzZSJdXQ.jpg?sha=6803b6581bd0c1a8",
@@ -14890,12 +14957,30 @@ window.BOOK = {
      "note_en": "The Chinese title mistranslates “square” as a town square. Nauman taped a square on his studio floor and filmed himself stepping around its edges.",
      "links": [
       {
+       "label": "惠特尼美术馆",
+       "label_en": "Whitney Museum",
+       "url": "https://whitney.org/collection/works/35314"
+      },
+      {
        "label": "Wikipedia（艺术家）",
        "label_en": "Wikipedia (the artist)",
        "url": "https://en.wikipedia.org/wiki/Bruce_Nauman"
       }
      ],
      "images": [
+      {
+       "thumb": "https://whitneymedia.org/assets/artwork/35314/2010_146_still.jpg",
+       "thumb2x": null,
+       "full": "https://whitneymedia.org/assets/artwork/35314/2010_146_still.jpg",
+       "page": "https://whitney.org/collection/works/35314",
+       "width": 2048,
+       "height": 1536,
+       "license": "© Bruce Nauman / Artists Rights Society (ARS), New York; courtesy Electronic Arts Intermix",
+       "license_url": "https://whitney.org/collection/works/35314",
+       "author": "Whitney Museum of American Art",
+       "caption": "影片剧照，惠特尼美术馆藏",
+       "caption_en": "Film still, Whitney Museum of American Art"
+      },
       {
        "thumb": "https://www.moma.org/media/W1siZiIsIjE1MTU3NSJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDUxMng1MTJcdTAwM2UiXV0.jpg?sha=2823240d07e265fe",
        "thumb2x": "https://www.moma.org/media/W1siZiIsIjE1MTU3NSJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDEwMjR4MTAyNFx1MDAzZSJdXQ.jpg?sha=6803b6581bd0c1a8",
