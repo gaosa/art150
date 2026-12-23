@@ -14126,9 +14126,14 @@ window.BOOK = {
      "medium": "布面瓷漆",
      "medium_en": "Enamel on canvas",
      "quote": "多萝西·坎宁，备受尊敬的纽约现代艺术博物馆馆长，1959年在纽约一家画室发现了年轻的弗兰克的画作《黑色绘画》，并被它们的简单和独创性吸引。",
-     "note": "书中说的是整个系列：用黑色瓷漆画出平行条带，条带间留出细窄的空白画布。书中的“多萝西·坎宁”即策展人多萝西·坎宁·米勒，她把其中四幅选进了“16 位美国人”展。这里以纽约惠特尼美国艺术博物馆藏的《旗帜高扬！》（1959）为代表；维基上只有小图。",
-     "note_en": "The book means the whole series: parallel bands of black enamel separated by thin lines of bare canvas. The book's “Dorothy Canning” is the curator Dorothy Canning Miller, who put four of them in Sixteen Americans. The image shows Die Fahne Hoch! (1959), Whitney Museum of American Art, New York, as an example; Wikipedia has only a small image.",
+     "note": "书中说的是整个系列：用黑色瓷漆画出平行条带，条带间留出细窄的空白画布。书中的“多萝西·坎宁”即策展人多萝西·坎宁·米勒，她把其中四幅选进了“16 位美国人”展。这里以纽约惠特尼美国艺术博物馆藏的《旗帜高扬！》（1959）为代表，图片来自惠特尼美术馆。",
+     "note_en": "The book means the whole series: parallel bands of black enamel separated by thin lines of bare canvas. The book's “Dorothy Canning” is the curator Dorothy Canning Miller, who put four of them in Sixteen Americans. The image shows Die Fahne Hoch! (1959), Whitney Museum of American Art, New York, as an example, from the Whitney's website.",
      "links": [
+      {
+       "label": "惠特尼美术馆",
+       "label_en": "Whitney Museum",
+       "url": "https://whitney.org/collection/works/2964"
+      },
       {
        "label": "Wikipedia",
        "label_en": "Wikipedia",
@@ -14137,15 +14142,15 @@ window.BOOK = {
      ],
      "images": [
       {
-       "thumb": "https://upload.wikimedia.org/wikipedia/en/f/f6/DFHFrankStella.jpg",
+       "thumb": "https://whitneymedia.org/assets/artwork/2964/75_22_cropped.jpg",
        "thumb2x": null,
-       "full": "https://upload.wikimedia.org/wikipedia/en/f/f6/DFHFrankStella.jpg",
-       "page": "https://en.wikipedia.org/wiki/File:DFHFrankStella.jpg",
-       "width": 149,
-       "height": 250,
-       "license": "Fair use",
-       "license_url": "",
-       "author": "Frank Stella",
+       "full": "https://whitneymedia.org/assets/artwork/2964/75_22_cropped.jpg",
+       "page": "https://whitney.org/collection/works/2964",
+       "width": 953,
+       "height": 1600,
+       "license": "© Frank Stella / Artists Rights Society (ARS), New York",
+       "license_url": "https://whitney.org/collection/works/2964",
+       "author": "Whitney Museum of American Art",
        "caption": "《旗帜高扬！》，1959，惠特尼美国艺术博物馆",
        "caption_en": "Die Fahne Hoch!, 1959, Whitney Museum of American Art"
       }
@@ -14324,8 +14329,8 @@ window.BOOK = {
      "medium": "木",
      "medium_en": "Wood",
      "quote": "他正在创作一根具有罗马尼亚雕塑家原始风格的木制图腾柱。",
-     "note": "书中只描述了这件作品，没有点出作品名，也不知道是否留存。安德烈当时在斯特拉的画室里做过一批布朗库西式的刻凿木作；泰特美术馆藏的《最后的梯子》（1959，松木）是同期的一件，这里只作参照链接。",
-     "note_en": "The book describes this piece but does not name it, and it is not known whether it survives. At the time Andre made a group of Brancusi-like carved timbers in Stella's studio. Tate's Last Ladder (1959, pine) is one from the same period; it is linked only for comparison.",
+     "note": "书中只描述了这件作品，没有点出作品名，也不知道是否留存。安德烈当时在斯特拉的画室里做过一批布朗库西式的刻凿木作。图为泰特美术馆藏的同期作品《最后的梯子》（1959，松木），只作参照，不是书中说的那一件。",
+     "note_en": "The book describes this piece but does not name it, and it is not known whether it survives. At the time Andre made a group of Brancusi-like carved timbers in Stella's studio. The image shows Tate's Last Ladder (1959, pine), from the same period, for comparison only; it is not the piece the book describes.",
      "links": [
       {
        "label": "Tate 藏品页：同期木作《最后的梯子》",
@@ -14338,9 +14343,21 @@ window.BOOK = {
        "url": "https://en.wikipedia.org/wiki/Carl_Andre"
       }
      ],
-     "images": [],
-     "no_image": "书中没有点出具体作品，维基上没有图片",
-     "no_image_en": "The book names no specific work; no image on Wikipedia or Commons"
+     "images": [
+      {
+       "thumb": "https://media.tate.org.uk/art/images/work/T/T01/T01533_9.jpg",
+       "thumb2x": null,
+       "full": "https://media.tate.org.uk/art/images/work/T/T01/T01533_9.jpg",
+       "page": "https://www.tate.org.uk/art/artworks/andre-last-ladder-t01533",
+       "width": 900,
+       "height": 1200,
+       "license": "Photo © Tate",
+       "license_url": "https://www.tate.org.uk/art/artworks/andre-last-ladder-t01533",
+       "author": "Tate",
+       "caption": "参照：《最后的梯子》，1959，泰特",
+       "caption_en": "For comparison: Last Ladder, 1959, Tate"
+      }
+     ]
     },
     {
      "id": "andre-equivalent-viii",
@@ -14880,18 +14897,35 @@ window.BOOK = {
      "medium": "灯箱中的透明正片",
      "medium_en": "Transparency in lightbox",
      "quote": "在舍曼开始其《无题电影剧照》系列后的第二年，加拿大艺术家杰夫·沃尔（1946）创作了《损毁的房间》（1978，图31），这是他的首幅反光摄影透明正片，其大小如同广告牌。",
-     "note": "藏于渥太华加拿大国家美术馆。",
-     "note_en": "In the National Gallery of Canada, Ottawa.",
+     "note": "书中这件藏于渥太华加拿大国家美术馆。图为美国格伦斯通博物馆收藏的另一版，摄影 Tim Nighswander。",
+     "note_en": "The copy the book refers to is in the National Gallery of Canada, Ottawa. The image shows another copy, in Glenstone, Maryland, photographed by Tim Nighswander.",
      "links": [
+      {
+       "label": "格伦斯通博物馆",
+       "label_en": "Glenstone",
+       "url": "https://www.glenstone.org/artworks/the-destroyed-room"
+      },
       {
        "label": "Wikipedia",
        "label_en": "Wikipedia",
        "url": "https://en.wikipedia.org/wiki/The_Destroyed_Room_(photograph)"
       }
      ],
-     "images": [],
-     "no_image": "仍受版权保护，维基上没有图片",
-     "no_image_en": "Still in copyright; no image on Wikipedia or Commons",
+     "images": [
+      {
+       "thumb": "https://www.glenstone.org/medias/azure-43938.jpg?crop=,,x,y&format=webp&quality=80&width=750",
+       "thumb2x": null,
+       "full": "https://www.glenstone.org/medias/azure-43938.jpg",
+       "page": "https://www.glenstone.org/artworks/the-destroyed-room",
+       "width": 3000,
+       "height": 2076,
+       "license": "© Jeff Wall",
+       "license_url": "https://www.glenstone.org/artworks/the-destroyed-room",
+       "author": "Tim Nighswander / Imaging4Art, Glenstone",
+       "caption": "格伦斯通博物馆藏",
+       "caption_en": "Glenstone"
+      }
+     ],
      "fig_en": 32,
      "figure": 31
     },
@@ -14942,9 +14976,14 @@ window.BOOK = {
      "medium": "灯箱中的透明正片",
      "medium_en": "Transparency in lightbox",
      "quote": "以沃尔更著名的作品之一《模拟》（1982，图33）为例。",
-     "note": "维基上只有一张低分辨率图片。",
-     "note_en": "Wikipedia has only a low-resolution image.",
+     "note": "图片来自美国格伦斯通博物馆，该馆藏有这件作品。",
+     "note_en": "The image comes from Glenstone, Maryland, which holds the work.",
      "links": [
+      {
+       "label": "格伦斯通博物馆",
+       "label_en": "Glenstone",
+       "url": "https://www.glenstone.org/artworks/mimic"
+      },
       {
        "label": "Wikipedia",
        "label_en": "Wikipedia",
@@ -14953,15 +14992,17 @@ window.BOOK = {
      ],
      "images": [
       {
-       "thumb": "https://upload.wikimedia.org/wikipedia/en/5/50/Jeff_Wall_Mimic.jpg",
+       "thumb": "https://www.glenstone.org/medias/azure-101825.jpg?crop=,,x,y&format=webp&quality=80&width=750",
        "thumb2x": null,
-       "full": "https://upload.wikimedia.org/wikipedia/en/5/50/Jeff_Wall_Mimic.jpg",
-       "page": "https://en.wikipedia.org/wiki/File:Jeff_Wall_Mimic.jpg",
-       "width": 337,
-       "height": 296,
-       "license": "Fair use",
-       "license_url": "",
-       "author": "Jeff Wall"
+       "full": "https://www.glenstone.org/medias/azure-101825.jpg",
+       "page": "https://www.glenstone.org/artworks/mimic",
+       "width": 3000,
+       "height": 2619,
+       "license": "© Jeff Wall",
+       "license_url": "https://www.glenstone.org/artworks/mimic",
+       "author": "Glenstone",
+       "caption": "格伦斯通博物馆藏",
+       "caption_en": "Glenstone"
       }
      ],
      "fig_en": 34,
@@ -15224,21 +15265,38 @@ window.BOOK = {
      "artist_en": "John Baldessari",
      "date": "1966—1968",
      "date_en": "1966–68",
-     "medium": "布面丙烯",
-     "medium_en": "Acrylic on canvas",
+     "medium": "布面丙烯，173.4 × 143.5 厘米",
+     "medium_en": "Acrylic on canvas, 173.4 × 143.5 cm",
      "quote": "美国艺术家约翰·巴尔代萨里（1931年出生）创作出类似的文本作品，比如《给想卖作品的艺术家的建议》（1966—1968），为那些想为其作品找到买家的艺术家列出了三条实用的建议",
      "note": "画面上只有请招牌画工写的文字。藏于洛杉矶布罗德美术馆。",
      "note_en": "The canvas holds only text, lettered by a sign painter. In The Broad, Los Angeles.",
      "links": [
+      {
+       "label": "布罗德美术馆",
+       "label_en": "The Broad",
+       "url": "https://www.thebroad.org/art/john-baldessari/tips-artists-who-want-sell"
+      },
       {
        "label": "Wikipedia（艺术家）",
        "label_en": "Wikipedia (the artist)",
        "url": "https://en.wikipedia.org/wiki/John_Baldessari"
       }
      ],
-     "images": [],
-     "no_image": "仍受版权保护，维基上没有这件作品的图片",
-     "no_image_en": "Still in copyright; no image of this work on Wikipedia or Commons"
+     "images": [
+      {
+       "thumb": "https://www.thebroad.org/sites/default/files/art/baldessari_tipsforartists.jpg",
+       "thumb2x": null,
+       "full": "https://www.thebroad.org/sites/default/files/art/baldessari_tipsforartists.jpg",
+       "page": "https://www.thebroad.org/art/john-baldessari/tips-artists-who-want-sell",
+       "width": 893,
+       "height": 1080,
+       "license": "© John Baldessari",
+       "license_url": "https://www.thebroad.org/art/john-baldessari/tips-artists-who-want-sell",
+       "author": "The Broad",
+       "caption": "布罗德美术馆藏",
+       "caption_en": "The Broad"
+      }
+     ]
     },
     {
      "id": "baldessari-heel",
@@ -15248,21 +15306,38 @@ window.BOOK = {
      "artist_en": "John Baldessari",
      "date": "1986",
      "date_en": "1986",
-     "medium": "黑白电影剧照拼贴，局部上色",
-     "medium_en": "Collage of black-and-white film stills, partly coloured",
+     "medium": "黑白照片，局部用油彩、油画棒和丙烯上色，四联，270.5 × 221 厘米",
+     "medium_en": "Black-and-white photographs with oil tint, oil stick and acrylic, in four panels, 270.5 × 221 cm",
      "quote": "1980年代中期，巴尔代萨里创作了《脚后跟》（1986），一张由一打黑白电影剧照构成的抽象拼贴画。",
-     "note": "藏于洛杉矶县立美术馆。",
-     "note_en": "In the Los Angeles County Museum of Art.",
+     "note": "藏于洛杉矶县立美术馆（M.87.130a-d）。",
+     "note_en": "In the Los Angeles County Museum of Art (M.87.130a-d).",
      "links": [
+      {
+       "label": "洛杉矶县立美术馆",
+       "label_en": "LACMA",
+       "url": "https://collections.lacma.org/object/59417"
+      },
       {
        "label": "Wikipedia（艺术家）",
        "label_en": "Wikipedia (the artist)",
        "url": "https://en.wikipedia.org/wiki/John_Baldessari"
       }
      ],
-     "images": [],
-     "no_image": "仍受版权保护，维基上没有这件作品的图片",
-     "no_image_en": "Still in copyright; no image of this work on Wikipedia or Commons"
+     "images": [
+      {
+       "thumb": "https://collections-images.lacma.org/images/59417/59417-1-primary.webp",
+       "thumb2x": null,
+       "full": "https://collections-images.lacma.org/images/59417/59417-1-primary.webp",
+       "page": "https://collections.lacma.org/object/59417",
+       "width": 1955,
+       "height": 2560,
+       "license": "© John Baldessari 1986, courtesy Estate of John Baldessari",
+       "license_url": "https://collections.lacma.org/object/59417",
+       "author": "Museum Associates / LACMA",
+       "caption": "洛杉矶县立美术馆藏",
+       "caption_en": "Los Angeles County Museum of Art"
+      }
+     ]
     },
     {
      "id": "fischli-weiss-way-things-go",
@@ -15464,18 +15539,40 @@ window.BOOK = {
      "medium": "装置：可过夜的旋转房间和旋转床",
      "medium_en": "Installation: a revolving room and bed that visitors could sleep in",
      "quote": "对于在这一领域工作的艺术家来说，如卡斯顿·霍勒（1961年出生），其目标是通过置放螺旋上升的滑梯和旋转床等，迫使参观者与其他人发生交流，进入社会情境",
-     "note": "书中只说“旋转床”，没有点名作品。这里取最著名的一件：2008 年纽约古根海姆博物馆群展“theanyspacewhatever”中的旋转房间，观众可以付费在里面过夜。",
-     "note_en": "The book only says “revolving beds” and names no work. This entry takes the best-known one: the revolving room in the 2008 group show theanyspacewhatever at the Guggenheim in New York, where visitors could pay to spend the night.",
+     "note": "书中只说“旋转床”，没有点名作品。这里取最著名的一件：2008 年纽约古根海姆博物馆群展“theanyspacewhatever”中的旋转房间，观众可以付费在里面过夜。图片来自 Art21 杂志 2008 年的报道，由埃丝特·席佩尔画廊和高古轩画廊提供，图很小。",
+     "note_en": "The book only says “revolving beds” and names no work. This entry takes the best-known one: the revolving room in the 2008 group show theanyspacewhatever at the Guggenheim in New York, where visitors could pay to spend the night. The image comes from Art21 Magazine's 2008 report, courtesy of Esther Schipper, Berlin, and Gagosian Gallery, and it is small.",
      "links": [
+      {
+       "label": "Art21：在古根海姆过夜",
+       "label_en": "Art21: Bedding down at the Guggenheim",
+       "url": "https://magazine.art21.org/2008/12/02/bedding-down-at-the-guggenheim/"
+      },
+      {
+       "label": "古根海姆：theanyspacewhatever",
+       "label_en": "Guggenheim: theanyspacewhatever",
+       "url": "https://web.guggenheim.org/exhibitions/anyspace/"
+      },
       {
        "label": "Wikipedia",
        "label_en": "Wikipedia",
        "url": "https://en.wikipedia.org/wiki/Carsten_H%C3%B6ller"
       }
      ],
-     "images": [],
-     "no_image": "仍受版权保护，维基百科和 Commons 上都没有图片",
-     "no_image_en": "Still in copyright; no image on Wikipedia or Commons"
+     "images": [
+      {
+       "thumb": "https://magazine.art21.org/wp-content/uploads/2008/12/holler_comp.jpg",
+       "thumb2x": null,
+       "full": "https://magazine.art21.org/wp-content/uploads/2008/12/holler_comp.jpg",
+       "page": "https://magazine.art21.org/2008/12/02/bedding-down-at-the-guggenheim/",
+       "width": 360,
+       "height": 240,
+       "license": "© Carsten Höller",
+       "license_url": "https://magazine.art21.org/2008/12/02/bedding-down-at-the-guggenheim/",
+       "author": "Courtesy Esther Schipper, Berlin, and Gagosian Gallery",
+       "caption": "古根海姆博物馆，2008",
+       "caption_en": "Guggenheim Museum, 2008"
+      }
+     ]
     },
     {
      "id": "koons-made-in-heaven",
@@ -15523,21 +15620,51 @@ window.BOOK = {
      "artist_en": "Jake and Dinos Chapman",
      "date": "1996",
      "date_en": "1996",
-     "medium": "雕塑装置：玻璃钢人体模型",
-     "medium_en": "Sculptural installation: fibreglass mannequins",
+     "medium": "雕塑装置：玻璃钢、树脂、颜料，尺寸可变",
+     "medium_en": "Sculptural installation: fibreglass, resin and paint; dimensions variable",
      "quote": "他们的作品经常以被肢解的尸体和开裂的伤口为特色，比如《悲惨的躯体》（1996）之类。",
-     "note": "一组身体相连、器官错位的儿童人体模型，摆在仿造的花园里。",
-     "note_en": "A group of child mannequins with fused bodies and misplaced organs, set in a mock garden.",
+     "note": "一组身体相连、器官错位的儿童人体模型，摆在仿造的花园里。图片来自查尔斯·萨奇的网站，这件作品曾是他的收藏。",
+     "note_en": "A group of child mannequins with fused bodies and misplaced organs, set in a mock garden. The images come from Charles Saatchi's website; the work was in his collection.",
      "links": [
+      {
+       "label": "查尔斯·萨奇",
+       "label_en": "Charles Saatchi",
+       "url": "https://www.charlessaatchi.com/artworks/tragic-anatomies/"
+      },
       {
        "label": "Wikipedia",
        "label_en": "Wikipedia",
        "url": "https://en.wikipedia.org/wiki/Jake_and_Dinos_Chapman"
       }
      ],
-     "images": [],
-     "no_image": "仍受版权保护，维基百科和 Commons 上都没有图片",
-     "no_image_en": "Still in copyright; no image on Wikipedia or Commons"
+     "images": [
+      {
+       "thumb": "https://www.charlessaatchi.com/wp-content/uploads/2021/03/20101025045531_jakedinos_chapman_untitled2.jpg",
+       "thumb2x": null,
+       "full": "https://www.charlessaatchi.com/wp-content/uploads/2021/03/20101025045531_jakedinos_chapman_untitled2.jpg",
+       "page": "https://www.charlessaatchi.com/artworks/tragic-anatomies/",
+       "width": 730,
+       "height": 913,
+       "license": "© Jake and Dinos Chapman",
+       "license_url": "https://www.charlessaatchi.com/artworks/tragic-anatomies/",
+       "author": "Saatchi Gallery",
+       "caption": "局部",
+       "caption_en": "Detail"
+      },
+      {
+       "thumb": "https://www.charlessaatchi.com/wp-content/uploads/2021/03/20101025045621_jakedinos_chapman_group1.jpg",
+       "thumb2x": null,
+       "full": "https://www.charlessaatchi.com/wp-content/uploads/2021/03/20101025045621_jakedinos_chapman_group1.jpg",
+       "page": "https://www.charlessaatchi.com/artworks/tragic-anatomies/",
+       "width": 730,
+       "height": 561,
+       "license": "© Jake and Dinos Chapman",
+       "license_url": "https://www.charlessaatchi.com/artworks/tragic-anatomies/",
+       "author": "Saatchi Gallery",
+       "caption": "全景",
+       "caption_en": "Installation view"
+      }
+     ]
     },
     {
      "id": "hirst-spot-paintings",
