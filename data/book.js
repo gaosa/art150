@@ -11168,8 +11168,8 @@ window.BOOK = {
      "medium": "布面油画（共六幅）",
      "medium_en": "Oil on canvas (six paintings)",
      "quote": "他创作于1950—1953年间的最著名的《女人》系列（共六幅画）恰好证实了这一点。",
-     "note": "系列共六幅，《女人1》到《女人6》。这里以《女人3》（私人收藏）和《女人6》（匹兹堡卡内基艺术博物馆）为例；《女人1》见本章下文。《女人3》维基上只有小图；《女人6》的图来自卡内基艺术博物馆。",
-     "note_en": "The series has six paintings, Woman I to Woman VI. The images show Woman III (private collection) and Woman VI (Carnegie Museum of Art, Pittsburgh) as examples; Woman I has its own entry below. Wikipedia has only a small image of Woman III. The image of Woman VI comes from the Carnegie Museum of Art.",
+     "note": "系列共六幅，《女人1》到《女人6》。这里以《女人3》（私人收藏）和《女人6》（匹兹堡卡内基艺术博物馆）为例；《女人1》见本章下文。《女人3》的图来自纽约 Mnuchin 画廊 2019 年的展览；《女人6》的图来自卡内基艺术博物馆。",
+     "note_en": "The series has six paintings, Woman I to Woman VI. The images show Woman III (private collection) and Woman VI (Carnegie Museum of Art, Pittsburgh) as examples; Woman I has its own entry below. The image of Woman III comes from Mnuchin Gallery's 2019 exhibition in New York. The image of Woman VI comes from the Carnegie Museum of Art.",
      "links": [
       {
        "label": "Wikipedia（《女人3》）",
@@ -11184,17 +11184,17 @@ window.BOOK = {
      ],
      "images": [
       {
-       "thumb": "https://upload.wikimedia.org/wikipedia/en/e/e7/Woman3.jpg",
+       "thumb": "https://static-assets.artlogic.net/w_647,h_647,c_limit/exhibit-e/5ee91a5b30a72c31408b4567/99a6067d39dc2bfc254352d8d88a895c.jpeg",
        "thumb2x": null,
-       "full": "https://upload.wikimedia.org/wikipedia/en/e/e7/Woman3.jpg",
-       "page": "https://en.wikipedia.org/wiki/File:Woman3.jpg",
-       "width": 265,
-       "height": 376,
-       "license": "Fair use",
-       "license_url": "",
-       "author": "Willem de Kooning",
-       "caption": "《女人3》，1951–1953",
-       "caption_en": "Woman III, 1951–53"
+       "full": "https://static-assets.artlogic.net/w_1800,h_1000,c_limit/exhibit-e/5ee91a5b30a72c31408b4567/99a6067d39dc2bfc254352d8d88a895c.jpeg",
+       "page": "https://www.mnuchingallery.com/exhibitions/de-kooning",
+       "width": 706,
+       "height": 1000,
+       "license": "© The Willem de Kooning Foundation / ARS",
+       "license_url": "https://www.mnuchingallery.com/exhibitions/de-kooning",
+       "author": "Mnuchin Gallery",
+       "caption": "《女人3》，1952–1953",
+       "caption_en": "Woman III, 1952–53"
       },
       {
        "thumb": "https://carnegieart.org/wp-content/uploads/2015/08/1009422_1600px-768x900.jpg",
@@ -16425,21 +16425,38 @@ window.BOOK = {
      "artist_en": "Tracey Emin",
      "date": "1993",
      "date_en": "1993",
-     "medium": "贴布毯子",
-     "medium_en": "Appliquéd blanket",
+     "medium": "贴布被子，257 × 251 厘米",
+     "medium_en": "Appliquéd quilt, 257 × 251 cm",
      "quote": "这次展览展示了上百件物品，从青少年时的日记到《国际酒店》（1993），后者是一条嵌花的毯子，上面贴满字母，拼写出家庭成员的姓名和个人信息。",
      "note": "名字来自她父母在马盖特开过的酒店。1993 年在白立方画廊“我的主要回顾 1963–1993”展上展出。",
      "note_en": "Named after the hotel her parents once ran in Margate. Shown in My Major Retrospective 1963–1993 at White Cube in 1993.",
      "links": [
+      {
+       "label": "白立方画廊",
+       "label_en": "White Cube",
+       "url": "https://www.whitecube.com/artworks/tracey-emin-hotel-international-3403"
+      },
       {
        "label": "Wikipedia",
        "label_en": "Wikipedia",
        "url": "https://en.wikipedia.org/wiki/Tracey_Emin"
       }
      ],
-     "images": [],
-     "no_image": "仍受版权保护，维基百科和 Commons 上都没有图片",
-     "no_image_en": "Still in copyright; no image on Wikipedia or Commons"
+     "images": [
+      {
+       "thumb": "https://white-cube.transforms.svdcdn.com/production/imported-artworks/Tracey-Emin/Hotel-International/a41404.jpg?w=720&q=80&auto=format&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&dm=1688014761&s=30387fca0fab5a28ff73eaf2de4599af",
+       "thumb2x": null,
+       "full": "https://white-cube.transforms.svdcdn.com/production/imported-artworks/Tracey-Emin/Hotel-International/a41404.jpg?w=2360&q=80&auto=format&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&dm=1688014761&s=d08e42c0a2ee5d9518fc45b5d47bc316",
+       "page": "https://www.whitecube.com/artworks/tracey-emin-hotel-international-3403",
+       "width": 2360,
+       "height": 2497,
+       "license": "© Tracey Emin, all rights reserved, DACS",
+       "license_url": "https://www.whitecube.com/artworks/tracey-emin-hotel-international-3403",
+       "author": "White Cube",
+       "caption": "白立方画廊提供",
+       "caption_en": "Courtesy White Cube"
+      }
+     ]
     },
     {
      "id": "hockney-tea-painting",
@@ -16517,14 +16534,19 @@ window.BOOK = {
      "title_en": "Woman III",
      "artist": "威廉·德·库宁",
      "artist_en": "Willem de Kooning",
-     "date": "1951–1953",
-     "date_en": "1951–53",
-     "medium": "布面油画",
-     "medium_en": "Oil on canvas",
+     "date": "1952—1953",
+     "date_en": "1952–53",
+     "medium": "布面油画，172.7 × 123.2 厘米",
+     "medium_en": "Oil on canvas, 172.7 × 123.2 cm",
      "quote": "一位收藏有威廉·德·库宁的《妇女3》的娱乐大亨最终将这幅杰作售给一位对冲基金的亿万富翁，其价格据报道是惊人的1.37亿美元。",
-     "note": "2006 年大卫·格芬把它卖给史蒂文·科恩。",
-     "note_en": "David Geffen sold it to Steven A. Cohen in 2006.",
+     "note": "2006 年大卫·格芬把它卖给史蒂文·科恩。图片来自纽约 Mnuchin 画廊 2019 年的德·库宁展。",
+     "note_en": "David Geffen sold it to Steven A. Cohen in 2006. The image comes from Mnuchin Gallery's 2019 de Kooning exhibition in New York.",
      "links": [
+      {
+       "label": "Mnuchin 画廊",
+       "label_en": "Mnuchin Gallery",
+       "url": "https://www.mnuchingallery.com/exhibitions/de-kooning"
+      },
       {
        "label": "Wikipedia",
        "label_en": "Wikipedia",
@@ -16533,15 +16555,17 @@ window.BOOK = {
      ],
      "images": [
       {
-       "thumb": "https://upload.wikimedia.org/wikipedia/en/e/e7/Woman3.jpg",
+       "thumb": "https://static-assets.artlogic.net/w_647,h_647,c_limit/exhibit-e/5ee91a5b30a72c31408b4567/99a6067d39dc2bfc254352d8d88a895c.jpeg",
        "thumb2x": null,
-       "full": "https://upload.wikimedia.org/wikipedia/en/e/e7/Woman3.jpg",
-       "page": "https://en.wikipedia.org/wiki/File:Woman3.jpg",
-       "width": 265,
-       "height": 376,
-       "license": "Fair use",
-       "license_url": "",
-       "author": "Willem de Kooning"
+       "full": "https://static-assets.artlogic.net/w_1800,h_1000,c_limit/exhibit-e/5ee91a5b30a72c31408b4567/99a6067d39dc2bfc254352d8d88a895c.jpeg",
+       "page": "https://www.mnuchingallery.com/exhibitions/de-kooning",
+       "width": 706,
+       "height": 1000,
+       "license": "© The Willem de Kooning Foundation / ARS",
+       "license_url": "https://www.mnuchingallery.com/exhibitions/de-kooning",
+       "author": "Mnuchin Gallery",
+       "caption": "Mnuchin 画廊 2019 年展览",
+       "caption_en": "Mnuchin Gallery, 2019 exhibition"
       }
      ]
     },
@@ -16575,19 +16599,38 @@ window.BOOK = {
      "artist_en": "Takashi Murakami",
      "date": "1997",
      "date_en": "1997",
-     "medium": "玻璃钢、油彩、丙烯、铁",
-     "medium_en": "Fibreglass, oil paint, acrylic and iron",
+     "medium": "玻璃钢、油彩、丙烯、铁，223.5 × 104.1 × 121.9 厘米",
+     "medium_en": "Oil, acrylic, fibreglass and iron, 223.5 × 104.1 × 121.9 cm",
      "quote": "《Hiropon》（1997）是一个除了上身穿有一小件比基尼外基本全裸的人物",
      "links": [
+      {
+       "label": "SFMOMA",
+       "label_en": "SFMOMA",
+       "url": "https://www.sfmoma.org/artwork/99.128.A-D/"
+      },
       {
        "label": "Wikipedia",
        "label_en": "Wikipedia",
        "url": "https://en.wikipedia.org/wiki/Hiropon_(sculpture)"
       }
      ],
-     "images": [],
-     "no_image": "仍受版权保护，维基百科和 Commons 上都没有图片",
-     "no_image_en": "Still in copyright; no image on Wikipedia or Commons"
+     "images": [
+      {
+       "thumb": "https://d1hhug17qm51in.cloudfront.net/www-media/2026/09/16211226/99.128.A-D-web.jpg",
+       "thumb2x": null,
+       "full": "https://d1hhug17qm51in.cloudfront.net/www-media/2026/09/16211226/99.128.A-D-web.jpg",
+       "page": "https://www.sfmoma.org/artwork/99.128.A-D/",
+       "width": 565,
+       "height": 850,
+       "license": "© Takashi Murakami / Kaikai Kiki Co., Ltd.",
+       "license_url": "https://www.sfmoma.org/artwork/99.128.A-D/",
+       "author": "San Francisco Museum of Modern Art",
+       "caption": "SFMOMA 藏",
+       "caption_en": "SFMOMA"
+      }
+     ],
+     "note": "旧金山现代艺术博物馆藏有一件（99.128.A-D）。",
+     "note_en": "The San Francisco Museum of Modern Art holds one cast (99.128.A-D)."
     },
     {
      "id": "murakami-my-lonesome-cowboy",
@@ -16597,21 +16640,38 @@ window.BOOK = {
      "artist_en": "Takashi Murakami",
      "date": "1998",
      "date_en": "1998",
-     "medium": "玻璃钢、油彩、丙烯、铁",
-     "medium_en": "Fibreglass, oil paint, acrylic and iron",
+     "medium": "玻璃钢、油彩、丙烯、铁，254 × 116.8 × 91.4 厘米，3 件加 2 件艺术家试作",
+     "medium_en": "Oil, acrylic, fibreglass and iron, 254 × 116.8 × 91.4 cm; edition of 3 plus 2 artist's proofs",
      "quote": "《我的寂寞牛仔》（1998）——对安迪·沃霍尔一部电影的标题开了个玩笑（对一部西方电影加油添醋地讽刺）——描述了一个男性卡通人物自行性释放的高潮时刻",
-     "note": "2008 年 5 月在纽约苏富比拍出，落槌价 1350 万美元，含佣金约 1520 万美元。",
-     "note_en": "Sold at Sotheby's New York in May 2008 for a hammer price of $13.5 million, about $15.2 million with fees.",
+     "note": "2008 年 5 月在纽约苏富比拍出，落槌价 1350 万美元，含佣金约 1520 万美元。拍出的是第二件艺术家试作（AP II），图片来自苏富比的拍卖图录。",
+     "note_en": "Sold at Sotheby's New York in May 2008 for a hammer price of $13.5 million, about $15.2 million with fees. The cast sold was artist's proof II; the image comes from Sotheby's sale catalogue.",
      "links": [
+      {
+       "label": "苏富比",
+       "label_en": "Sotheby's",
+       "url": "https://www.sothebys.com/en/auctions/ecatalogue/2008/contemporary-art-evening-auction-n08441/lot.9.html"
+      },
       {
        "label": "Wikipedia",
        "label_en": "Wikipedia",
        "url": "https://en.wikipedia.org/wiki/My_Lonesome_Cowboy"
       }
      ],
-     "images": [],
-     "no_image": "仍受版权保护，维基百科和 Commons 上都没有图片",
-     "no_image_en": "Still in copyright; no image on Wikipedia or Commons"
+     "images": [
+      {
+       "thumb": "https://sothebys-brightspot-migration.s3.amazonaws.com/64/7d/a2/b3c98af4eeedb347a443149eb8ca9c9bd8ab7f88688eb04b61fc871624/n08441-9-lr-1.jpg",
+       "thumb2x": null,
+       "full": "https://sothebys-brightspot-migration.s3.amazonaws.com/64/7d/a2/b3c98af4eeedb347a443149eb8ca9c9bd8ab7f88688eb04b61fc871624/n08441-9-lr-1.jpg",
+       "page": "https://www.sothebys.com/en/auctions/ecatalogue/2008/contemporary-art-evening-auction-n08441/lot.9.html",
+       "width": 2000,
+       "height": 2000,
+       "license": "© Takashi Murakami / Kaikai Kiki Co., Ltd.",
+       "license_url": "https://www.sothebys.com/en/auctions/ecatalogue/2008/contemporary-art-evening-auction-n08441/lot.9.html",
+       "author": "Sotheby's",
+       "caption": "苏富比 2008 年拍卖图录",
+       "caption_en": "Sotheby's sale catalogue, 2008"
+      }
+     ]
     },
     {
      "id": "warhol-lonesome-cowboys",
@@ -16624,9 +16684,14 @@ window.BOOK = {
      "medium": "电影",
      "medium_en": "Film",
      "quote": "《我的寂寞牛仔》（1998）——对安迪·沃霍尔一部电影的标题开了个玩笑（对一部西方电影加油添醋地讽刺）",
-     "note": "书中没有点出片名。这是沃霍尔和保罗·莫里西拍的一部戏仿西部片。图为电影海报。",
-     "note_en": "The book does not name the film. It is Warhol and Paul Morrissey's send-up of a western. The image is the film's poster.",
+     "note": "书中没有点出片名。这是沃霍尔和保罗·莫里西拍的一部戏仿西部片。第一张是电影剧照，由匹兹堡沃霍尔博物馆提供；第二张是电影海报。",
+     "note_en": "The book does not name the film. It is Warhol and Paul Morrissey's send-up of a western. The first image is a still from the film, courtesy The Andy Warhol Museum; the second is the film's poster.",
      "links": [
+      {
+       "label": "SFMOMA 放映活动",
+       "label_en": "SFMOMA screening",
+       "url": "https://www.sfmoma.org/event/double-feature-lonesome-cowboys-1968-and-san-diego-surf-1968/"
+      },
       {
        "label": "Wikipedia",
        "label_en": "Wikipedia",
@@ -16634,6 +16699,19 @@ window.BOOK = {
       }
      ],
      "images": [
+      {
+       "thumb": "https://d1hhug17qm51in.cloudfront.net/www-media/2019/05/10150713/Andy-Warhol-Lonesome-Cowboys-cAWM_1000px.png",
+       "thumb2x": null,
+       "full": "https://d1hhug17qm51in.cloudfront.net/www-media/2019/05/10150713/Andy-Warhol-Lonesome-Cowboys-cAWM_1000px.png",
+       "page": "https://www.sfmoma.org/event/double-feature-lonesome-cowboys-1968-and-san-diego-surf-1968/",
+       "width": 1000,
+       "height": 765,
+       "license": "© The Andy Warhol Museum",
+       "license_url": "https://www.sfmoma.org/event/double-feature-lonesome-cowboys-1968-and-san-diego-surf-1968/",
+       "author": "The Andy Warhol Museum",
+       "caption": "电影剧照",
+       "caption_en": "Film still"
+      },
       {
        "thumb": "https://upload.wikimedia.org/wikipedia/en/1/11/Lonesomecowboys.png",
        "thumb2x": null,
@@ -16660,18 +16738,74 @@ window.BOOK = {
      "medium": "刊登在艺术杂志上的广告（平版印刷）",
      "medium_en": "Advertisements in art magazines (lithographs)",
      "quote": "他创作了一系列的《艺术杂志广告》（1988—1999），在其中特别突出了自己",
-     "note": "一组四幅，刊登在《艺术论坛》《美国艺术》《艺术》和 Flash Art 上。中译本的“1988—1999”应为 1988–1989。",
-     "note_en": "A set of four, run in Artforum, Art in America, Arts and Flash Art. The Chinese edition's “1988–1999” should read 1988–89.",
+     "note": "一组四幅，刊登在《艺术论坛》《美国艺术》《艺术》和 Flash Art 上。中译本的“1988—1999”应为 1988–1989。图为明尼阿波利斯沃克艺术中心藏的一套四幅。",
+     "note_en": "A set of four, run in Artforum, Art in America, Arts and Flash Art. The Chinese edition's “1988–1999” should read 1988–89. The images show the set of four in the Walker Art Center, Minneapolis.",
      "links": [
+      {
+       "label": "沃克艺术中心",
+       "label_en": "Walker Art Center",
+       "url": "https://www.walkerart.org/collections/artwork/art-magazine-ads/"
+      },
       {
        "label": "Wikipedia",
        "label_en": "Wikipedia",
        "url": "https://en.wikipedia.org/wiki/Jeff_Koons"
       }
      ],
-     "images": [],
-     "no_image": "仍受版权保护，维基百科和 Commons 上都没有图片",
-     "no_image_en": "Still in copyright; no image on Wikipedia or Commons"
+     "images": [
+      {
+       "thumb": "https://imgix-proxy.walkerart.org/wac_2332.tif?fm=jpg&w=800&h=800&fit=fit",
+       "thumb2x": null,
+       "full": "https://imgix-proxy.walkerart.org/wac_2332.tif?fm=jpg&w=1920&h=1920&fit=fit",
+       "page": "https://www.walkerart.org/collections/artwork/art-magazine-ads/",
+       "width": 1493,
+       "height": 1920,
+       "license": "© Jeff Koons",
+       "license_url": "https://www.walkerart.org/collections/artwork/art-magazine-ads/",
+       "author": "Walker Art Center",
+       "caption": "第 1 幅",
+       "caption_en": "Ad 1"
+      },
+      {
+       "thumb": "https://imgix-proxy.walkerart.org/wac_2334.tif?fm=jpg&w=800&h=800&fit=fit",
+       "thumb2x": null,
+       "full": "https://imgix-proxy.walkerart.org/wac_2334.tif?fm=jpg&w=1920&h=1920&fit=fit",
+       "page": "https://www.walkerart.org/collections/artwork/art-magazine-ads/",
+       "width": 1495,
+       "height": 1920,
+       "license": "© Jeff Koons",
+       "license_url": "https://www.walkerart.org/collections/artwork/art-magazine-ads/",
+       "author": "Walker Art Center",
+       "caption": "第 2 幅",
+       "caption_en": "Ad 2"
+      },
+      {
+       "thumb": "https://imgix-proxy.walkerart.org/wac_2336.tif?fm=jpg&w=800&h=800&fit=fit",
+       "thumb2x": null,
+       "full": "https://imgix-proxy.walkerart.org/wac_2336.tif?fm=jpg&w=1920&h=1920&fit=fit",
+       "page": "https://www.walkerart.org/collections/artwork/art-magazine-ads/",
+       "width": 1496,
+       "height": 1920,
+       "license": "© Jeff Koons",
+       "license_url": "https://www.walkerart.org/collections/artwork/art-magazine-ads/",
+       "author": "Walker Art Center",
+       "caption": "第 3 幅",
+       "caption_en": "Ad 3"
+      },
+      {
+       "thumb": "https://imgix-proxy.walkerart.org/wac_2338.tif?fm=jpg&w=800&h=800&fit=fit",
+       "thumb2x": null,
+       "full": "https://imgix-proxy.walkerart.org/wac_2338.tif?fm=jpg&w=1920&h=1920&fit=fit",
+       "page": "https://www.walkerart.org/collections/artwork/art-magazine-ads/",
+       "width": 1499,
+       "height": 1920,
+       "license": "© Jeff Koons",
+       "license_url": "https://www.walkerart.org/collections/artwork/art-magazine-ads/",
+       "author": "Walker Art Center",
+       "caption": "第 4 幅",
+       "caption_en": "Ad 4"
+      }
+     ]
     },
     {
      "id": "manet-olympia",
