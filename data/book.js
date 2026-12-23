@@ -12665,14 +12665,33 @@ window.BOOK = {
      "artist_en": "Andy Warhol",
      "date": "1961",
      "date_en": "1961",
-     "medium": "布面酪蛋白颜料与蜡笔",
-     "medium_en": "Casein and wax crayon on canvas",
+     "medium": "布面酪蛋白颜料与蜡笔，170.2 × 132.1 厘米",
+     "medium_en": "Casein and wax crayon on canvas, 170.2 × 132.1 cm",
      "quote": "比如《超人》（1961）这样的作品中，就有他从连环画借鉴过来的大量场景",
-     "note": "1961 年 4 月曾和《大力水手》等几幅画一起陈列在纽约邦威特·特勒百货公司的橱窗里。",
-     "note_en": "In April 1961 it was shown with Popeye and other paintings in a window of the Bonwit Teller department store in New York.",
-     "images": [],
-     "no_image": "仍受版权保护，维基百科和 Commons 上都没有图片",
-     "no_image_en": "Still in copyright; no image on Wikipedia or Commons"
+     "note": "1961 年 4 月曾和《大力水手》等几幅画一起陈列在纽约邦威特·特勒百货公司的橱窗里。私人收藏；图片来自惠特尼美术馆 2018 年沃霍尔回顾展的网站，只有小图。",
+     "note_en": "In April 1961 it was shown with Popeye and other paintings in a window of the Bonwit Teller department store in New York. Private collection. The image comes from the website of the Whitney Museum's 2018 Warhol retrospective, and it is small.",
+     "images": [
+      {
+       "thumb": "https://whitneymedia.org/assets/image/821584/large_superman_small_422.jpg",
+       "thumb2x": null,
+       "full": "https://whitneymedia.org/assets/image/821584/large_superman_small_422.jpg",
+       "page": "https://whitney.org/exhibitions/andy-warhol/art?section=2",
+       "width": 422,
+       "height": 541,
+       "license": "© The Andy Warhol Foundation for the Visual Arts, Inc. / ARS",
+       "license_url": "https://whitney.org/exhibitions/andy-warhol/art?section=2",
+       "author": "Whitney Museum of American Art",
+       "caption": "惠特尼美术馆 2018 年沃霍尔回顾展",
+       "caption_en": "Whitney Museum, Warhol retrospective, 2018"
+      }
+     ],
+     "links": [
+      {
+       "label": "惠特尼美术馆",
+       "label_en": "Whitney Museum",
+       "url": "https://whitney.org/exhibitions/andy-warhol/art?section=2"
+      }
+     ]
     },
     {
      "id": "lichtenstein-whaam",
@@ -12724,12 +12743,17 @@ window.BOOK = {
      "artist_en": "Roy Lichtenstein",
      "date": "1965",
      "date_en": "1965",
-     "medium": "布面油彩与马格纳颜料，122.5 × 122.5 厘米",
-     "medium_en": "Oil and Magna on canvas, 122.5 × 122.5 cm",
+     "medium": "布面丙烯、油彩和铅笔，122.5 × 122.5 厘米",
+     "medium_en": "Acrylic, oil and graphite pencil on canvas, 122.5 × 122.5 cm",
      "quote": "利希滕斯坦甚至戏仿抽象表现主义创作了《笔触》（1965）",
-     "note": "图中是 1965 年的油画《笔触》，私人收藏，是他“笔触”系列的第一件。书末附录把《笔触》列在泰特美术馆，泰特藏的是同年的丝网版画《笔触》（Brushstroke）。维基上只有一张较小的图片。",
-     "note_en": "The image shows the 1965 painting Brushstrokes, in a private collection, the first of his Brushstrokes series. The book's appendix lists Brushstrokes at Tate, which holds a screenprint of the same year, Brushstroke. Only a small image is available on Wikipedia.",
+     "note": "图中是 1965 年的油画《笔触》（RLCR 1024），私人收藏，是他“笔触”系列的第一件，图片来自利希滕斯坦基金会的作品全集。书末附录把《笔触》列在泰特美术馆，泰特藏的是同年的丝网版画《笔触》（Brushstroke）。",
+     "note_en": "The image shows the 1965 painting Brushstrokes (RLCR 1024), in a private collection, the first of his Brushstrokes series. It comes from the Roy Lichtenstein Foundation's catalogue raisonné. The book's appendix lists Brushstrokes at Tate, which holds a screenprint of the same year, Brushstroke.",
      "links": [
+      {
+       "label": "利希滕斯坦作品全集",
+       "label_en": "Roy Lichtenstein catalogue raisonné",
+       "url": "https://www.lichtensteincatalogue.org/catalogue/entry.php?id=656"
+      },
       {
        "label": "Wikipedia",
        "label_en": "Wikipedia",
@@ -12743,15 +12767,15 @@ window.BOOK = {
      ],
      "images": [
       {
-       "thumb": "https://upload.wikimedia.org/wikipedia/en/7/7c/Brushstrokes.png",
+       "thumb": "https://cdn.panopticoncr.com/roylic001/catalogue_images/main_md/ghdkcaks/RL_0375_WEB.jpg",
        "thumb2x": null,
-       "full": "https://upload.wikimedia.org/wikipedia/en/7/7c/Brushstrokes.png",
-       "page": "https://en.wikipedia.org/wiki/File:Brushstrokes.png",
-       "width": 322,
-       "height": 310,
-       "license": "Fair use",
-       "license_url": "",
-       "author": "Roy Lichtenstein",
+       "full": "https://cdn.panopticoncr.com/roylic001/catalogue_images/main_lg/ghdkcaks/RL_0375_WEB.jpg",
+       "page": "https://www.lichtensteincatalogue.org/catalogue/entry.php?id=656",
+       "width": 1189,
+       "height": 1200,
+       "license": "© Estate of Roy Lichtenstein",
+       "license_url": "https://www.lichtensteincatalogue.org/catalogue/entry.php?id=656",
+       "author": "Roy Lichtenstein Foundation",
        "caption": "1965 年油画，私人收藏",
        "caption_en": "1965 painting, private collection"
       }
@@ -12768,9 +12792,14 @@ window.BOOK = {
      "medium": "唱片封套；布景由布莱克与霍沃斯制作，迈克尔·库珀摄影",
      "medium_en": "Record sleeve; set made by Blake and Haworth, photographed by Michael Cooper",
      "quote": "布莱克答应了，披头士很高兴，这样，他的《帕伯军士孤独之心俱乐部乐队》专辑封面设计便成了这个时代的即时图标。",
-     "note": "书中只提布莱克；封面是他和当时的妻子简·霍沃斯一起设计的。维基上只有一张较小的图片。",
-     "note_en": "The book names only Blake; he designed the cover with his then wife, Jann Haworth. Only a small image is available on Wikipedia.",
+     "note": "书中只提布莱克；封面是他和当时的妻子简·霍沃斯一起设计的。纽约现代艺术博物馆收藏了这张封面（777.2014）。",
+     "note_en": "The book names only Blake; he designed the cover with his then wife, Jann Haworth. The Museum of Modern Art, New York, has the sleeve in its collection (777.2014).",
      "links": [
+      {
+       "label": "MoMA",
+       "label_en": "MoMA",
+       "url": "https://www.moma.org/collection/works/185449"
+      },
       {
        "label": "Wikipedia",
        "label_en": "Wikipedia",
@@ -12784,15 +12813,17 @@ window.BOOK = {
      ],
      "images": [
       {
-       "thumb": "https://upload.wikimedia.org/wikipedia/en/1/1e/Sgt._Pepper%27s_Lonely_Hearts_Club_Band_album_cover.png",
+       "thumb": "https://www.moma.org/media/W1siZiIsIjMwNTU2MiJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDUxMng1MTJcdTAwM2UiXV0.jpg?sha=b7ae3d054d70cc21",
        "thumb2x": null,
-       "full": "https://upload.wikimedia.org/wikipedia/en/1/1e/Sgt._Pepper%27s_Lonely_Hearts_Club_Band_album_cover.png",
-       "page": "https://en.wikipedia.org/wiki/File:Sgt._Pepper%27s_Lonely_Hearts_Club_Band_album_cover.png",
-       "width": 316,
-       "height": 316,
-       "license": "Fair use",
-       "license_url": "",
-       "author": ""
+       "full": "https://www.moma.org/media/W1siZiIsIjMwNTU2MiJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDIwMDB4MjAwMFx1MDAzZSJdXQ.jpg?sha=25104b3c296900be",
+       "page": "https://www.moma.org/collection/works/185449",
+       "width": 2000,
+       "height": 1981,
+       "license": "© Apple Corps / The Museum of Modern Art",
+       "license_url": "https://www.moma.org/collection/works/185449",
+       "author": "The Museum of Modern Art",
+       "caption": "MoMA 藏（777.2014）",
+       "caption_en": "The Museum of Modern Art (777.2014)"
       }
      ]
     },
@@ -12884,21 +12915,51 @@ window.BOOK = {
      "artist_en": "Paola Pivi",
      "date": "2009",
      "date_en": "2009",
-     "medium": "行为艺术：一大群人尽可能大声地尖叫",
-     "medium_en": "Performance: a large crowd screaming as loudly as they can",
+     "medium": "行为艺术：一千名志愿者在涡轮大厅的桥上一起尖叫一口气",
+     "medium_en": "Performance: a thousand volunteers on the bridge in the Turbine Hall screaming together for one breath",
      "quote": "一大群人聚在一起，尽可能地大声尖叫（保拉·皮维的《1000》，2009年在泰特现代美术馆展演）",
-     "note": "书中说 2009 年在泰特现代美术馆上演。",
-     "note_en": "The book says it was staged at Tate Modern in 2009.",
+     "note": "2009 年 5 月 25 日在泰特现代美术馆上演，属于“长周末”活动；艺术家本人不在场，整个过程只有几分钟。",
+     "note_en": "Staged at Tate Modern on 25 May 2009, as part of The Long Weekend. The artist was not present, and the whole event lasted only minutes.",
      "links": [
+      {
+       "label": "泰特：Performance at Tate",
+       "label_en": "Tate: Performance at Tate",
+       "url": "https://www.tate.org.uk/research/publications/performance-at-tate/case-studies/paola-pivi"
+      },
       {
        "label": "Wikipedia（艺术家）",
        "label_en": "Wikipedia (the artist)",
        "url": "https://en.wikipedia.org/wiki/Paola_Pivi"
       }
      ],
-     "images": [],
-     "no_image": "一次性的表演，维基上没有这件作品的图片",
-     "no_image_en": "A one-off performance; no image of it on Wikipedia or Commons"
+     "images": [
+      {
+       "thumb": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/ppivi1.width-420.format-jpeg.jpg",
+       "thumb2x": null,
+       "full": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/original_images/ppivi1.jpg",
+       "page": "https://www.tate.org.uk/research/publications/performance-at-tate/case-studies/paola-pivi",
+       "width": 698,
+       "height": 464,
+       "license": "Photo © Tate",
+       "license_url": "https://www.tate.org.uk/research/publications/performance-at-tate/case-studies/paola-pivi",
+       "author": "Tate",
+       "caption": "泰特现代美术馆，2009",
+       "caption_en": "Tate Modern, 2009"
+      },
+      {
+       "thumb": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/ppivi2.width-420.format-jpeg.jpg",
+       "thumb2x": null,
+       "full": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/original_images/ppivi2.jpg",
+       "page": "https://www.tate.org.uk/research/publications/performance-at-tate/case-studies/paola-pivi",
+       "width": 698,
+       "height": 464,
+       "license": "Photo © Tate",
+       "license_url": "https://www.tate.org.uk/research/publications/performance-at-tate/case-studies/paola-pivi",
+       "author": "Tate",
+       "caption": "涡轮大厅里的桥",
+       "caption_en": "The bridge in the Turbine Hall"
+      }
+     ]
     },
     {
      "id": "meireles-volatil",
@@ -12908,21 +12969,38 @@ window.BOOK = {
      "artist_en": "Cildo Meireles",
      "date": "1980–1994",
      "date_en": "1980–94",
-     "medium": "装置：铺满滑石粉的房间，一支蜡烛",
-     "medium_en": "Installation: a room floored with talcum powder, lit by one candle",
+     "medium": "装置：木、滑石粉、蜡烛、气味，尺寸可变",
+     "medium_en": "Installation: wood, talc, candle, essence; dimensions variable",
      "quote": "或者是邀请我们在一个只有一根蜡烛照亮、洒满滑石粉的房间里轻轻走动（巴西艺术家切尔多·梅雷莱斯的装置作品《挥发物》）",
      "note": "观众赤脚走进齐踝深的滑石粉里，屋里只点着一支蜡烛，空气中还有一丝煤气味。2008 年泰特现代美术馆的梅雷莱斯回顾展展出过这件作品。",
      "note_en": "Visitors walk barefoot through ankle-deep talc in a room lit by a single candle, with a faint smell of gas in the air. It was shown in Meireles's 2008 retrospective at Tate Modern.",
      "links": [
+      {
+       "label": "勒隆画廊",
+       "label_en": "Galerie Lelong",
+       "url": "https://galerielelong.com/content/feature/194/artworks-10544-cildo-meireles-volatil-volatile-1980-94/"
+      },
       {
        "label": "Wikipedia（艺术家）",
        "label_en": "Wikipedia (the artist)",
        "url": "https://en.wikipedia.org/wiki/Cildo_Meireles"
       }
      ],
-     "images": [],
-     "no_image": "仍受版权保护，维基上没有这件作品的图片",
-     "no_image_en": "Still in copyright; no image of this work on Wikipedia or Commons"
+     "images": [
+      {
+       "thumb": "https://static-assets.artlogic.net/w_1600,h_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/galerielelong/images/view/8321fda0ad8603dc6fcb7a6bee498a3ej/galerielelong-cildo-meireles-vol-til-volatile-1980-94.jpg",
+       "thumb2x": null,
+       "full": "https://static-assets.artlogic.net/w_1600,h_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/galerielelong/images/view/8321fda0ad8603dc6fcb7a6bee498a3ej/galerielelong-cildo-meireles-vol-til-volatile-1980-94.jpg",
+       "page": "https://galerielelong.com/content/feature/194/artworks-10544-cildo-meireles-volatil-volatile-1980-94/",
+       "width": 734,
+       "height": 937,
+       "license": "© Cildo Meireles, courtesy Galerie Lelong, New York",
+       "license_url": "https://galerielelong.com/content/feature/194/artworks-10544-cildo-meireles-volatil-volatile-1980-94/",
+       "author": "Galerie Lelong",
+       "caption": "勒隆画廊提供",
+       "caption_en": "Courtesy Galerie Lelong"
+      }
+     ]
     },
     {
      "id": "lewitt-paragraphs-on-conceptual-art",
