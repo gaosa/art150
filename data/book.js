@@ -9781,9 +9781,14 @@ window.BOOK = {
      "medium": "书（巴黎萨吉泰尔出版社）",
      "medium_en": "Book (Éditions du Sagittaire, Paris)",
      "quote": "“为了向纪尧姆·阿波利奈尔致敬，”他在随后的《超现实主义第一宣言》（1924）中写道，“我授这种纯粹表达的新样式以超现实主义之名。”",
-     "note": "1924 年 10 月出版，与布勒东的散文集《可溶解的鱼》合为一册。图片是后来印行的第三版封面。",
-     "note_en": "Published in October 1924, in one volume with Breton's prose pieces Soluble Fish. The image shows the cover of a later, third printing.",
+     "note": "1924 年 10 月出版，与布勒东的散文集《可溶解的鱼》合为一册。图片是一本初版的封面，来自巴黎旧书店 Le Feu Follet。封面上的“第三版”（Troisième édition）字样是初版本身就印上的假版次。",
+     "note_en": "Published in October 1924, in one volume with Breton's prose pieces Soluble Fish. The image shows a copy of the first edition, from the Paris bookshop Le Feu Follet. The words “Troisième édition” on the cover are a false edition statement printed on the first edition itself.",
      "links": [
+      {
+       "label": "Le Feu Follet 书店",
+       "label_en": "Le Feu Follet bookshop",
+       "url": "https://edition-originale.com/en/works/literature-1/first-editions-16/breton-manifeste-du-surrealisme-1924-65997"
+      },
       {
        "label": "Wikipedia",
        "label_en": "Wikipedia",
@@ -9792,17 +9797,17 @@ window.BOOK = {
      ],
      "images": [
       {
-       "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/17/Edition_originale_du_Manifeste_du_surr%C3%A9alisme_%C3%A9dit%C3%A9e_le_15_octobre_1924.png",
+       "thumb": "https://edition-originale.com/images/a41c99d7-a475-4644-8438-d42d77e36961/breton-manifeste-du-surrealisme-1924-65997-0?w=828&q=85",
        "thumb2x": null,
-       "full": "https://upload.wikimedia.org/wikipedia/commons/1/17/Edition_originale_du_Manifeste_du_surr%C3%A9alisme_%C3%A9dit%C3%A9e_le_15_octobre_1924.png",
-       "page": "https://commons.wikimedia.org/wiki/File:Edition_originale_du_Manifeste_du_surr%C3%A9alisme_%C3%A9dit%C3%A9e_le_15_octobre_1924.png",
-       "width": 480,
-       "height": 720,
-       "license": "CC BY-SA 4.0",
-       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-       "author": "Sylexer",
-       "caption": "萨吉泰尔出版社版封面（第三版）",
-       "caption_en": "Cover of the Éditions du Sagittaire edition (third printing)"
+       "full": "https://edition-originale.com/images/a41c99d7-a475-4644-8438-d42d77e36961/breton-manifeste-du-surrealisme-1924-65997-0",
+       "page": "https://edition-originale.com/en/works/literature-1/first-editions-16/breton-manifeste-du-surrealisme-1924-65997",
+       "width": 1728,
+       "height": 2592,
+       "license": "© Edition-Originale.com",
+       "license_url": "https://edition-originale.com/en/works/literature-1/first-editions-16/breton-manifeste-du-surrealisme-1924-65997",
+       "author": "Librairie Le Feu Follet",
+       "caption": "1924 年萨吉泰尔出版社初版封面",
+       "caption_en": "Cover of the 1924 first edition, Éditions du Sagittaire"
       }
      ]
     },
@@ -10232,18 +10237,35 @@ window.BOOK = {
      "medium": "中途曝光照片（明胶银盐相纸）",
      "medium_en": "Solarised photograph (gelatin silver print)",
      "quote": "《物质相对于思想的第一性》（1929，图24）是一个反映超现实主义思想的标题和图像。",
-     "note": "法文原题 La Primauté de la matière sur la pensée。书末附录把它列在巴尔的摩美术馆。",
-     "note_en": "French title: La Primauté de la matière sur la pensée. The book's appendix lists it at the Baltimore Museum of Art.",
-     "no_image": "仍受版权保护，维基上没有图片",
-     "no_image_en": "Still in copyright; no image on Wikipedia or Commons",
+     "note": "法文原题 La Primauté de la matière sur la pensée。书末附录把它列在巴尔的摩美术馆。图为马德里索菲亚王后国家艺术中心博物馆藏的一张，1929 年的底片，1982 年加印（9/20）。",
+     "note_en": "French title: La Primauté de la matière sur la pensée. The book's appendix lists it at the Baltimore Museum of Art. The image shows the print in the Museo Reina Sofía, Madrid: the 1929 negative, printed in 1982 (9/20).",
      "links": [
+      {
+       "label": "索菲亚王后博物馆",
+       "label_en": "Museo Reina Sofía",
+       "url": "https://www.museoreinasofia.es/en/collections/artwork/primat-de-la-matiere-sur-la-pensee-matter-primes-thought/"
+      },
       {
        "label": "Wikipedia：中途曝光",
        "label_en": "Wikipedia: Solarisation",
        "url": "https://en.wikipedia.org/wiki/Solarization_(photography)"
       }
      ],
-     "images": [],
+     "images": [
+      {
+       "thumb": "https://recursos.museoreinasofia.es/styles/large_landscape/public/Obra/AS07538_2.jpg.webp",
+       "thumb2x": null,
+       "full": "https://recursos.museoreinasofia.es/Obra/AS07538_2.jpg",
+       "page": "https://www.museoreinasofia.es/en/collections/artwork/primat-de-la-matiere-sur-la-pensee-matter-primes-thought/",
+       "width": 1885,
+       "height": 1346,
+       "license": "© Man Ray Trust / VEGAP",
+       "license_url": "https://www.museoreinasofia.es/en/collections/artwork/primat-de-la-matiere-sur-la-pensee-matter-primes-thought/",
+       "author": "Museo Nacional Centro de Arte Reina Sofía",
+       "caption": "索菲亚王后博物馆藏（AS07538）",
+       "caption_en": "Museo Reina Sofía (AS07538)"
+      }
+     ],
      "fig_en": 25,
      "figure": 24
     },
@@ -10328,18 +10350,35 @@ window.BOOK = {
      "medium": "系列照片（明胶银盐相纸）",
      "medium_en": "Series of photographs (gelatin silver prints)",
      "quote": "最令人印象深刻的，是曼·雷拍摄的一系列名为《色情的面纱》（1933）的超现实主义作品，奥本海姆在其中光着身子站在铜版印刷机旁边，一只胳膊和手涂满了黑色油墨",
-     "note": "一组照片，在画家路易·马库西的工作室拍摄，1934 年刊于《弥诺陶洛斯》杂志。",
-     "note_en": "A series of photographs, taken in the painter Louis Marcoussis's studio and published in the magazine Minotaure in 1934.",
-     "no_image": "仍受版权保护，维基上没有图片",
-     "no_image_en": "Still in copyright; no image on Wikipedia or Commons",
+     "note": "一组照片，在画家路易·马库西的工作室拍摄，1934 年刊于《弥诺陶洛斯》杂志。图为蓬皮杜中心藏的这组照片中的一张：梅雷特·奥本海姆站在印刷机转轮旁，约 1933 年。",
+     "note_en": "A series of photographs, taken in the painter Louis Marcoussis's studio and published in the magazine Minotaure in 1934. The image is one picture from the series in the Centre Pompidou: Meret Oppenheim beside the wheel of a printing press, about 1933.",
      "links": [
+      {
+       "label": "蓬皮杜中心",
+       "label_en": "Centre Pompidou",
+       "url": "https://www.centrepompidou.fr/fr/ressources/oeuvre/cR5Ld8d"
+      },
       {
        "label": "Wikipedia：梅雷特·奥本海姆",
        "label_en": "Wikipedia: Meret Oppenheim",
        "url": "https://en.wikipedia.org/wiki/M%C3%A9ret_Oppenheim"
       }
      ],
-     "images": []
+     "images": [
+      {
+       "thumb": "https://www.centrepompidou.fr/media/picture/bf/9b/bf9ba3865d05553400501dbf145e7c67/thumb_large.jpg",
+       "thumb2x": null,
+       "full": "https://www.centrepompidou.fr/media/picture/bf/9b/bf9ba3865d05553400501dbf145e7c67/thumb_large.jpg",
+       "page": "https://www.centrepompidou.fr/fr/ressources/oeuvre/cR5Ld8d",
+       "width": 614,
+       "height": 800,
+       "license": "© Man Ray Trust / Adagp, Paris",
+       "license_url": "https://www.centrepompidou.fr/fr/ressources/oeuvre/cR5Ld8d",
+       "author": "Centre Pompidou / GrandPalaisRmn",
+       "caption": "蓬皮杜中心藏（AM 1995-281 (986)）",
+       "caption_en": "Centre Pompidou (AM 1995-281 (986))"
+      }
+     ]
     },
     {
      "id": "kahlo-the-dream",
@@ -10352,9 +10391,14 @@ window.BOOK = {
      "medium": "布面油画，74 × 98.5 厘米",
      "medium_en": "Oil on canvas, 74 × 98.5 cm",
      "quote": "在《梦》（1940，彩图22）里，我们看到卡罗安静地睡在床上，一棵灌木的叶子在她周身生长，就像常青藤绕在树上。",
-     "note": "也称《床》（El sueño (La cama)）。中文版正文写作彩图 22，英文版是彩图 21。私人收藏。",
-     "note_en": "Also called The Bed (El sueño (La cama)). The Chinese text calls it colour plate 22; it is plate 21 in the English edition. Private collection.",
+     "note": "也称《床》（El sueño (La cama)）。中文版正文写作彩图 22，英文版是彩图 21。私人收藏，2025 年 11 月在纽约苏富比拍卖（第 13 号拍品），图片来自拍卖图录。",
+     "note_en": "Also called The Bed (El sueño (La cama)). The Chinese text calls it colour plate 22; it is plate 21 in the English edition. Private collection. Sotheby's New York offered it in November 2025 (lot 13), and the image comes from the sale catalogue.",
      "links": [
+      {
+       "label": "苏富比",
+       "label_en": "Sotheby's",
+       "url": "https://www.sothebys.com/en/buy/auction/2025/exquisite-corpus-evening-auction/el-sueno-la-cama"
+      },
       {
        "label": "Wikipedia",
        "label_en": "Wikipedia",
@@ -10363,15 +10407,17 @@ window.BOOK = {
      ],
      "images": [
       {
-       "thumb": "https://upload.wikimedia.org/wikipedia/en/2/2b/El_sue%C3%B1o_%28La_cama%29.jpg",
+       "thumb": "https://sothebys-md.brightspotcdn.com/dims4/default/e489bbb/2147483647/strip/true/crop/2500x1886+0+0/resize/800x604!/quality/90/?url=http%3A%2F%2Fsothebys-brightspot.s3.amazonaws.com%2Fmedia-desk%2F41%2F49%2F5fb8ca434a86b91db2378a5ef86f%2Fn11727-d8bbb-t1-10-a.jpg",
        "thumb2x": null,
-       "full": "https://upload.wikimedia.org/wikipedia/en/2/2b/El_sue%C3%B1o_%28La_cama%29.jpg",
-       "page": "https://en.wikipedia.org/wiki/File:El_sue%C3%B1o_(La_cama).jpg",
-       "width": 364,
-       "height": 274,
-       "license": "Fair use",
-       "license_url": "",
-       "author": "Frida Kahlo"
+       "full": "https://sothebys-brightspot.s3.amazonaws.com/media-desk/41/49/5fb8ca434a86b91db2378a5ef86f/n11727-d8bbb-t1-10-a.jpg",
+       "page": "https://www.sothebys.com/en/buy/auction/2025/exquisite-corpus-evening-auction/el-sueno-la-cama",
+       "width": 2500,
+       "height": 1886,
+       "license": "© Banco de México Diego Rivera Frida Kahlo Museums Trust / ARS; image Sotheby's",
+       "license_url": "https://www.sothebys.com/en/buy/auction/2025/exquisite-corpus-evening-auction/el-sueno-la-cama",
+       "author": "Sotheby's",
+       "caption": "苏富比 2025 年拍卖图录",
+       "caption_en": "Sotheby's sale catalogue, 2025"
       }
      ],
      "plate_en": 21
@@ -10423,9 +10469,14 @@ window.BOOK = {
      "medium": "布面油画，65 × 81.3 厘米",
      "medium_en": "Oil on canvas, 65 × 81.3 cm",
      "quote": "和奥本海姆一样，她刚到二十岁就创作出了重要的超现实主义作品《自画像：黎明马客栈》（约1937—1938），这幅作品现藏于纽约大都会博物馆。",
-     "note": "藏于纽约大都会艺术博物馆。",
-     "note_en": "In the Metropolitan Museum of Art, New York.",
+     "note": "藏于纽约大都会艺术博物馆（2002.456.1）。仍受版权保护，大都会只提供这张小图。",
+     "note_en": "In the Metropolitan Museum of Art, New York (2002.456.1). It is still in copyright, and the Met offers only this small image.",
      "links": [
+      {
+       "label": "大都会艺术博物馆",
+       "label_en": "The Met",
+       "url": "https://www.metmuseum.org/art/collection/search/492697"
+      },
       {
        "label": "Wikipedia",
        "label_en": "Wikipedia",
@@ -10434,15 +10485,17 @@ window.BOOK = {
      ],
      "images": [
       {
-       "thumb": "https://upload.wikimedia.org/wikipedia/en/e/ee/Self-Portrait_%28Inn_of_the_Dawn_Horse%29.jpg",
+       "thumb": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/492697/2045122/restricted",
        "thumb2x": null,
-       "full": "https://upload.wikimedia.org/wikipedia/en/e/ee/Self-Portrait_%28Inn_of_the_Dawn_Horse%29.jpg",
-       "page": "https://en.wikipedia.org/wiki/File:Self-Portrait_(Inn_of_the_Dawn_Horse).jpg",
-       "width": 251,
-       "height": 201,
-       "license": "Fair use",
-       "license_url": "",
-       "author": "Leonora Carrington"
+       "full": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/492697/2045122/restricted",
+       "page": "https://www.metmuseum.org/art/collection/search/492697",
+       "width": 600,
+       "height": 484,
+       "license": "© Estate of Leonora Carrington / Artists Rights Society (ARS), New York",
+       "license_url": "https://www.metmuseum.org/art/collection/search/492697",
+       "author": "The Metropolitan Museum of Art",
+       "caption": "大都会艺术博物馆藏",
+       "caption_en": "The Metropolitan Museum of Art"
       }
      ]
     }
@@ -10607,9 +10660,19 @@ window.BOOK = {
      "medium": "布面油画和酪蛋白颜料，约 2.4 × 6 米",
      "medium_en": "Oil and casein on canvas, about 2.4 × 6 m",
      "quote": "《壁画》（1943）具有早期抽象表现主义的诸多特征",
-     "note": "为佩姬在纽约的联排别墅门厅而画。佩姬 1951 年把它捐给爱荷华大学，今藏该校斯坦利艺术博物馆（书末附录作“爱荷华大学美术馆”）。维基上只有一张小图。",
-     "note_en": "Painted for the entrance hall of Peggy's New York townhouse. She gave it to the University of Iowa in 1951; it is now in the university's Stanley Museum of Art. Only a small image is available on Wikipedia.",
+     "note": "为佩姬在纽约的联排别墅门厅而画。佩姬 1951 年把它捐给爱荷华大学，今藏该校斯坦利艺术博物馆（书末附录作“爱荷华大学美术馆”）。图片来自盖蒂 2012—2014 年的修复研究项目，边上能看到拍摄用的色卡和标尺。",
+     "note_en": "Painted for the entrance hall of Peggy's New York townhouse. She gave it to the University of Iowa in 1951; it is now in the university's Stanley Museum of Art. The image comes from the Getty's 2012–14 conservation project, and the colour bars and scales used for the photograph show at the edges.",
      "links": [
+      {
+       "label": "盖蒂：波洛克《壁画》项目",
+       "label_en": "Getty: Jackson Pollock's Mural",
+       "url": "https://www.getty.edu/projects/jackson-pollocks-mural/"
+      },
+      {
+       "label": "斯坦利艺术博物馆",
+       "label_en": "Stanley Museum of Art",
+       "url": "https://stanleymuseum.uiowa.edu/jackson-pollock-mural"
+      },
       {
        "label": "Wikipedia",
        "label_en": "Wikipedia",
@@ -10618,15 +10681,17 @@ window.BOOK = {
      ],
      "images": [
       {
-       "thumb": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/48/Jackson_Pollock_Mural_1943_Oil_and_casein_on_canvas.jpg/500px-Jackson_Pollock_Mural_1943_Oil_and_casein_on_canvas.jpg",
-       "thumb2x": "https://upload.wikimedia.org/wikipedia/en/4/48/Jackson_Pollock_Mural_1943_Oil_and_casein_on_canvas.jpg",
-       "full": "https://upload.wikimedia.org/wikipedia/en/4/48/Jackson_Pollock_Mural_1943_Oil_and_casein_on_canvas.jpg",
-       "page": "https://en.wikipedia.org/wiki/File:Jackson_Pollock_Mural_1943_Oil_and_casein_on_canvas.jpg",
-       "width": 503,
-       "height": 198,
-       "license": "Fair use",
-       "license_url": "",
-       "author": "Jackson Pollock"
+       "thumb": "https://media.getty.edu/iiif/image/a9e97374-030f-407b-9caa-67c2b3a23194/full/800,/0/default.jpg",
+       "thumb2x": null,
+       "full": "https://media.getty.edu/iiif/image/a9e97374-030f-407b-9caa-67c2b3a23194/full/max/0/default.jpg",
+       "page": "https://www.getty.edu/projects/jackson-pollocks-mural/",
+       "width": 10440,
+       "height": 4277,
+       "license": "Reproduced with permission from the University of Iowa",
+       "license_url": "https://www.getty.edu/projects/jackson-pollocks-mural/",
+       "author": "Getty Conservation Institute / University of Iowa",
+       "caption": "盖蒂修复项目拍摄",
+       "caption_en": "Photographed for the Getty conservation project"
       }
      ]
     },
@@ -10990,18 +11055,35 @@ window.BOOK = {
      "medium": "16 毫米彩色纪录短片，约 10 分钟",
      "medium_en": "16 mm colour documentary short, about 10 minutes",
      "quote": "波洛克答应了（同时还答应在纳穆克拍的电影里出镜）。",
-     "note": "书中没有点出片名。纳穆斯 1950 年秋先拍了一段黑白片，接着拍了这部彩色片：波洛克在一块玻璃上作画，镜头从玻璃下方向上拍。",
-     "note_en": "The book does not name the film. In the autumn of 1950 Namuth first shot a short black-and-white film, then this colour one, in which Pollock paints on a sheet of glass while the camera films from below.",
+     "note": "书中没有点出片名。纳穆斯 1950 年秋先拍了一段黑白片，接着拍了这部彩色片：波洛克在一块玻璃上作画，镜头从玻璃下方向上拍。图为影片里的两帧，即从玻璃下方拍的镜头，刊于明尼苏达大学出版社《现代主义的四个隐喻》彩图 12。",
+     "note_en": "The book does not name the film. In the autumn of 1950 Namuth first shot a short black-and-white film, then this colour one, in which Pollock paints on a sheet of glass while the camera films from below. The image shows two frames of that shot from below the glass, as printed in plate 12 of Four Metaphors of Modernism (University of Minnesota Press).",
      "links": [
+      {
+       "label": "明尼苏达大学出版社（彩图 12）",
+       "label_en": "University of Minnesota Press (plate 12)",
+       "url": "https://manifold.umn.edu/read/four-metaphors-of-modernism/section/01ffcb4b-c2b8-4948-b063-95a582031161"
+      },
       {
        "label": "Wikipedia（摄影师）",
        "label_en": "Wikipedia (the photographer)",
        "url": "https://en.wikipedia.org/wiki/Hans_Namuth"
       }
      ],
-     "images": [],
-     "no_image": "仍受版权保护，维基上没有图片",
-     "no_image_en": "Still in copyright; no image on Wikipedia or Commons"
+     "images": [
+      {
+       "thumb": "https://cdn.umn.manifoldapp.org/store/ingestionsource/6/f/0/6f029ca9-48b5-4fb9-8106-d229bf902c7e/attachment/6c4699a9de837d6d4b9807951ddba3c3.jpeg",
+       "thumb2x": null,
+       "full": "https://cdn.umn.manifoldapp.org/store/ingestionsource/6/f/0/6f029ca9-48b5-4fb9-8106-d229bf902c7e/attachment/6c4699a9de837d6d4b9807951ddba3c3.jpeg",
+       "page": "https://manifold.umn.edu/read/four-metaphors-of-modernism/section/01ffcb4b-c2b8-4948-b063-95a582031161",
+       "width": 650,
+       "height": 272,
+       "license": "© 1991 Hans Namuth Estate",
+       "license_url": "https://manifold.umn.edu/read/four-metaphors-of-modernism/section/01ffcb4b-c2b8-4948-b063-95a582031161",
+       "author": "Hans Namuth, courtesy Center for Creative Photography",
+       "caption": "影片剧照，纳穆斯摄",
+       "caption_en": "Film stills, photograph by Hans Namuth"
+      }
+     ]
     },
     {
      "id": "de-kooning-painting",
